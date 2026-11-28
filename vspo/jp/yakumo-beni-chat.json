@@ -1,7 +1,7 @@
 {
   "channelId": "UCjXBuHmWkieBApgBhDuJMMQ",
   "channelName": "Yakumo Beni",
-  "lastUpdated": "2026-11-27T17:09:00.279Z",
+  "lastUpdated": "2026-11-28T17:13:00.826Z",
   "streams": {
     "sL6SZO48BoY": {
       "cur": {
@@ -15141,6 +15141,10 @@
       "sticker": 1,
       "member": 2,
       "milestone": 3
+    },
+    "gvDFgKPvJlU": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
