@@ -1,7 +1,7 @@
 {
   "channelId": "UCuI_opAVX6qbxZY-a-AxFuQ",
   "channelName": "Koganei Niko",
-  "lastUpdated": "2026-11-28T15:01:38.744Z",
+  "lastUpdated": "2026-11-29T13:01:18.194Z",
   "streams": {
     "6HHWbh1g7iQ": {
       "e": "noreplay",
@@ -3339,6 +3339,13 @@
       "gift": 14,
       "recv": 125,
       "sent": 126
+    },
+    "3pjEecXBWi4": {
+      "cur": {
+        "¥": 20000
+      },
+      "sc": 2,
+      "milestone": 1
     }
   }
 }
