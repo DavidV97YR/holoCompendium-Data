@@ -1,7 +1,7 @@
 {
   "channelId": "UC1suqwovbL1kzsoaZgFZLKg",
   "channelName": "Yuzuki Choco",
-  "lastUpdated": "2026-11-23T21:04:17.916Z",
+  "lastUpdated": "2026-11-29T15:07:08.447Z",
   "streams": {
     "YDDaZCTDLhk": {
       "cur": {
@@ -11356,6 +11356,22 @@
       },
       "sc": 1,
       "milestone": 2
+    },
+    "o-GOzlQmpxM": {
+      "milestone": 1
+    },
+    "7cbFlaw_0G0": {
+      "cur": {
+        "$": 10,
+        "HK$": 100,
+        "¥": 1604
+      },
+      "sc": 6,
+      "member": 11,
+      "milestone": 4,
+      "gift": 2,
+      "recv": 15,
+      "sent": 15
     }
   }
 }
