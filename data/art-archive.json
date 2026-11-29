@@ -2419,11 +2419,20 @@
           "width": 2048,
           "height": 1152,
           "bytes": 1965434
+        },
+        {
+          "date": "2026-11-29",
+          "key": "jp/yukihana-lamy/2026-11-29/banner.webp",
+          "src": "https://yt3.googleusercontent.com/M37VeiwLjn-sIjFikJ5K9xkXtsCWIA2b4cmpRzkp9XyQK0T-HiTUYKlQig6qwx2xrCS3gWSc",
+          "sha256": "2619b18fc322d5365b148049aded4fec8a74f1b540f67dace7a0c643ce228fe9",
+          "width": 2560,
+          "height": 1440,
+          "bytes": 2722904
         }
       ],
       "latest": {
         "avatar": "jp/yukihana-lamy/2026-09-26/avatar.webp",
-        "banner": "jp/yukihana-lamy/2026-09-26/banner.webp"
+        "banner": "jp/yukihana-lamy/2026-11-29/banner.webp"
       }
     },
     "jp/yuzuki-choco": {
@@ -2697,5 +2706,5 @@
       }
     }
   },
-  "lastUpdated": "2026-11-14T06:17:10.326Z"
+  "lastUpdated": "2026-11-29T14:17:46.327Z"
 }
