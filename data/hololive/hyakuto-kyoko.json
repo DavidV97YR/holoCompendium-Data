@@ -6,9 +6,9 @@
     "slug": "hyakuto-kyoko",
     "avatarUrl": "https://yt3.ggpht.com/ICKlWnk7O6HXu8Y46SJhzgTUvCAwGWaEaGrrrT88VpGOerP9BOpZtYOKZ7MB5fIgAa4_R4u1ncM",
     "bannerUrl": "https://yt3.googleusercontent.com/5rGx5kFR2cFMasmkuErXCCR7b5Q7pw8_EVnCJ6Pn7yjJ43Ek3urOl2UMkOBGmxbG3l-rRFFQAw=s0",
-    "subscriberCount": 355000
+    "subscriberCount": 356000
   },
-  "lastUpdated": "2026-11-28T18:20:02.897Z",
+  "lastUpdated": "2026-11-29T04:10:22.793Z",
   "videoCount": 127,
   "videos": [
     {
@@ -27,9 +27,10 @@
       "published": "2026-11-28T15:43:17.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-11-29T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-11-29T02:59:59.000Z"
     },
     {
       "id": "Cqx8KBSwyDA",
