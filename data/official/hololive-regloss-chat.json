@@ -1,7 +1,7 @@
 {
   "channelId": "UC10wVt6hoQiwySRhz7RdOUA",
   "channelName": "hololive ReGLOSS",
-  "lastUpdated": "2026-11-11T13:05:10.557Z",
+  "lastUpdated": "2026-11-29T11:06:22.019Z",
   "streams": {
     "2P-sTvXs0pA": {
       "member": 2
@@ -9,6 +9,17 @@
     "B2z0dcm_YfM": {
       "member": 3,
       "milestone": 11
+    },
+    "OEVnjgkzn-0": {
+      "cur": {
+        "HK$": 50
+      },
+      "sc": 1,
+      "member": 7,
+      "milestone": 11,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
     }
   }
 }
