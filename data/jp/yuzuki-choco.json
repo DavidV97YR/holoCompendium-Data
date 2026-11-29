@@ -8,19 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/AnNPRrfMcNbahc8l2TMgGBqaVmpSwCPIzVxyiUpY36mmOx4ROOVTnLk6GxpytYpVRl3Hf4BV=s0",
     "subscriberCount": 1130000
   },
-  "lastUpdated": "2026-11-29T13:01:03.477Z",
+  "lastUpdated": "2026-11-29T14:02:31.076Z",
   "videoCount": 1292,
   "videos": [
     {
       "id": "o-GOzlQmpxM",
       "title": "【ARK】12時間でどこまでいけるか！アキちょこ挑戦ARK！【ホロライブ/癒月ちょこ/アキロゼ】",
-      "published": "2026-11-29T12:51:26.000Z",
+      "published": "2026-11-29T13:37:17+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 2528,
+      "status": "past",
       "scheduledStart": "2026-11-29T12:50:00.000Z",
       "actualStart": "2026-11-29T12:52:03.000Z",
       "typedBy": "data-api"
+    },
+    {
+      "id": "7cbFlaw_0G0",
+      "title": "【ARK】12時間でどこまでいけるか！アキちょこ挑戦ARK！【ホロライブ/癒月ちょこ/アキロゼ】",
+      "published": "2026-11-29T13:24:38+00:00",
+      "type": "stream",
+      "duration": 42651,
+      "status": "past",
+      "scheduledStart": "2026-11-29T01:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-11-29T01:00:12.000Z"
     },
     {
       "id": "VUX-R1My_FU",
@@ -30,17 +41,6 @@
       "duration": 31,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "7cbFlaw_0G0",
-      "title": "【ARK】12時間でどこまでいけるか！アキちょこ挑戦ARK！【ホロライブ/癒月ちょこ/アキロゼ】",
-      "published": "2026-11-28T17:14:59.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-11-29T01:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-11-29T01:00:12.000Z"
     },
     {
       "id": "xWs5eZ_TF-o",
