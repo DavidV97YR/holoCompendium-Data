@@ -8,18 +8,19 @@
     "bannerUrl": "https://yt3.googleusercontent.com/iT1ZyxP8mUIpXrSD0gsOzGJTWSoIqUhkNwM07tsgaq0Zw-_LLrToxpcFcFAFq5BycHebljvP9w=s0",
     "subscriberCount": 1360000
   },
-  "lastUpdated": "2026-11-29T12:30:47.980Z",
+  "lastUpdated": "2026-11-30T00:03:19.009Z",
   "videoCount": 1700,
   "videos": [
     {
       "id": "mc_TBPejr3s",
       "title": "【#朝ミオ 】月曜日だよ～～！おはみぉーん！",
-      "published": "2026-11-29T12:30:31.000Z",
+      "published": "2026-11-29T23:43:07+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 4124,
+      "status": "past",
       "scheduledStart": "2026-11-29T22:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-11-29T22:31:21.000Z"
     },
     {
       "id": "KZzKZSfOhso",
@@ -29,7 +30,8 @@
       "duration": 0,
       "status": "upcoming",
       "scheduledStart": "2026-12-03T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "missStreak": 1
     },
     {
       "id": "EX9EaP9D5lA",
