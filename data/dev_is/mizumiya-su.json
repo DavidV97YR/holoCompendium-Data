@@ -6,9 +6,9 @@
     "slug": "mizumiya-su",
     "avatarUrl": "https://yt3.ggpht.com/dJtIwdARWIYw-6PVluASVT4Ugn1XvK-C8FTbWBU_niWacqOAtdfB4uvSiqmme-vJ65TO9KbeHA",
     "bannerUrl": "https://yt3.googleusercontent.com/YqdUog51dxbv59-FNrUjbu_ZiqhWN5yxdc0clphUqHQZ-nIPmWR9kiUcDEiKheVSYFFc_rjvQg=s0",
-    "subscriberCount": 763000
+    "subscriberCount": 764000
   },
-  "lastUpdated": "2026-11-30T09:00:49.190Z",
+  "lastUpdated": "2026-11-30T10:08:41.525Z",
   "videoCount": 1291,
   "videos": [
     {
@@ -57,9 +57,10 @@
       "published": "2026-11-28T16:42:39.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-11-30T08:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-11-30T08:32:11.000Z"
     },
     {
       "id": "c_ByBrdNn5c",
