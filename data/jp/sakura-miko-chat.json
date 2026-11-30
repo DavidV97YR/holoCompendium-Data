@@ -1,7 +1,7 @@
 {
   "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
   "channelName": "Sakura Miko",
-  "lastUpdated": "2026-11-30T18:02:29.536Z",
+  "lastUpdated": "2026-11-30T19:05:12.039Z",
   "streams": {
     "L-c8R712bXc": {
       "cur": {
@@ -25594,8 +25594,24 @@
       "sent": 1
     },
     "Acda1E6qjyc": {
-      "e": "http503",
-      "n": 0
+      "cur": {
+        "¥": 389885,
+        "HK$": 395,
+        "NT$": 1415,
+        "₩": 10000,
+        "₪": 30,
+        "CA$": 5,
+        "MYR": 15,
+        "€": 11.35,
+        "$": 101.99,
+        "R$": 20,
+        "A$": 5
+      },
+      "sc": 264,
+      "member": 24,
+      "gift": 52,
+      "recv": 442,
+      "sent": 443
     }
   }
 }
