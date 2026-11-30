@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/DGxFo_MRkSKiKwcveoBXlo3UHNMwiHySQ9JKrG3vTIk60nusxwmiUhhfDjs8_TDOWGcApd8iJQ=s0",
     "subscriberCount": 2660000
   },
-  "lastUpdated": "2026-11-30T12:06:20.367Z",
+  "lastUpdated": "2026-11-30T14:06:27.423Z",
   "videoCount": 2010,
   "videos": [
+    {
+      "id": "g-mV33MVjwA",
+      "title": "【CHADCast】EPISODE 4 - the episode where Bae is definitely here #calliolive #chadcast",
+      "published": "2026-11-30T13:44:13+00:00",
+      "type": "stream",
+      "duration": 5891,
+      "status": "past",
+      "scheduledStart": "2026-11-30T12:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-11-30T12:01:04.000Z"
+    },
     {
       "id": "XSus1owhvgk",
       "title": "【Elden Ring: Nightreign】weathering the storm with friends!! #calliolive",
@@ -74,17 +85,6 @@
       "scheduledStart": "2026-11-27T22:30:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-11-27T22:30:14.000Z"
-    },
-    {
-      "id": "g-mV33MVjwA",
-      "title": "【CHADCast】EPISODE 4 - the episode where Bae is definitely here #calliolive #chadcast",
-      "published": "2026-11-27T14:20:50.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-11-30T12:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-11-30T12:01:04.000Z"
     },
     {
       "id": "Ip3mBKa2BIo",
