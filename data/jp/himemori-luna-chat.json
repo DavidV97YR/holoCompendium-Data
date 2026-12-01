@@ -1,7 +1,7 @@
 {
   "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
   "channelName": "Himemori Luna",
-  "lastUpdated": "2026-12-01T17:07:02.868Z",
+  "lastUpdated": "2026-12-01T18:02:19.032Z",
   "streams": {
     "eqVTJnrlhFc": {
       "cur": {
@@ -17292,8 +17292,16 @@
       "sent": 60
     },
     "Fw3--Bk_zN0": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "₱": 250,
+        "¥": 20900
+      },
+      "sc": 13,
+      "sticker": 1,
+      "member": 1,
+      "gift": 6,
+      "recv": 70,
+      "sent": 70
     }
   }
 }
