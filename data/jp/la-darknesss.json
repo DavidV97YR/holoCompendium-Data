@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/VIBQZXSxxqQyKF76sHZlIWDrxlVbd-zmJWHkbBKjXLNY7eCJcv0bS7RSr4Aw3hVz5kD8Q0gyOA=s0",
     "subscriberCount": 1580000
   },
-  "lastUpdated": "2026-12-01T12:04:38.678Z",
+  "lastUpdated": "2026-12-01T14:04:50.304Z",
   "videoCount": 1003,
   "videos": [
     {
-      "id": "Ha4ArnawPqw",
-      "title": "新世界 / 秘密結社holoX - cover",
-      "published": "2026-12-01T08:56:26.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-01T12:15:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
       "id": "dXiIcu8V9GQ",
       "title": "【3D】holoXみんなで初めてのカラオケ配信！#SSholoX 【ラプラス・ダークネス/ホロライブ】",
-      "published": "2026-11-26T11:11:15.000Z",
+      "published": "2026-12-01T12:19:07+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 4397,
+      "status": "past",
       "scheduledStart": "2026-12-01T11:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-01T11:01:33.000Z"
+    },
+    {
+      "id": "Ha4ArnawPqw",
+      "title": "新世界 / 秘密結社holoX - cover",
+      "published": "2026-12-01T12:15:08+00:00",
+      "type": "video",
+      "duration": 221,
+      "status": "past",
+      "scheduledStart": "2026-12-01T12:15:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-01T12:15:08.000Z"
     },
     {
       "id": "6OQlvwxsxnI",

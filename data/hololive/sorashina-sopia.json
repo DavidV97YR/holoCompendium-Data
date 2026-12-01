@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5axB48rZadSq8B5enQe5xhCoPXQ7Q6-mWXPAmkdhwUJjDgfEVqmEzERo8KUQiLx7S8HPcZ72PA=s0",
     "subscriberCount": 345000
   },
-  "lastUpdated": "2026-12-01T12:10:42.510Z",
+  "lastUpdated": "2026-12-01T14:10:44.549Z",
   "videoCount": 65,
   "videos": [
     {
@@ -16,20 +16,22 @@
       "title": "円周率ASMR【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
       "published": "2026-11-30T15:16:02.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3448,
+      "status": "past",
       "scheduledStart": "2026-12-01T13:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-01T13:10:17.000Z"
     },
     {
       "id": "bjdz8yAoi1A",
       "title": "【メン限】ASMRチャレンジ【宙科そぴあ/ホロライブ/アソビ★まわり隊！】",
       "published": "2026-11-30T15:13:54.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 3524,
+      "status": "past",
       "scheduledStart": "2026-12-01T12:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-01T12:00:43.000Z"
     },
     {
       "id": "gDRaaaP6YRc",
