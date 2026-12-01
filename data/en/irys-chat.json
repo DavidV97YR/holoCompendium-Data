@@ -1,7 +1,7 @@
 {
   "channelId": "UC8rcEBzJSleTkf_-agPM20g",
   "channelName": "IRyS",
-  "lastUpdated": "2026-12-01T01:02:02.897Z",
+  "lastUpdated": "2026-12-01T16:02:49.623Z",
   "streams": {
     "j81SvlkF6jg": {
       "cur": {
@@ -15187,6 +15187,22 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "lCjMv4SKgnU": {
+      "cur": {
+        "HK$": 10,
+        "MX$": 1000,
+        "$": 29.99,
+        "R$": 10,
+        "A$": 7.99,
+        "₩": 10000
+      },
+      "sc": 7,
+      "member": 1,
+      "milestone": 10,
+      "gift": 4,
+      "recv": 10,
+      "sent": 20
     }
   }
 }
