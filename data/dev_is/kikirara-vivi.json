@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/A7HABJbkFvIMWyQeTAQ51LFKuZlc7WCgmH02dPTEu0pWLYK-cTg4Fp0Pi2KIWnPwMDOKBvWCFg=s0",
     "subscriberCount": 769000
   },
-  "lastUpdated": "2026-12-01T08:00:40.948Z",
+  "lastUpdated": "2026-12-01T10:09:30.593Z",
   "videoCount": 1384,
   "videos": [
     {
@@ -26,9 +26,10 @@
       "published": "2026-12-01T04:29:10.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-01T09:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-01T09:01:55.000Z"
     },
     {
       "id": "YoPOGXDhsRE",
@@ -63,7 +64,7 @@
     },
     {
       "id": "RjXXXpVbWX8",
-      "title": "即興で好きish踊ってみた#vtuber #ホロライブ #dance #shorts",
+      "title": "即興で🤯好きish踊ってみた💃#vtuber #ホロライブ #dance #shorts",
       "published": "2026-11-29T11:24:48.000Z",
       "type": "short",
       "duration": 33,
