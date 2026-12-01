@@ -1,7 +1,7 @@
 {
   "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
   "channelName": "Mori Calliope",
-  "lastUpdated": "2026-11-30T15:02:49.497Z",
+  "lastUpdated": "2026-12-01T11:01:55.603Z",
   "streams": {
     "APCP5OpOixE": {
       "milestone": 10
@@ -25000,6 +25000,28 @@
       "gift": 1,
       "recv": 3,
       "sent": 20
+    },
+    "hnUFdZK8Lyw": {
+      "cur": {
+        "CA$": 33,
+        "$": 384.55,
+        "R$": 109,
+        "₩": 11000,
+        "€": 27,
+        "MX$": 260,
+        "A$": 105,
+        "MYR": 6,
+        "CRC": 2500,
+        "CLP": 5000,
+        "¥": 1000
+      },
+      "sc": 96,
+      "sticker": 2,
+      "member": 4,
+      "milestone": 23,
+      "gift": 3,
+      "recv": 7,
+      "sent": 7
     }
   }
 }
