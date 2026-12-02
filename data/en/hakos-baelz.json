@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/NkXUXUTjsx3qc5eGa8ImyWqhj5fa7ROXQ0vyUhJu8G5BR6PHElx9W1E69iv1gOWFRuGnwaPf=s0",
     "subscriberCount": 1240000
   },
-  "lastUpdated": "2026-12-01T18:19:47.427Z",
+  "lastUpdated": "2026-12-02T04:07:03.018Z",
   "videoCount": 1418,
   "videos": [
     {
@@ -37,9 +37,10 @@
       "published": "2026-11-30T13:12:23.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-02T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-02T03:10:52.000Z"
     },
     {
       "id": "Q6mCZw30Pds",
