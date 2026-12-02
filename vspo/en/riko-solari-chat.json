@@ -1,7 +1,7 @@
 {
   "channelId": "UC7Xglp1fske9zmRe7Oj8YyA",
   "channelName": "Riko Solari",
-  "lastUpdated": "2026-12-02T21:01:41.563Z",
+  "lastUpdated": "2026-12-02T22:01:12.728Z",
   "streams": {
     "giumS9mdxpQ": {
       "cur": {
@@ -3793,8 +3793,15 @@
     },
     "QhR0OvBggOw": 0,
     "HtuUDT4wVaM": {
-      "e": "noreplay",
-      "n": 3
+      "cur": {
+        "¥": 320
+      },
+      "sticker": 1,
+      "member": 2,
+      "milestone": 2,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
     }
   }
 }
