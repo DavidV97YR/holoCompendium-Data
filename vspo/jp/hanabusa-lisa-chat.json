@@ -1,7 +1,7 @@
 {
   "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
   "channelName": "Hanabusa Lisa",
-  "lastUpdated": "2026-12-02T17:09:18.279Z",
+  "lastUpdated": "2026-12-02T18:04:21.919Z",
   "streams": {
     "4TUmKRpPMxA": {
       "cur": {
@@ -11593,8 +11593,11 @@
     },
     "hfWj__UqLtI": 0,
     "yauKGhvl0zQ": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 2904
+      },
+      "sc": 5,
+      "milestone": 1
     }
   }
 }
