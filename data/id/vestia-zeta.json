@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/CC8vsiTQUF_14W3YShXYHudJZJSUMgmsn46RBO5Yj2W_vMYvv0Aa5XqbdRFGag6nq5QvmnCZsKE=s0",
     "subscriberCount": 1060000
   },
-  "lastUpdated": "2026-12-02T08:05:46.986Z",
+  "lastUpdated": "2026-12-02T10:05:57.743Z",
   "videoCount": 1102,
   "videos": [
+    {
+      "id": "8uvPT79_KPQ",
+      "title": "【Free Talk】I'M BACK FROM MY BREAK!",
+      "published": "2026-12-02T09:34:16+00:00",
+      "type": "stream",
+      "duration": 5471,
+      "status": "past",
+      "scheduledStart": "2026-12-02T08:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-02T07:59:29.000Z"
+    },
     {
       "id": "G2f-XfjvKUw",
       "title": "【GTA VI】playing it safe...OR NOT",
@@ -20,17 +31,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-03T08:00:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "8uvPT79_KPQ",
-      "title": "【Free Talk】I'M BACK FROM MY BREAK!",
-      "published": "2026-12-02T06:04:37.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-02T08:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-02T07:59:29.000Z"
     },
     {
       "id": "C9oTXLx4cIU",
