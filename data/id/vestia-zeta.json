@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/CC8vsiTQUF_14W3YShXYHudJZJSUMgmsn46RBO5Yj2W_vMYvv0Aa5XqbdRFGag6nq5QvmnCZsKE=s0",
     "subscriberCount": 1060000
   },
-  "lastUpdated": "2026-12-02T12:06:10.860Z",
+  "lastUpdated": "2026-12-02T16:06:06.939Z",
   "videoCount": 1102,
   "videos": [
+    {
+      "id": "fE-zDTm6-OI",
+      "title": "【GTA VI】we drive and crime",
+      "published": "2026-12-02T15:08:46+00:00",
+      "type": "stream",
+      "duration": 10760,
+      "status": "past",
+      "scheduledStart": "2026-12-02T12:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-02T12:00:23.000Z"
+    },
     {
       "id": "8uvPT79_KPQ",
       "title": "【Free Talk】I'M BACK FROM MY BREAK!",
@@ -40,17 +51,6 @@
       "duration": 16,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "fE-zDTm6-OI",
-      "title": "【GTA VI】we drive and crime",
-      "published": "2026-12-01T08:09:35.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-02T12:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-02T12:00:23.000Z"
     },
     {
       "id": "vGyY1qFPzpE",
