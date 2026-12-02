@@ -1,7 +1,7 @@
 {
   "channelId": "UChpRPsAeSZn5DistGacR3iA",
   "channelName": "Sumishio Sayana",
-  "lastUpdated": "2026-12-01T19:07:52.700Z",
+  "lastUpdated": "2026-12-02T07:02:04.398Z",
   "streams": {
     "6ktaKNhtyQ0": {
       "cur": {
@@ -2204,6 +2204,16 @@
       "recv": 20,
       "sent": 20
     },
-    "3nSkmFERzhw": 0
+    "3nSkmFERzhw": 0,
+    "j-cvwF_iZ9k": {
+      "cur": {
+        "¥": 1200,
+        "€": 2
+      },
+      "sc": 3,
+      "gift": 2,
+      "recv": 11,
+      "sent": 11
+    }
   }
 }
