@@ -1,7 +1,7 @@
 {
   "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
   "channelName": "Sendo Yuuhi",
-  "lastUpdated": "2026-12-02T19:08:25.062Z",
+  "lastUpdated": "2026-12-02T20:04:27.122Z",
   "streams": {
     "Egj3NxuW5-c": {
       "cur": {
@@ -8227,8 +8227,17 @@
       "milestone": 2
     },
     "fGwLpgWioSo": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 33500,
+        "€": 10.1,
+        "MYR": 15
+      },
+      "sc": 26,
+      "member": 278,
+      "milestone": 18,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
