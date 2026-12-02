@@ -1,7 +1,7 @@
 {
   "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
   "channelName": "Nerissa Ravencroft",
-  "lastUpdated": "2026-12-01T05:02:50.641Z",
+  "lastUpdated": "2026-12-02T09:01:30.436Z",
   "streams": {
     "jAF7sZz4Y1E": {
       "cur": {
@@ -9424,6 +9424,10 @@
       "gift": 5,
       "recv": 22,
       "sent": 22
+    },
+    "k3AY1FafKjQ": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
