@@ -1,7 +1,7 @@
 {
   "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
   "channelName": "Ouro Kronii",
-  "lastUpdated": "2026-11-29T11:02:17.550Z",
+  "lastUpdated": "2026-12-03T09:01:47.911Z",
   "streams": {
     "_DbU-jizOho": {
       "cur": {
@@ -14861,6 +14861,13 @@
       "gift": 15,
       "recv": 57,
       "sent": 82
+    },
+    "VfZ5LtWLxlw": {
+      "member": 3,
+      "milestone": 62,
+      "gift": 32,
+      "recv": 117,
+      "sent": 112
     }
   }
 }
