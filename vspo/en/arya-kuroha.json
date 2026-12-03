@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/LMg2UC_mscUw5qEN-BUXWD8Y4QMZSAVDQom9kSQ9gtHPpT64QxRyXUS4yFQfiAoByM_r-JetSg=s0",
     "subscriberCount": 103000
   },
-  "lastUpdated": "2026-12-03T02:01:18.846Z",
+  "lastUpdated": "2026-12-03T02:13:40.699Z",
   "videoCount": 666,
   "videos": [
+    {
+      "id": "BkdcV4a-jV0",
+      "title": "【APEX LEGENDS】epic fps squad !!【#VSPOEN #AryaKuroha】",
+      "published": "2026-12-03T01:55:10+00:00",
+      "type": "stream",
+      "duration": 7821,
+      "status": "past",
+      "scheduledStart": "2026-12-02T23:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-02T23:01:06.000Z"
+    },
     {
       "id": "KTfCYHsEebA",
       "title": "【APEX LEGENDS】渋ハルカスタム復活回 ! IKZ !!【#VSPOEN #AryaKuroha】",
@@ -71,17 +82,6 @@
       "duration": 28,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "BkdcV4a-jV0",
-      "title": "【APEX LEGENDS】epic fps squad !!【#VSPOEN #AryaKuroha】",
-      "published": "2026-11-27T22:10:27.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-02T23:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-02T23:01:06.000Z"
     },
     {
       "id": "rKBAIORnwPU",
