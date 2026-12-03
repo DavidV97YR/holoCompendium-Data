@@ -6,9 +6,9 @@
     "slug": "isaki-riona",
     "avatarUrl": "https://yt3.ggpht.com/4eNoZ3izogRHDyK8Bsoaz8rQwOGqCn6oumnmOr9GJ5RW4aD_lD03FSAnm7XNdmDFbuqM9mje",
     "bannerUrl": "https://yt3.googleusercontent.com/8Nlha957UDRf6M8qAg8WGrHo5FH2aWjDs2hXBkGIjn4HoffmDLTcLv1NsOVmaMHYGNv_VH1EaZM=s0",
-    "subscriberCount": 547000
+    "subscriberCount": 548000
   },
-  "lastUpdated": "2026-12-03T10:08:49.866Z",
+  "lastUpdated": "2026-12-03T12:09:08.403Z",
   "videoCount": 999,
   "videos": [
     {
@@ -37,9 +37,10 @@
       "published": "2026-12-02T11:30:56.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-03T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-03T11:00:09.000Z"
     },
     {
       "id": "SXYPHSjDLpg",

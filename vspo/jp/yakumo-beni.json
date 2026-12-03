@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/eFqh1G4dN-AW9DaZYpgAYXHfi9dHft9r8z2kw63a7wTxfa0iokwGfaOyZEKWvOGA6CitCcHYqw=s0",
     "subscriberCount": 668000
   },
-  "lastUpdated": "2026-12-03T10:31:09.607Z",
+  "lastUpdated": "2026-12-03T12:12:26.156Z",
   "videoCount": 1783,
   "videos": [
+    {
+      "id": "cH4sFa1KmTg",
+      "title": "【スト６】オレは穏やかだったさ...穏やかで純粋だった...【ぶいすぽ/八雲べに】",
+      "published": "2026-12-03T11:45:30+00:00",
+      "type": "stream",
+      "duration": 5259,
+      "status": "past",
+      "scheduledStart": "2026-12-03T10:15:00.000Z",
+      "actualStart": "2026-12-03T10:12:10.000Z",
+      "typedBy": "data-api"
+    },
     {
       "id": "ZK9FYCTbQ7M",
       "title": "【APEX】渋ハルカスタム３年ぶりってマジ？w/kamito ,peace【ぶいすぽ/八雲べに】",
       "published": "2026-12-03T10:04:26.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-03T12:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "cH4sFa1KmTg",
-      "title": "【スト６】オレは穏やかだったさ...穏やかで純粋だった...【ぶいすぽ/八雲べに】",
-      "published": "2026-12-03T10:03:05.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-03T10:15:00.000Z",
-      "actualStart": "2026-12-03T10:12:10.000Z",
-      "typedBy": "data-api"
+      "scheduledStart": "2026-12-03T12:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-03T12:04:46.000Z"
     },
     {
       "id": "OgzzLr0z0rU",
