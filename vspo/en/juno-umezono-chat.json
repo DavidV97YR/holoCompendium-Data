@@ -1,7 +1,7 @@
 {
   "channelId": "UCRJV_1aV4aZjFAEUn6o5arw",
   "channelName": "Juno Umezono",
-  "lastUpdated": "2026-12-02T21:01:32.471Z",
+  "lastUpdated": "2026-12-03T19:04:09.877Z",
   "streams": {
     "bK6Kxcz6aR8": {
       "cur": {
@@ -1809,6 +1809,21 @@
       },
       "sc": 1,
       "milestone": 5
+    },
+    "4VS7FDHiE5o": {
+      "cur": {
+        "¥": 1500,
+        "$": 110,
+        "IDR": 50000,
+        "₱": 75
+      },
+      "sc": 4,
+      "sticker": 2,
+      "member": 2,
+      "milestone": 7,
+      "gift": 5,
+      "recv": 79,
+      "sent": 81
     }
   }
 }
