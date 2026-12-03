@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5rGx5kFR2cFMasmkuErXCCR7b5Q7pw8_EVnCJ6Pn7yjJ43Ek3urOl2UMkOBGmxbG3l-rRFFQAw=s0",
     "subscriberCount": 360000
   },
-  "lastUpdated": "2026-12-03T14:00:54.289Z",
+  "lastUpdated": "2026-12-03T14:11:06.352Z",
   "videoCount": 136,
   "videos": [
     {
@@ -20,6 +20,17 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-04T03:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "1uy7DghyDUo",
+      "title": "【コラボ】アソビ★まわり隊！と「ホロライブわちゃわちゃ学園祭」一緒に見よーーー！！！【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
+      "published": "2026-12-03T13:20:58+00:00",
+      "type": "stream",
+      "duration": 10924,
+      "status": "past",
+      "scheduledStart": "2026-12-03T10:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-03T10:10:12.000Z"
     },
     {
       "id": "s8NJf6Z1MFo",
@@ -40,17 +51,6 @@
       "duration": 31478,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "1uy7DghyDUo",
-      "title": "【コラボ】アソビ★まわり隊！と「ホロライブわちゃわちゃ学園祭」一緒に見よーーー！！！【百灯キョーコ/ホロライブ/アソビ★まわり隊！】",
-      "published": "2026-12-03T02:07:41.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-03T10:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2026-12-03T10:10:12.000Z"
     },
     {
       "id": "VwRMEyTIvuc",
