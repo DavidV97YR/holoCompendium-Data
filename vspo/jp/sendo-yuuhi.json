@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/VlYdMdPDKB1npWiaIMkUWo9kZ4aeuRLA-WPO0MpO2yvd-wbUH4bR6n8xq3WfwAfl2h72fwTC2_Y=s0",
     "subscriberCount": 392000
   },
-  "lastUpdated": "2026-12-03T08:12:54.509Z",
+  "lastUpdated": "2026-12-03T10:12:56.688Z",
   "videoCount": 1026,
   "videos": [
     {
@@ -16,8 +16,8 @@
       "title": "【メン限】ご飯食べたらお風呂はいります【 ぶいすぽっ！ / 千燈ゆうひ 】",
       "published": "2026-12-03T07:06:40.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 4765,
+      "status": "past",
       "actualStart": "2026-12-03T07:08:45.000Z",
       "typedBy": "innertube",
       "scheduledStart": "2026-12-03T07:05:00.000Z"
@@ -39,9 +39,10 @@
       "published": "2026-12-02T18:01:39.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-03T08:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-03T08:28:25.000Z"
     },
     {
       "id": "2SIoM8C1sRQ",
