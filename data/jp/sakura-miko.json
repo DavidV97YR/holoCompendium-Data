@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/TnXlW8BkKvQQozwQLzyMH_mWBlx9LaBME6Slm0HxJn4sQejgWsbeWZ3tcTmRIB1QraKNodFG=s0",
     "subscriberCount": 2470000
   },
-  "lastUpdated": "2026-12-04T12:01:39.939Z",
+  "lastUpdated": "2026-12-04T14:01:41.639Z",
   "videoCount": 2455,
   "videos": [
     {
-      "id": "r-YLk6dSPJ4",
-      "title": "【  】【ホロライブ/さくらみこ】",
-      "published": "2026-12-04T08:03:40.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-04T12:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
       "id": "OlofyizRCfo",
       "title": "【MIMESIS】大型アプデ⁉ 偽物かAIかなんて先輩なので余裕だにぇ―――😎【ホロライブ/さくらみこ】",
-      "published": "2026-12-04T08:00:56.000Z",
+      "published": "2026-12-04T12:09:10+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 6843,
+      "status": "past",
       "scheduledStart": "2026-12-04T10:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-04T10:06:07.000Z"
+    },
+    {
+      "id": "r-YLk6dSPJ4",
+      "title": "【メンバー限定】まったりうたったりなど~~~~~~~~~!【ホロライブ/さくらみこ】",
+      "published": "2026-12-04T08:03:40.000Z",
+      "type": "stream",
+      "duration": 0,
+      "status": "live",
+      "scheduledStart": "2026-12-04T12:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-04T12:36:18.000Z"
     },
     {
       "id": "3nX2QemJpu4",
