@@ -1,7 +1,7 @@
 {
   "channelId": "UCL_qhgtOy0dy1Agp8vkySQg",
   "channelName": "Mori Calliope",
-  "lastUpdated": "2026-12-03T07:04:30.327Z",
+  "lastUpdated": "2026-12-04T03:01:17.277Z",
   "streams": {
     "APCP5OpOixE": {
       "milestone": 10
@@ -25036,6 +25036,10 @@
       "gift": 4,
       "recv": 13,
       "sent": 13
+    },
+    "fgw9o7eMFz8": {
+      "e": "http403",
+      "n": 1
     }
   }
 }
