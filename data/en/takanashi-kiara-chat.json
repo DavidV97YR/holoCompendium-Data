@@ -1,7 +1,7 @@
 {
   "channelId": "UCHsx4Hqa-1ORjQTh9TYDhww",
   "channelName": "Takanashi Kiara",
-  "lastUpdated": "2026-12-04T03:01:23.438Z",
+  "lastUpdated": "2026-12-04T04:01:55.103Z",
   "streams": {
     "1b1VhDCFRzY": {
       "cur": {
@@ -27758,8 +27758,13 @@
       "sent": 13
     },
     "gXnEXA9o6gA": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "€": 5,
+        "$": 10,
+        "AED": 10
+      },
+      "sc": 4,
+      "milestone": 3
     }
   }
 }
