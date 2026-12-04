@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/1bjfFf_puKrXk8nnfnnjWmcEsgcAQd4s7ogcpdQ8TVMmk5dRLlJtJNfeK2U1uw8hZHGtphvMVg=s0",
     "subscriberCount": 1260000
   },
-  "lastUpdated": "2026-12-04T14:00:39.520Z",
+  "lastUpdated": "2026-12-04T16:09:16.584Z",
   "videoCount": 1185,
   "videos": [
     {
@@ -16,9 +16,11 @@
       "title": "【メンバー限定 】ちょっとだけ✨【轟はじめ】",
       "published": "2026-12-04T13:52:11.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "duration": 6246,
+      "status": "past",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-04T14:00:00.000Z",
+      "actualStart": "2026-12-04T14:00:38.000Z"
     },
     {
       "id": "jHWhAXMydxE",
