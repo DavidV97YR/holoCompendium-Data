@@ -1,7 +1,7 @@
 {
   "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
   "channelName": "Koseki Bijou",
-  "lastUpdated": "2026-12-03T07:03:47.588Z",
+  "lastUpdated": "2026-12-04T05:01:34.830Z",
   "streams": {
     "In43SMi0dPE": {
       "cur": {
@@ -16157,6 +16157,19 @@
       "gift": 2,
       "recv": 2,
       "sent": 2
+    },
+    "J7fAK-OhmP8": {
+      "cur": {
+        "$": 28,
+        "NT$": 150
+      },
+      "sc": 3,
+      "sticker": 1,
+      "member": 1,
+      "milestone": 9,
+      "gift": 2,
+      "recv": 6,
+      "sent": 6
     }
   }
 }
