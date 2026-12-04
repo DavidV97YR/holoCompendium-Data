@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/sZR7H8ye0MmNeLXg70SypSOH45r_OAgA-IbJrqKRmwk4T1CkWAh5g0n6kGv5t8o29Swcc1DiUg=s0",
     "subscriberCount": 2690000
   },
-  "lastUpdated": "2026-12-04T16:02:16.077Z",
+  "lastUpdated": "2026-12-04T18:04:09.633Z",
   "videoCount": 3353,
   "videos": [
     {
@@ -16,7 +16,7 @@
       "title": "【#6】Hollow Knight: Silksong【ホロライブ/白上フブキ】",
       "published": "2026-12-04T14:14:32+00:00",
       "type": "stream",
-      "duration": 7453,
+      "duration": 7461,
       "status": "past",
       "scheduledStart": "2026-12-04T12:00:00.000Z",
       "typedBy": "innertube",
@@ -18334,7 +18334,8 @@
       "type": "stream",
       "duration": 0,
       "status": "unavailable",
-      "scheduledStart": "2027-08-30T15:00:00.000Z"
+      "scheduledStart": "2027-08-30T15:00:00.000Z",
+      "typeChecked": true
     },
     {
       "id": "tigFZwD3bRc",
