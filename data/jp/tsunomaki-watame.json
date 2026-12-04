@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/qayRHMxLu8da1JWWG9B7km4vvFZU56OqXiKfHfHJlHJkOuaxG2mDZMNnT4Y7rD5Bx2E6pPP4lDk=s0",
     "subscriberCount": 1730000
   },
-  "lastUpdated": "2026-12-04T22:01:07.237Z",
+  "lastUpdated": "2026-12-04T22:03:43.884Z",
   "videoCount": 3677,
   "videos": [
     {
@@ -20,6 +20,17 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-05T13:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "YxrC6tQQOsc",
+      "title": "【 ゼルダの伝説 時のオカリナ 】完全初見！時オカリメイク版で大冒険始めます💨 #4【角巻わため/ホロライブ４期生】",
+      "published": "2026-12-04T21:00:56+00:00",
+      "type": "stream",
+      "duration": 27640,
+      "status": "past",
+      "scheduledStart": "2026-12-04T13:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-04T13:02:15.000Z"
     },
     {
       "id": "QHe53n_TMAE",
@@ -49,17 +60,6 @@
       "duration": 34,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "YxrC6tQQOsc",
-      "title": "【 ゼルダの伝説 時のオカリナ 】完全初見！時オカリメイク版で大冒険始めます💨 #4【角巻わため/ホロライブ４期生】",
-      "published": "2026-12-03T17:39:42.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-04T13:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-04T13:02:15.000Z"
     },
     {
       "id": "7QV9JivJo3Q",
