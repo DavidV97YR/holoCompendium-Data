@@ -1,7 +1,7 @@
 {
   "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
   "channelName": "Kureiji Ollie",
-  "lastUpdated": "2026-12-04T17:05:54.701Z",
+  "lastUpdated": "2026-12-04T21:01:22.094Z",
   "streams": {
     "5wY4VzBEePU": {
       "cur": {
@@ -22555,6 +22555,10 @@
       "gift": 23,
       "recv": 126,
       "sent": 127
+    },
+    "gX34ebOzWo0": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
