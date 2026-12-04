@@ -1,7 +1,7 @@
 {
   "channelId": "UCvInZx9h3jC2JzsIzoOebWg",
   "channelName": "Shiranui Flare",
-  "lastUpdated": "2026-12-03T19:03:34.679Z",
+  "lastUpdated": "2026-12-04T19:04:39.380Z",
   "streams": {
     "voVBqT4K4PU": {
       "cur": {
@@ -22531,6 +22531,19 @@
       "gift": 2,
       "recv": 10,
       "sent": 10
+    },
+    "9iyaKsOPQaM": {
+      "cur": {
+        "¥": 3700,
+        "NT$": 300,
+        "HK$": 38
+      },
+      "sc": 7,
+      "member": 1,
+      "milestone": 5,
+      "gift": 3,
+      "recv": 15,
+      "sent": 15
     }
   }
 }
