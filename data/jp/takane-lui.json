@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/-qxtd4TgQmq7uQR7f0_tjwh29lWOQvZ0iM9iytFeElQVlzBcvFgAovo_IvYiAYPm0sgl0L8EnkI=s0",
     "subscriberCount": 1130000
   },
-  "lastUpdated": "2026-12-05T06:00:50.858Z",
+  "lastUpdated": "2026-12-05T10:04:57.318Z",
   "videoCount": 2498,
   "videos": [
     {
-      "id": "uEn9JJJiC4c",
-      "title": "抗う君への鎮魂歌 / 鷹嶺ルイ(official)",
-      "published": "2026-12-05T05:12:05.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-05T09:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
       "id": "YfcvlVFZHAA",
       "title": "【 ドラゴンクエスト ビルダーズ2 】完全初見！かんごく島脱出したい・・・【鷹嶺ルイ/ホロライブ】ネタバレあり",
-      "published": "2026-12-04T16:34:33.000Z",
+      "published": "2026-12-05T09:15:42+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 21166,
+      "status": "past",
       "scheduledStart": "2026-12-05T03:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-05T03:08:39.000Z"
+    },
+    {
+      "id": "uEn9JJJiC4c",
+      "title": "抗う君への鎮魂歌 / 鷹嶺ルイ(official)",
+      "published": "2026-12-05T09:00:10+00:00",
+      "type": "video",
+      "duration": 202,
+      "status": "past",
+      "scheduledStart": "2026-12-05T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T09:00:10.000Z"
     },
     {
       "id": "xQQi_tQ8BRU",
