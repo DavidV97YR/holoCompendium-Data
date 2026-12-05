@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/7ONLBzfLI1l1HdGA7hIHkiaqrTwobf_YTGfJCA0Ghu6oRDronIJxkdbIGjr0KDUGsyI74zc0YA=s0",
     "subscriberCount": 859000
   },
-  "lastUpdated": "2026-12-05T17:30:58.373Z",
+  "lastUpdated": "2026-12-05T18:05:35.411Z",
   "videoCount": 2128,
   "videos": [
     {
@@ -36,10 +36,11 @@
       "title": "6th Anniversary Countdown Time! 6周年カウントダウン #Reinevers6ry【Pavolia Reine/hololive】",
       "published": "2026-12-05T14:27:50.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3863,
+      "status": "past",
       "scheduledStart": "2026-12-05T16:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T16:31:28.000Z"
     },
     {
       "id": "gBObRqEYDm4",
