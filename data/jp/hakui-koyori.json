@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zKD5BdupX59MQphlisd2ZswiBeuoC5TfcnW92BN--hjkJ2VlpzJJiw0nrZr1PMXKgcNEHLQVWJs=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-05T03:31:00.833Z",
+  "lastUpdated": "2026-12-05T04:04:51.410Z",
   "videoCount": 3624,
   "videos": [
     {
@@ -19,6 +19,17 @@
       "duration": 9,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "84beXt2XQwg",
+      "title": "【ホロじゃん】ランクC++➡Bを目指せ🔥運値ゼロな雀鬼が初心者解説しつつやる朝の爽やかな麻雀🀄【博衣こより/ホロライブ】",
+      "published": "2026-12-05T03:16:48+00:00",
+      "type": "stream",
+      "duration": 4401,
+      "status": "past",
+      "scheduledStart": "2026-12-05T02:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-05T01:59:32.000Z"
     },
     {
       "id": "kWK4kyk3724",
@@ -40,17 +51,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-05T12:00:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "84beXt2XQwg",
-      "title": "【ホロじゃん】ランクC++➡Bを目指せ🔥運値ゼロな雀鬼が初心者解説しつつやる朝の爽やかな麻雀🀄【博衣こより/ホロライブ】",
-      "published": "2026-12-04T12:09:56.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-05T02:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2026-12-05T01:59:32.000Z"
     },
     {
       "id": "GK4B2fdzl2c",

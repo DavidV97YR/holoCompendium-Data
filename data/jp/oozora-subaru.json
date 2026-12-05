@@ -8,16 +8,27 @@
     "bannerUrl": "https://yt3.googleusercontent.com/mBMQexEqBHnlUZvE0vq2sHLAW37Pp8pNIQ4rLZlFc6fzADoGMKiYrPqZ1gynW4gyvximE8dlWhY=s0",
     "subscriberCount": 2050000
   },
-  "lastUpdated": "2026-12-05T02:02:39.344Z",
+  "lastUpdated": "2026-12-05T04:02:31.019Z",
   "videoCount": 2283,
   "videos": [
+    {
+      "id": "KaiCLeB0hWI",
+      "title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
+      "published": "2026-12-05T02:41:54+00:00",
+      "type": "stream",
+      "duration": 5674,
+      "status": "past",
+      "scheduledStart": "2026-12-05T01:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T01:02:54.000Z"
+    },
     {
       "id": "AxGm4zrjcT0",
       "title": "【#真最終回】ロックマンXやるしゅばああああああああああああああああああああああああああああああああ！！！：Mega Man X Legacy Collection【ホロライブ/大空スバル】",
       "published": "2026-12-04T16:15:44.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-05T04:00:00.000Z",
       "typedBy": "innertube"
     },
@@ -31,17 +42,6 @@
       "scheduledStart": "2026-12-04T13:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-04T13:01:27.000Z"
-    },
-    {
-      "id": "KaiCLeB0hWI",
-      "title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
-      "published": "2026-12-03T17:03:34.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-05T01:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-05T01:02:54.000Z"
     },
     {
       "id": "78wnR8uh5Ts",
