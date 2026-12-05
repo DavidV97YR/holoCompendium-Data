@@ -6,9 +6,9 @@
     "slug": "oozora-subaru",
     "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_k5mjdt1wcbaYCXKwmDpVXmSGtOc-LH3WjIyUHVC4soP28",
     "bannerUrl": "https://yt3.googleusercontent.com/mBMQexEqBHnlUZvE0vq2sHLAW37Pp8pNIQ4rLZlFc6fzADoGMKiYrPqZ1gynW4gyvximE8dlWhY=s0",
-    "subscriberCount": 2040000
+    "subscriberCount": 2050000
   },
-  "lastUpdated": "2026-12-04T20:02:40.432Z",
+  "lastUpdated": "2026-12-05T02:02:39.344Z",
   "videoCount": 2283,
   "videos": [
     {
@@ -38,9 +38,10 @@
       "published": "2026-12-03T17:03:34.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-05T01:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T01:02:54.000Z"
     },
     {
       "id": "78wnR8uh5Ts",

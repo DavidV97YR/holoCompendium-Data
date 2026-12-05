@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/O8AT2TqQ__ZxIZcr4F5kTBGeEXe-1sdEfVAZX7L7znev8O1gtCqndxHUrGOOycVqZ9W3A9Nb=s0",
     "subscriberCount": 1040000
   },
-  "lastUpdated": "2026-12-04T18:19:21.292Z",
+  "lastUpdated": "2026-12-05T02:07:36.740Z",
   "videoCount": 727,
   "videos": [
+    {
+      "id": "yoTaYGcKPcA",
+      "title": "At the Crossroads | Shattered Legends | Episode 4",
+      "published": "2026-12-05T02:00:08+00:00",
+      "type": "video",
+      "duration": 0,
+      "status": "live",
+      "scheduledStart": "2026-12-05T02:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T02:00:08.000Z"
+    },
     {
       "id": "hxijeHGhBzs",
       "title": "We're finally an adult | The Legend of Zelda™: Ocarina of Time(Remake)",
@@ -107,16 +118,6 @@
       "scheduledStart": "2026-11-25T01:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-11-25T01:01:13.000Z"
-    },
-    {
-      "id": "yoTaYGcKPcA",
-      "title": "At the Crossroads | Shattered Legends | Episode 4",
-      "published": "2026-11-24T02:06:23.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-05T02:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "8lJA33qWFO0",
