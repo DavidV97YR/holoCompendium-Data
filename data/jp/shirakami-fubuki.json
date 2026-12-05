@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/sZR7H8ye0MmNeLXg70SypSOH45r_OAgA-IbJrqKRmwk4T1CkWAh5g0n6kGv5t8o29Swcc1DiUg=s0",
     "subscriberCount": 2690000
   },
-  "lastUpdated": "2026-12-05T10:02:15.870Z",
+  "lastUpdated": "2026-12-05T12:02:13.592Z",
   "videoCount": 3354,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "Magic of Love/白上フブキ.儒烏風亭らでん.綺々羅々ヴィヴィ(cover)",
       "published": "2026-12-05T10:00:11+00:00",
       "type": "video",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 219,
+      "status": "past",
       "scheduledStart": "2026-12-05T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T10:00:11.000Z"
     },
     {
       "id": "5N_UFA8K8bM",
@@ -27,9 +28,10 @@
       "published": "2026-12-05T07:41:43.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-05T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T11:01:17.000Z"
     },
     {
       "id": "vKco4Cg7MrA",
