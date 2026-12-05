@@ -1,7 +1,7 @@
 {
   "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
   "channelName": "Hyakuto Kyoko",
-  "lastUpdated": "2026-12-05T09:01:13.345Z",
+  "lastUpdated": "2026-12-05T10:01:27.813Z",
   "streams": {
     "BXeDsOkUwPc": 0,
     "Kw79D2tXn8U": 0,
@@ -945,8 +945,25 @@
       "milestone": 1
     },
     "d5qq9Ni6oZ0": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "$": 143.94,
+        "¥": 5680,
+        "MYR": 6,
+        "CRC": 2500,
+        "A$": 7,
+        "IDR": 50000,
+        "₩": 15000,
+        "SGD": 10,
+        "₱": 250,
+        "NT$": 75,
+        "THB": 100,
+        "ZAR": 35
+      },
+      "sc": 53,
+      "milestone": 5,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
     }
   }
 }
