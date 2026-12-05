@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/UvLAarOsnyYFmBW4CnB8gQAO_WjxhmR3GHzxLtEd2gC7vp0E6ngpCoWoRuZo0ymAP94WTELz=s0",
     "subscriberCount": 2290000
   },
-  "lastUpdated": "2026-12-05T13:31:03.958Z",
+  "lastUpdated": "2026-12-05T14:03:02.494Z",
   "videoCount": 1562,
   "videos": [
+    {
+      "id": "SbIYvwIxfwU",
+      "title": "#2【ド★初見】ゼルダの伝説 時のオカリナ リメイク 遊ぶ！",
+      "published": "2026-12-05T13:22:12+00:00",
+      "type": "stream",
+      "duration": 29066,
+      "status": "past",
+      "scheduledStart": "2026-12-05T05:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T05:00:41.000Z"
+    },
     {
       "id": "S6dWIJJMfhE",
       "title": "#3【ド★初見】ゼルダの伝説 時のオカリナ リメイク 遊ぶ！",
@@ -20,17 +31,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-06T05:00:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "SbIYvwIxfwU",
-      "title": "#2【ド★初見】ゼルダの伝説 時のオカリナ リメイク 遊ぶ！",
-      "published": "2026-12-04T16:54:22.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-05T05:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-05T05:00:41.000Z"
     },
     {
       "id": "ObaMXeycEsk",
@@ -59,7 +59,7 @@
       "title": "【#ホロdbd】みんなで遊ぶ！！！！！【ころね支店】",
       "published": "2026-12-03T15:03:23+00:00",
       "type": "stream",
-      "duration": 6952,
+      "duration": 6891,
       "status": "past",
       "scheduledStart": "2026-12-03T13:00:00.000Z",
       "typedBy": "innertube",
