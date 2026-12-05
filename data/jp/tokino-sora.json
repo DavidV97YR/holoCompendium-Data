@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/ZruRm2-7By3UtEQ75kyXF1RV_772WSVXCrhfZ1XgpGMjCOqH2g2ktH3Jd0baH7aXAT4K64bvMg=s0",
     "subscriberCount": 1360000
   },
-  "lastUpdated": "2026-12-05T07:01:44.361Z",
+  "lastUpdated": "2026-12-05T08:01:12.170Z",
   "videoCount": 2068,
   "videos": [
     {
@@ -27,10 +27,11 @@
       "title": "＃ ５　【ゼルダの伝説 時のオカリナ】さぁ、新たな冒険へ【ときのそら/ホロライブ】",
       "published": "2026-12-05T05:33:42.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 440,
+      "status": "past",
       "scheduledStart": "2026-12-05T06:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-05T06:33:20.000Z"
     },
     {
       "id": "gehiQDVMC2c",
