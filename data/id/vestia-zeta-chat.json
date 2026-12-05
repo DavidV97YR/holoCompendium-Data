@@ -1,7 +1,7 @@
 {
   "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
   "channelName": "Vestia Zeta",
-  "lastUpdated": "2026-12-03T13:01:28.723Z",
+  "lastUpdated": "2026-12-05T11:01:57.466Z",
   "streams": {
     "mRlzbsJDjeg": {
       "cur": {
@@ -15925,6 +15925,10 @@
       "gift": 1,
       "recv": 20,
       "sent": 20
+    },
+    "0Wm7EFJ6lIY": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
