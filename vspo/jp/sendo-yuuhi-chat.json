@@ -1,7 +1,7 @@
 {
   "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
   "channelName": "Sendo Yuuhi",
-  "lastUpdated": "2026-12-05T17:15:48.561Z",
+  "lastUpdated": "2026-12-05T18:01:55.848Z",
   "streams": {
     "Egj3NxuW5-c": {
       "cur": {
@@ -8265,8 +8265,13 @@
       "sent": 1
     },
     "0TV_L4DbpxY": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 6500
+      },
+      "sc": 8,
+      "gift": 2,
+      "recv": 21,
+      "sent": 21
     }
   }
 }
