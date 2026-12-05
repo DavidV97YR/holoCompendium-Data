@@ -1,7 +1,7 @@
 {
   "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
   "channelName": "Koseki Bijou",
-  "lastUpdated": "2026-12-05T05:01:14.424Z",
+  "lastUpdated": "2026-12-05T06:01:49.003Z",
   "streams": {
     "In43SMi0dPE": {
       "cur": {
@@ -16172,8 +16172,21 @@
       "sent": 6
     },
     "617bX4jkDlE": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "NT$": 150,
+        "$": 128.99,
+        "€": 5.99,
+        "HK$": 50,
+        "¥": 1000,
+        "£": 10
+      },
+      "sc": 15,
+      "sticker": 1,
+      "member": 2,
+      "milestone": 4,
+      "gift": 2,
+      "recv": 15,
+      "sent": 15
     }
   }
 }
