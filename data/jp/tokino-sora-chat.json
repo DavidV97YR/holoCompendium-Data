@@ -1,7 +1,7 @@
 {
   "channelId": "UCp6993wxpyDPHUpavwDFqgg",
   "channelName": "Tokino Sora",
-  "lastUpdated": "2026-12-06T16:01:24.919Z",
+  "lastUpdated": "2026-12-06T17:06:45.756Z",
   "streams": {
     "QYFokdBCPWs": {
       "e": "noreplay",
@@ -20760,6 +20760,20 @@
       "gift": 3,
       "recv": 16,
       "sent": 16
+    },
+    "1BT_PX_UIoQ": {
+      "cur": {
+        "¥": 10800,
+        "NT$": 150,
+        "₩": 5000
+      },
+      "sc": 16,
+      "sticker": 1,
+      "member": 6,
+      "milestone": 16,
+      "gift": 8,
+      "recv": 47,
+      "sent": 47
     }
   }
 }
