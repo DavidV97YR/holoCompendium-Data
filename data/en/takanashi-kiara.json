@@ -8,16 +8,27 @@
     "bannerUrl": "https://yt3.googleusercontent.com/etTxNyV-Ex52BMiKXuSIMHu9reDymW_xa0BKz9a151VrEDHKzXj30yIUuVuNZcCKQDQ9o2GQ=s0",
     "subscriberCount": 1660000
   },
-  "lastUpdated": "2026-12-06T19:30:51.091Z",
+  "lastUpdated": "2026-12-06T20:06:12.629Z",
   "videoCount": 1794,
   "videos": [
+    {
+      "id": "dUf5g_C57os",
+      "title": "【HANDCAM DIY】making an advent wreath (1 week late) !!! HAPPY HOLIDAYS #kfp #キアライブ",
+      "published": "2026-12-06T19:16:49+00:00",
+      "type": "stream",
+      "duration": 12794,
+      "status": "past",
+      "scheduledStart": "2026-12-06T15:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T15:31:51.000Z"
+    },
     {
       "id": "Avc-66xRmMY",
       "title": "【MEMBERS ONLY】THUNDERBOLTS WATCHALONG",
       "published": "2026-12-06T19:05:36.000Z",
       "type": "member",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-06T20:00:00.000Z",
       "typedBy": "innertube"
     },
@@ -29,17 +40,6 @@
       "duration": 408,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "dUf5g_C57os",
-      "title": "【HANDCAM DIY】making an advent wreath (1 week late) !!! HAPPY HOLIDAYS #kfp #キアライブ",
-      "published": "2026-12-05T21:39:26.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-06T15:30:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-06T15:31:51.000Z"
     },
     {
       "id": "gXnEXA9o6gA",
