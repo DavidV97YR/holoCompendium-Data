@@ -8,18 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zKD5BdupX59MQphlisd2ZswiBeuoC5TfcnW92BN--hjkJ2VlpzJJiw0nrZr1PMXKgcNEHLQVWJs=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-06T09:01:05.162Z",
+  "lastUpdated": "2026-12-06T10:04:54.361Z",
   "videoCount": 3625,
   "videos": [
+    {
+      "id": "Y42wUHYphYE",
+      "title": "【DQM4】最新作！ドラクエモンスターズ4でビアンカ＆フローラと旅に出る！！！！！【博衣こより/ホロライブ】※ネタバレを含みます",
+      "published": "2026-12-06T09:29:39+00:00",
+      "type": "stream",
+      "duration": 25659,
+      "status": "past",
+      "scheduledStart": "2026-12-06T02:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T02:01:20.000Z"
+    },
     {
       "id": "3OkIJFgHlf4",
       "title": "【ホロじゃん】ランクB耐久🔥運値ゼロな雀鬼が勝ったらBに上がる麻雀🀄【博衣こより/ホロライブ】",
       "published": "2026-12-06T01:59:25.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-06T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T09:59:27.000Z"
     },
     {
       "id": "yXY2iycRues",
@@ -71,17 +83,6 @@
       "duration": 38,
       "status": "past",
       "typedBy": "innertube"
-    },
-    {
-      "id": "Y42wUHYphYE",
-      "title": "【DQM4】最新作！ドラクエモンスターズ4でビアンカ＆フローラと旅に出る！！！！！【博衣こより/ホロライブ】※ネタバレを含みます",
-      "published": "2026-12-03T14:55:40.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-06T02:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-06T02:01:20.000Z"
     },
     {
       "id": "_3u56KwWnUo",
