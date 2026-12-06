@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/8Nlha957UDRf6M8qAg8WGrHo5FH2aWjDs2hXBkGIjn4HoffmDLTcLv1NsOVmaMHYGNv_VH1EaZM=s0",
     "subscriberCount": 548000
   },
-  "lastUpdated": "2026-12-06T08:00:36.248Z",
+  "lastUpdated": "2026-12-06T08:08:57.419Z",
   "videoCount": 1003,
   "videos": [
     {
@@ -19,6 +19,17 @@
       "duration": 23,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "gchkUiKikLQ",
+      "title": "【鳴潮】初見で鳴潮プレイする！【ホロライブ  響咲リオナ】",
+      "published": "2026-12-06T06:46:25+00:00",
+      "type": "stream",
+      "duration": 12716,
+      "status": "past",
+      "scheduledStart": "2026-12-06T03:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-06T03:00:16.000Z"
     },
     {
       "id": "paLc_0flUyc",
@@ -121,17 +132,6 @@
       "duration": 10,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "gchkUiKikLQ",
-      "title": "【鳴潮】初見で鳴潮プレイする！【ホロライブ  響咲リオナ】",
-      "published": "2026-11-28T12:47:54.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-06T03:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2026-12-06T03:00:16.000Z"
     },
     {
       "id": "58HYCSWLRk0",
