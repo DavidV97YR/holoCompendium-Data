@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 76800
   },
-  "lastUpdated": "2026-12-06T12:09:39.563Z",
+  "lastUpdated": "2026-12-06T14:10:07.923Z",
   "videoCount": 443,
   "videos": [
+    {
+      "id": "ce0ereb-guk",
+      "title": "【Minecraft】マイクラ初心者だけど、夢はでっかくエンドラ討伐！ #1【#アクロラマイクラ】#ACHRORA",
+      "published": "2026-12-06T12:26:02+00:00",
+      "type": "stream",
+      "duration": 11746,
+      "status": "past",
+      "scheduledStart": "2026-12-06T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T09:01:03.000Z"
+    },
     {
       "id": "zu72X8v7Uas",
       "title": "買ったばかりの包丁を泥棒に向けるひなみ  #ACHRORA #由比河ひなみ #mekpark #切り抜き #shorts #ぴよつまみ",
@@ -52,17 +63,6 @@
       "typedBy": "data-api"
     },
     {
-      "id": "ce0ereb-guk",
-      "title": "【Minecraft】マイクラ初心者だけど、夢はでっかくエンドラ討伐！ #1【#アクロラマイクラ】#ACHRORA",
-      "published": "2026-12-04T16:00:05.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-06T09:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-06T09:01:03.000Z"
-    },
-    {
       "id": "oGQ4Na9-xfQ",
       "title": "【ドラゴンクエストモンスターズ４】人生初のDQM😆✨どっちの美少女を選ぼう…🤔💭枯れ木の国のビアンカ・フローラ #1【#琉海垣りらら #りららだいびんぐ】※ネタバレあり",
       "published": "2026-12-04T10:23:18+00:00",
@@ -81,7 +81,8 @@
       "duration": 0,
       "status": "live",
       "scheduledStart": "2026-12-06T12:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T12:21:40.000Z"
     },
     {
       "id": "KHSi9yDglYU",
