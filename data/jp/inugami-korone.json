@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/UvLAarOsnyYFmBW4CnB8gQAO_WjxhmR3GHzxLtEd2gC7vp0E6ngpCoWoRuZo0ymAP94WTELz=s0",
     "subscriberCount": 2290000
   },
-  "lastUpdated": "2026-12-06T00:03:06.235Z",
+  "lastUpdated": "2026-12-06T06:03:10.064Z",
   "videoCount": 1562,
   "videos": [
     {
@@ -28,9 +28,10 @@
       "published": "2026-12-05T13:16:28.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-06T05:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-06T05:01:31.000Z"
     },
     {
       "id": "ObaMXeycEsk",
