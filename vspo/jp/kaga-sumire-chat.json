@@ -1,7 +1,7 @@
 {
   "channelId": "UCyLGcqYs7RsBb3L0SJfzGYA",
   "channelName": "Kaga Sumire",
-  "lastUpdated": "2026-12-06T12:03:43.089Z",
+  "lastUpdated": "2026-12-06T19:02:31.593Z",
   "streams": {
     "U9YP0EIdyTI": {
       "cur": {
@@ -11588,6 +11588,10 @@
       "gift": 2,
       "recv": 2,
       "sent": 2
+    },
+    "_rwWgySNVyE": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
