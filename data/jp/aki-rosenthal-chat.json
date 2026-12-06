@@ -1,7 +1,7 @@
 {
   "channelId": "UCFTLzh12_nrtzqBPsTCqenA",
   "channelName": "Aki Rosenthal",
-  "lastUpdated": "2026-12-05T23:02:19.131Z",
+  "lastUpdated": "2026-12-06T00:01:19.536Z",
   "streams": {
     "5OOczqslniI": {
       "cur": {
@@ -23789,8 +23789,17 @@
       "sent": 27
     },
     "p5QP6zxhkB4": {
-      "e": "noreplay",
-      "n": 15
+      "cur": {
+        "¥": 33990,
+        "NT$": 3000,
+        "$": 5
+      },
+      "sc": 24,
+      "member": 1,
+      "milestone": 7,
+      "gift": 9,
+      "recv": 37,
+      "sent": 37
     }
   }
 }
