@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/iT1ZyxP8mUIpXrSD0gsOzGJTWSoIqUhkNwM07tsgaq0Zw-_LLrToxpcFcFAFq5BycHebljvP9w=s0",
     "subscriberCount": 1360000
   },
-  "lastUpdated": "2026-12-07T09:30:47.783Z",
+  "lastUpdated": "2026-12-07T12:03:00.950Z",
   "videoCount": 1708,
   "videos": [
     {
@@ -69,10 +69,11 @@
       "title": "【３D LIVE】WOLF DREAM ✨ 重大告知＆ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
       "published": "2026-12-03T12:14:01.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3643,
+      "status": "past",
       "scheduledStart": "2026-12-07T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-07T10:57:47.000Z"
     },
     {
       "id": "y09F57NdKNo",
