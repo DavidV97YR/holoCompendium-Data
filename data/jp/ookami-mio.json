@@ -8,28 +8,41 @@
     "bannerUrl": "https://yt3.googleusercontent.com/iT1ZyxP8mUIpXrSD0gsOzGJTWSoIqUhkNwM07tsgaq0Zw-_LLrToxpcFcFAFq5BycHebljvP9w=s0",
     "subscriberCount": 1360000
   },
-  "lastUpdated": "2026-12-07T12:03:00.950Z",
+  "lastUpdated": "2026-12-07T14:02:47.925Z",
   "videoCount": 1708,
   "videos": [
     {
+      "id": "59EByrvhE_w",
+      "title": "【３D LIVE】WOLF DREAM ✨ 重大告知＆ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
+      "published": "2026-12-07T12:05:59+00:00",
+      "type": "stream",
+      "duration": 3643,
+      "status": "past",
+      "scheduledStart": "2026-12-07T11:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-07T10:57:47.000Z"
+    },
+    {
       "id": "tCV4RsWxYMU",
-      "title": "？？？  /  大神ミオ. official MV",
-      "published": "2026-12-07T08:59:47.000Z",
+      "title": "光の礫  /  大神ミオ. official MV",
+      "published": "2026-12-07T12:05:10+00:00",
       "type": "video",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 254,
+      "status": "past",
       "scheduledStart": "2026-12-07T12:05:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-07T12:05:10.000Z"
     },
     {
       "id": "lv73SG-HX6w",
       "title": "【 メンバーシップ限定 】８周年記念ライブアンコール🌟【 #大神ミオ周年記念ライブ2026 】",
       "published": "2026-12-07T07:04:39.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 1100,
+      "status": "past",
       "scheduledStart": "2026-12-07T12:15:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-07T12:15:16.000Z"
     },
     {
       "id": "esr5gRwsX2o",
@@ -63,17 +76,6 @@
       "scheduledStart": "2026-12-04T13:00:00.000Z",
       "actualStart": "2026-12-04T12:59:41.000Z",
       "typedBy": "data-api"
-    },
-    {
-      "id": "59EByrvhE_w",
-      "title": "【３D LIVE】WOLF DREAM ✨ 重大告知＆ゲストあり✨【 #大神ミオ周年記念ライブ2026 】",
-      "published": "2026-12-03T12:14:01.000Z",
-      "type": "stream",
-      "duration": 3643,
-      "status": "past",
-      "scheduledStart": "2026-12-07T11:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-07T10:57:47.000Z"
     },
     {
       "id": "y09F57NdKNo",
