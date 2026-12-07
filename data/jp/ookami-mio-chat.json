@@ -1,7 +1,7 @@
 {
   "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
   "channelName": "Ookami Mio",
-  "lastUpdated": "2026-12-07T01:01:56.107Z",
+  "lastUpdated": "2026-12-07T15:03:32.196Z",
   "streams": {
     "8el7kOW8qp0": {
       "cur": {
@@ -19060,6 +19060,40 @@
       "gift": 2,
       "recv": 21,
       "sent": 21
+    },
+    "tCV4RsWxYMU": {
+      "cur": {
+        "¥": 3130,
+        "$": 5
+      },
+      "sc": 4,
+      "sticker": 1,
+      "member": 12,
+      "milestone": 13,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
+    },
+    "59EByrvhE_w": {
+      "cur": {
+        "¥": 309318,
+        "MYR": 321,
+        "$": 22.6,
+        "₩": 15000,
+        "CA$": 11.3,
+        "NT$": 2090,
+        "HK$": 100,
+        "₱": 125,
+        "SGD": 50,
+        "IDR": 1000000
+      },
+      "sc": 132,
+      "sticker": 3,
+      "member": 56,
+      "milestone": 702,
+      "gift": 47,
+      "recv": 394,
+      "sent": 411
     }
   }
 }

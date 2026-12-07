@@ -1,7 +1,7 @@
 {
   "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
   "channelName": "Ginjo Saine",
-  "lastUpdated": "2026-12-07T01:02:26.375Z",
+  "lastUpdated": "2026-12-07T15:04:25.173Z",
   "streams": {
     "Nfi2Behdzwg": {
       "cur": {
@@ -2083,6 +2083,10 @@
       "gift": 2,
       "recv": 15,
       "sent": 15
+    },
+    "9oMFLx4bxNU": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
