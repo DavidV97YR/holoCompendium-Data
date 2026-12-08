@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/UvLAarOsnyYFmBW4CnB8gQAO_WjxhmR3GHzxLtEd2gC7vp0E6ngpCoWoRuZo0ymAP94WTELz=s0",
     "subscriberCount": 2290000
   },
-  "lastUpdated": "2026-12-08T06:06:25.352Z",
+  "lastUpdated": "2026-12-08T12:02:59.367Z",
   "videoCount": 1563,
   "videos": [
     {
@@ -17,16 +17,17 @@
       "published": "2026-12-07T06:16:12.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-08T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-08T11:02:28.000Z"
     },
     {
       "id": "S6dWIJJMfhE",
       "title": "#3【ド★初見】ゼルダの伝説 時のオカリナ リメイク 遊ぶ！",
       "published": "2026-12-06T13:41:54+00:00",
       "type": "stream",
-      "duration": 29244,
+      "duration": 29167,
       "status": "past",
       "scheduledStart": "2026-12-06T05:00:00.000Z",
       "typedBy": "innertube",
