@@ -1,7 +1,7 @@
 {
   "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
   "channelName": "Kurumi Noah",
-  "lastUpdated": "2026-12-08T09:01:30.103Z",
+  "lastUpdated": "2026-12-08T10:01:48.540Z",
   "streams": {
     "NrEWpd5yA8o": {
       "cur": {
@@ -22522,8 +22522,11 @@
       "member": 1
     },
     "DYX7_MDYgio": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "¥": 8666,
+        "NT$": 75
+      },
+      "sc": 15
     }
   }
 }
