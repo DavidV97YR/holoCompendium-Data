@@ -1,7 +1,7 @@
 {
   "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
   "channelName": "Pavolia Reine",
-  "lastUpdated": "2026-12-08T11:01:43.430Z",
+  "lastUpdated": "2026-12-08T12:01:33.353Z",
   "streams": {
     "ZlnsUgMrOIc": {
       "milestone": 1
@@ -23778,7 +23778,7 @@
     },
     "gBObRqEYDm4": {
       "e": "noreplay",
-      "n": 35
+      "n": 36
     },
     "ocaQUi85bRA": {
       "cur": {
@@ -23835,8 +23835,15 @@
       "sent": 4
     },
     "GXkLeM-Wz4M": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "HK$": 50
+      },
+      "sc": 1,
+      "member": 1,
+      "milestone": 3,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
