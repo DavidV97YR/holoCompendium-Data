@@ -1,7 +1,7 @@
 {
   "channelId": "UCUKD-uaobj9jiqB-VXt71mA",
   "channelName": "Shishiro Botan",
-  "lastUpdated": "2026-12-03T17:08:25.083Z",
+  "lastUpdated": "2026-12-08T17:06:19.417Z",
   "streams": {
     "GgCngKC9aPk": {
       "member": 1,
@@ -18865,6 +18865,18 @@
       },
       "sc": 2,
       "member": 1
+    },
+    "8ac89Qe5H8k": {
+      "cur": {
+        "¥": 20160,
+        "NT$": 300,
+        "HK$": 50
+      },
+      "sc": 35,
+      "member": 1,
+      "gift": 4,
+      "recv": 15,
+      "sent": 20
     }
   }
 }

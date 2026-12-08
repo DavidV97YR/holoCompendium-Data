@@ -1,7 +1,7 @@
 {
   "channelId": "UCTvHWSfBZgtxE4sILOaurIQ",
   "channelName": "Vestia Zeta",
-  "lastUpdated": "2026-12-07T15:01:28.281Z",
+  "lastUpdated": "2026-12-08T17:02:22.398Z",
   "streams": {
     "mRlzbsJDjeg": {
       "cur": {
@@ -15955,6 +15955,26 @@
       "sc": 2,
       "member": 1,
       "milestone": 3,
+      "gift": 3,
+      "recv": 7,
+      "sent": 7
+    },
+    "dYbFJKjbl1E": {
+      "cur": {
+        "IDR": 340000,
+        "$": 10,
+        "HK$": 25,
+        "NT$": 750,
+        "¥": 2000,
+        "THB": 100,
+        "CA$": 4,
+        "CZK": 100,
+        "₩": 10000,
+        "SGD": 5,
+        "₱": 125
+      },
+      "sc": 21,
+      "milestone": 5,
       "gift": 3,
       "recv": 7,
       "sent": 7

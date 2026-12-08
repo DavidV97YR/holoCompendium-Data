@@ -1,7 +1,7 @@
 {
   "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
   "channelName": "Pavolia Reine",
-  "lastUpdated": "2026-12-08T12:01:33.353Z",
+  "lastUpdated": "2026-12-08T17:02:16.247Z",
   "streams": {
     "ZlnsUgMrOIc": {
       "milestone": 1
@@ -23844,6 +23844,10 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "vhTtUWpu3uo": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
