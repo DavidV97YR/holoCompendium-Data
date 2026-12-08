@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/RrSQcWKgnUWc6d5er-RJTZv_6I6PD8635RYKnkUyMJDio7pnAVN1HlS20SYzWCHoO26z7Q_6dg=s0",
     "subscriberCount": 1420000
   },
-  "lastUpdated": "2026-12-08T14:05:39.415Z",
+  "lastUpdated": "2026-12-08T18:05:33.080Z",
   "videoCount": 1855,
   "videos": [
     {
@@ -38,10 +38,11 @@
       "title": "【#myholoROKU】 6 YEARS WITH HOLORO!! 【Kureiji Ollie】",
       "published": "2026-12-05T10:04:24.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3836,
+      "status": "past",
       "scheduledStart": "2026-12-08T16:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-08T16:33:23.000Z"
     },
     {
       "id": "gX34ebOzWo0",
