@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/lS_8xng9FBW43-gQbWyBkQjMKId6Vi0ECeEEup6lXJ582V_k5nsONUcmhudOBnQFuVOIofH3=s0",
     "subscriberCount": 465000
   },
-  "lastUpdated": "2026-12-09T12:01:14.724Z",
+  "lastUpdated": "2026-12-09T14:13:38.437Z",
   "videoCount": 1010,
   "videos": [
+    {
+      "id": "3Xu7CW6L4Nk",
+      "title": "【VALORANT】今ACT昇格戦全負け【ぶいすぽっ！ / 紡木こかげ】",
+      "published": "2026-12-09T13:47:50+00:00",
+      "type": "stream",
+      "duration": 44285,
+      "status": "past",
+      "scheduledStart": "2026-12-09T00:45:00.000Z",
+      "actualStart": "2026-12-09T00:51:05.000Z",
+      "typedBy": "data-api"
+    },
     {
       "id": "HyzazKzUxsE",
       "title": "【Trash Day】みんなと協力ゲーム / w ぶいすぽメンバー【ぶいすぽっ！ / 紡木こかげ】",
       "published": "2026-12-09T11:51:47.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-09T13:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "3Xu7CW6L4Nk",
-      "title": "【VALORANT】今ACT昇格戦全負け【ぶいすぽっ！ / 紡木こかげ】",
-      "published": "2026-12-09T00:36:26.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-09T00:45:00.000Z",
-      "actualStart": "2026-12-09T00:51:05.000Z",
-      "typedBy": "data-api"
+      "scheduledStart": "2026-12-09T13:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-09T13:39:10.000Z"
     },
     {
       "id": "OUkOLh1qf9U",

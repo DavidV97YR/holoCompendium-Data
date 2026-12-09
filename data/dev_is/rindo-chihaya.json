@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/2yCr6QdH7x8jO3GVo2CTTVJ-4MV1OKevNF631NkLMHejF4PpUnvXuQFxBjyzm0j3p2Kx1XjylEU=s0",
     "subscriberCount": 634000
   },
-  "lastUpdated": "2026-12-09T14:00:39.210Z",
+  "lastUpdated": "2026-12-09T14:09:39.264Z",
   "videoCount": 912,
   "videos": [
     {
@@ -26,10 +26,11 @@
       "title": "【メンバー限定 】好きなことしてすごそう～～！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
       "published": "2026-12-09T13:04:10.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 1123,
+      "status": "past",
       "actualStart": "2026-12-09T13:18:13.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-09T13:15:00.000Z"
     },
     {
       "id": "BHSv_C1SgAw",

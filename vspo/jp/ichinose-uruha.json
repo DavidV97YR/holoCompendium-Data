@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/n4EhW4JxCJxO4l6shT0qwUhe0s5ma5-IWu-6Uf7iXUAJ88JuNAOirG7lxxrQAChIjKTsiuzW=s0",
     "subscriberCount": 775000
   },
-  "lastUpdated": "2026-12-09T10:10:44.494Z",
+  "lastUpdated": "2026-12-09T14:11:35.444Z",
   "videoCount": 2484,
   "videos": [
+    {
+      "id": "rB5mwnwlIng",
+      "title": "【APEX】ダイヤ帯おじゃましもす・・・【ぶいすぽ/一ノ瀬うるは】",
+      "published": "2026-12-09T12:35:30+00:00",
+      "type": "stream",
+      "duration": 13596,
+      "status": "past",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-09T08:30:00.000Z",
+      "actualStart": "2026-12-09T08:34:54.000Z"
+    },
     {
       "id": "umdyW8y79C0",
       "title": "【Trash Day】メンバーと協力アドべるぞ(^^)/【ぶいすぽ/一ノ瀬うるは】",
       "published": "2026-12-09T08:27:50.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-09T13:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "rB5mwnwlIng",
-      "title": "【APEX】ダイヤ帯おじゃましもす・・・【ぶいすぽ/一ノ瀬うるは】",
-      "published": "2026-12-09T08:23:00.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
+      "scheduledStart": "2026-12-09T13:30:00.000Z",
       "typedBy": "innertube",
-      "scheduledStart": "2026-12-09T08:30:00.000Z",
-      "actualStart": "2026-12-09T08:34:54.000Z"
+      "actualStart": "2026-12-09T13:37:05.000Z"
     },
     {
       "id": "kkjUB7Fc8mU",

@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/_bW2F17SBjEfQVh6r1TwyBvuLDl0ANqH5pXxpWh6GNXIQMtR0VMhx_CZF0R8PEmpqHd5hvkWY6c=s0",
     "subscriberCount": 583000
   },
-  "lastUpdated": "2026-12-09T13:31:11.901Z",
+  "lastUpdated": "2026-12-09T14:12:09.723Z",
   "videoCount": 1625,
   "videos": [
     {
@@ -17,16 +17,18 @@
       "published": "2026-12-09T13:13:30.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "status": "live",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-09T13:30:00.000Z",
+      "actualStart": "2026-12-09T13:37:05.000Z"
     },
     {
       "id": "xyh8jgpjy6E",
       "title": "【APEX】撃ち合いがんばるぞ！/でゅくし、うるは先輩【ぶいすぽっ！/英リサ】",
-      "published": "2026-12-09T08:21:57.000Z",
+      "published": "2026-12-09T12:57:19+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 14504,
+      "status": "past",
       "typedBy": "innertube",
       "scheduledStart": "2026-12-09T08:30:00.000Z",
       "actualStart": "2026-12-09T08:34:56.000Z"
