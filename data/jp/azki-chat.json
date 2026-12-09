@@ -1,7 +1,7 @@
 {
   "channelId": "UC0TXe_LYZ4scaW2XMyi5_kw",
   "channelName": "AZKi",
-  "lastUpdated": "2026-12-04T17:06:37.605Z",
+  "lastUpdated": "2026-12-09T17:05:41.434Z",
   "streams": {
     "KPY2ervRp-0": {
       "cur": {
@@ -11565,6 +11565,23 @@
       "gift": 2,
       "recv": 25,
       "sent": 25
+    },
+    "igVya3UHPuY": {
+      "cur": {
+        "¥": 72969,
+        "NT$": 1175,
+        "$": 131.99,
+        "MYR": 21,
+        "₩": 125000,
+        "HK$": 75
+      },
+      "sc": 131,
+      "sticker": 2,
+      "member": 9,
+      "milestone": 42,
+      "gift": 9,
+      "recv": 58,
+      "sent": 59
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
   "channelName": "Ayunda Risu",
-  "lastUpdated": "2026-12-07T13:01:25.880Z",
+  "lastUpdated": "2026-12-09T17:04:26.215Z",
   "streams": {
     "qlYLSPbryjg": {
       "cur": {
@@ -16977,6 +16977,17 @@
       "gift": 5,
       "recv": 111,
       "sent": 111
+    },
+    "yAf0j59Jo1Q": {
+      "cur": {
+        "IDR": 204000
+      },
+      "sc": 5,
+      "member": 2,
+      "milestone": 2,
+      "gift": 4,
+      "recv": 35,
+      "sent": 35
     }
   }
 }
