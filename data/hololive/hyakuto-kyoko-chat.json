@@ -1,7 +1,7 @@
 {
   "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
   "channelName": "Hyakuto Kyoko",
-  "lastUpdated": "2026-12-09T17:04:19.813Z",
+  "lastUpdated": "2026-12-10T05:01:49.366Z",
   "streams": {
     "BXeDsOkUwPc": 0,
     "Kw79D2tXn8U": 0,
@@ -1007,6 +1007,21 @@
     "X6eQMkkiezs": {
       "member": 1,
       "milestone": 3,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
+    },
+    "a-m97s85AoA": {
+      "cur": {
+        "₱": 250,
+        "¥": 2200,
+        "$": 86.97,
+        "MYR": 6,
+        "PLN": 25
+      },
+      "sc": 19,
+      "member": 4,
+      "milestone": 4,
       "gift": 1,
       "recv": 1,
       "sent": 1
