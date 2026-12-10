@@ -1,7 +1,7 @@
 {
   "channelId": "UC5CwaMl1eIgY8h02uZw7u8A",
   "channelName": "Hoshimachi Suisei",
-  "lastUpdated": "2026-12-09T15:04:32.204Z",
+  "lastUpdated": "2026-12-10T15:07:31.092Z",
   "streams": {
     "jIYmEBX58hs": {
       "e": "noreplay",
@@ -10029,6 +10029,19 @@
       "recv": 3,
       "sent": 3
     },
-    "vPuFd6XJcM4": 0
+    "vPuFd6XJcM4": 0,
+    "XZL47FYwMfI": {
+      "cur": {
+        "NT$": 75,
+        "¥": 18949,
+        "₩": 6000,
+        "IDR": 100000
+      },
+      "sc": 25,
+      "member": 22,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
+    }
   }
 }

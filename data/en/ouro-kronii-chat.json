@@ -1,7 +1,7 @@
 {
   "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
   "channelName": "Ouro Kronii",
-  "lastUpdated": "2026-12-06T09:04:56.595Z",
+  "lastUpdated": "2026-12-10T15:05:38.029Z",
   "streams": {
     "_DbU-jizOho": {
       "cur": {
@@ -14930,6 +14930,24 @@
       "gift": 7,
       "recv": 20,
       "sent": 20
+    },
+    "T50ChEzFJDM": {
+      "cur": {
+        "NZ$": 12,
+        "$": 76.98,
+        "R$": 10,
+        "SGD": 10,
+        "MYR": 30,
+        "₩": 10000,
+        "€": 5
+      },
+      "sc": 17,
+      "sticker": 1,
+      "member": 1,
+      "milestone": 2,
+      "gift": 5,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
