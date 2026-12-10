@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/IfFOR2qsXn8NaqpzsoxL_vU2WXEc-q8C1VRbVtUYXE-5ehhRJybRbLrC9_h3Bd42OSPJ2Xz59Q=s0",
     "subscriberCount": 1030000
   },
-  "lastUpdated": "2026-12-10T12:11:46.003Z",
+  "lastUpdated": "2026-12-10T16:13:33.371Z",
   "videoCount": 1888,
   "videos": [
     {
       "id": "v7DtIV8Bc54",
       "title": "【 Apex Legends 】今日はアロエヨーグルトの日だよ w/でゅーく、渋ハル【ぶいすぽっ!/橘ひなの】",
-      "published": "2026-12-10T06:28:23.000Z",
+      "published": "2026-12-10T15:44:10+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 30819,
+      "status": "past",
       "typedBy": "innertube",
       "scheduledStart": "2026-12-10T06:30:00.000Z",
       "actualStart": "2026-12-10T06:32:27.000Z"
@@ -18852,7 +18852,8 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2027-11-10T15:00:00.000Z"
+      "scheduledStart": "2027-11-10T15:00:00.000Z",
+      "missStreak": 1
     },
     {
       "id": "5ksFWlKxUkg",
