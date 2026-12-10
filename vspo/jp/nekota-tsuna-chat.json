@@ -1,7 +1,7 @@
 {
   "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
   "channelName": "Nekota Tsuna",
-  "lastUpdated": "2026-12-10T13:04:27.520Z",
+  "lastUpdated": "2026-12-10T14:01:25.687Z",
   "streams": {
     "cCidd8wC3HA": {
       "cur": {
@@ -10862,8 +10862,11 @@
       "member": 1
     },
     "f3iRA5rpD9k": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 320,
+        "NT$": 300
+      },
+      "sc": 3
     }
   }
 }
