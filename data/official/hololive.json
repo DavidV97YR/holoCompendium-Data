@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 2990000
   },
-  "lastUpdated": "2026-12-10T10:01:09.125Z",
+  "lastUpdated": "2026-12-10T10:14:37.430Z",
   "videoCount": 2174,
   "videos": [
     {
@@ -19,6 +19,17 @@
       "duration": 45,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "svH8tZwMzK4",
+      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
+      "published": "2026-12-10T09:00:09+00:00",
+      "type": "video",
+      "duration": 1813,
+      "status": "past",
+      "scheduledStart": "2026-12-10T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-10T09:00:09.000Z"
     },
     {
       "id": "iNVBAabvQ20",
@@ -45,16 +56,6 @@
       "type": "member",
       "duration": 1124,
       "status": "past",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "svH8tZwMzK4",
-      "title": "【熱弁】メガネで世界を救う……【#メガネクイーン選手権】",
-      "published": "2026-12-08T07:54:28.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-10T09:00:00.000Z",
       "typedBy": "innertube"
     },
     {
