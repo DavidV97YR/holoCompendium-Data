@@ -1,7 +1,7 @@
 {
   "channelId": "UCp-5t9SrOQwXMU7iIjQfARg",
   "channelName": "Ookami Mio",
-  "lastUpdated": "2026-12-08T17:05:46.433Z",
+  "lastUpdated": "2026-12-11T17:06:58.128Z",
   "streams": {
     "8el7kOW8qp0": {
       "cur": {
@@ -19110,6 +19110,18 @@
       "gift": 45,
       "recv": 242,
       "sent": 244
+    },
+    "W8IERWO7P2Y": {
+      "cur": {
+        "¥": 5000,
+        "NT$": 75
+      },
+      "sc": 8,
+      "member": 3,
+      "milestone": 8,
+      "gift": 2,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
