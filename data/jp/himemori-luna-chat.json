@@ -1,7 +1,7 @@
 {
   "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
   "channelName": "Himemori Luna",
-  "lastUpdated": "2026-12-10T11:01:16.721Z",
+  "lastUpdated": "2026-12-11T15:05:33.588Z",
   "streams": {
     "eqVTJnrlhFc": {
       "cur": {
@@ -17358,6 +17358,10 @@
       "recv": 80,
       "sent": 80
     },
-    "3GOncdL3DiA": 0
+    "3GOncdL3DiA": 0,
+    "rrIV1QBU_GA": {
+      "e": "noreplay",
+      "n": 1
+    }
   }
 }
