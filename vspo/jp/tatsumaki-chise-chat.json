@@ -1,7 +1,7 @@
 {
   "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
   "channelName": "Tatsumaki Chise",
-  "lastUpdated": "2026-12-11T17:12:15.567Z",
+  "lastUpdated": "2026-12-11T18:01:28.777Z",
   "streams": {
     "8Kx9bnMlRCw": {
       "cur": {
@@ -2471,8 +2471,8 @@
       "member": 6
     },
     "lvDRAepEftg": {
-      "e": "noreplay",
-      "n": 1
+      "e": "http403",
+      "n": 2
     }
   }
 }
