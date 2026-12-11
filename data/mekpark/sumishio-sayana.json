@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 77300
   },
-  "lastUpdated": "2026-12-11T10:09:47.532Z",
+  "lastUpdated": "2026-12-11T12:09:52.371Z",
   "videoCount": 455,
   "videos": [
+    {
+      "id": "jlcFqT9EACY",
+      "title": "【りらら生誕前記念】りらら愛を語りながら、秘密の作業をします🔨※琉海垣りららはまだ閲覧禁止！【墨汐さやな×由比河ひなみ】#ACHRORA",
+      "published": "2026-12-11T11:21:26+00:00",
+      "type": "stream",
+      "duration": 5512,
+      "status": "past",
+      "scheduledStart": "2026-12-11T08:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-11T08:03:11.000Z"
+    },
     {
       "id": "WOs8jsBpJYc",
       "title": "【ポケモンダイパリメイク】ポケモン初心者、そろそろ自転車と秘密基地が欲しいお年頃ポタ！#3【初見プレイ】#ひなみ通信 #由比河ひなみ",
@@ -63,17 +74,6 @@
       "duration": 20,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "jlcFqT9EACY",
-      "title": "【りらら生誕前記念】りらら愛を語りながら、秘密の作業をします🔨※琉海垣りららはまだ閲覧禁止！【墨汐さやな×由比河ひなみ】#ACHRORA",
-      "published": "2026-12-10T06:29:38.000Z",
-      "type": "stream",
-      "duration": 5512,
-      "status": "past",
-      "scheduledStart": "2026-12-11T08:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-11T08:03:11.000Z"
     },
     {
       "id": "Tc_Oo5GJHnQ",
@@ -457,9 +457,10 @@
       "published": "2026-11-25T07:33:40.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-11T12:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-11T12:00:09.000Z"
     },
     {
       "id": "4K1C3PYOI-Q",
