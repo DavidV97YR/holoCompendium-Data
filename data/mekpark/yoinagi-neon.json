@@ -8,13 +8,13 @@
     "bannerUrl": "https://yt3.googleusercontent.com/0_7eoGziREZ_4HR5nV-Wg8EoK8bEQMNm0nVk3TTdlsiwzbIkACYGogjumTO51jTUpKQCCa9OmtQ=s0",
     "subscriberCount": 126000
   },
-  "lastUpdated": "2026-12-11T08:09:18.156Z",
+  "lastUpdated": "2026-12-11T10:09:27.728Z",
   "videoCount": 331,
   "videos": [
     {
       "id": "co8i87WSshE",
       "title": "【ピアノ特訓】今日も元気に練習練習！！【 #UNIT_B / #玲銘ミラ】",
-      "published": "2026-12-11T03:05:52.000Z",
+      "published": "2026-12-11T08:13:43+00:00",
       "type": "stream",
       "duration": 7713,
       "status": "past",
@@ -105,9 +105,10 @@
       "published": "2026-12-05T10:51:03.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-11T09:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-11T09:02:49.000Z"
     },
     {
       "id": "irE4c5EUNoI",

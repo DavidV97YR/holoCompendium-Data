@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/A7HABJbkFvIMWyQeTAQ51LFKuZlc7WCgmH02dPTEu0pWLYK-cTg4Fp0Pi2KIWnPwMDOKBvWCFg=s0",
     "subscriberCount": 774000
   },
-  "lastUpdated": "2026-12-11T08:30:36.943Z",
+  "lastUpdated": "2026-12-11T10:09:21.071Z",
   "videoCount": 1406,
   "videos": [
     {
@@ -17,13 +17,14 @@
       "published": "2026-12-11T08:23:52.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-11T09:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-11T09:00:16.000Z"
     },
     {
       "id": "4tlEgIijQ7g",
-      "title": "結び🪢#vtuber #ホロライブ #dance #shorts #Ayumuimazu",
+      "title": "結び🪢#vtuber #ホロライブ #dance #shorts",
       "published": "2026-12-11T08:13:48.000Z",
       "type": "short",
       "duration": 25,
