@@ -1,7 +1,7 @@
 {
   "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
   "channelName": "Airani Iofifteen",
-  "lastUpdated": "2026-12-03T19:03:08.789Z",
+  "lastUpdated": "2026-12-11T05:01:16.772Z",
   "streams": {
     "CQEoZ0t70w8": {
       "cur": {
@@ -16423,6 +16423,19 @@
       "sticker": 1,
       "member": 2,
       "milestone": 4,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
+    },
+    "v5loyD0Cc5w": {
+      "cur": {
+        "¥": 9300,
+        "CA$": 14,
+        "IDR": 20000
+      },
+      "sc": 11,
+      "member": 1,
+      "milestone": 2,
       "gift": 1,
       "recv": 5,
       "sent": 5
