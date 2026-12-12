@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/mBMQexEqBHnlUZvE0vq2sHLAW37Pp8pNIQ4rLZlFc6fzADoGMKiYrPqZ1gynW4gyvximE8dlWhY=s0",
     "subscriberCount": 2050000
   },
-  "lastUpdated": "2026-12-12T02:02:33.226Z",
+  "lastUpdated": "2026-12-12T04:02:27.018Z",
   "videoCount": 2288,
   "videos": [
+    {
+      "id": "YfxpFhyM7bU",
+      "title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
+      "published": "2026-12-12T02:39:49+00:00",
+      "type": "stream",
+      "duration": 5455,
+      "status": "past",
+      "scheduledStart": "2026-12-12T01:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-12T01:02:50.000Z"
+    },
     {
       "id": "RlCh_pgEoeE",
       "title": "【#生スバル】ポテトを剥くしゅばあああああああああああああああああああああああああああああああああああああ！！！！！：potato please【ホロライブ/大空スバル】",
@@ -28,20 +39,9 @@
       "published": "2026-12-10T16:38:00.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-12T04:00:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "YfxpFhyM7bU",
-      "title": "【#生スバル】おはすば！：FREE TALK【ホロライブ/大空スバル】",
-      "published": "2026-12-10T16:35:34.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-12T01:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-12T01:02:50.000Z"
     },
     {
       "id": "_bJj8RdpHbY",
