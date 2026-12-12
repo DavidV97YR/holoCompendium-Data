@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/n4EhW4JxCJxO4l6shT0qwUhe0s5ma5-IWu-6Uf7iXUAJ88JuNAOirG7lxxrQAChIjKTsiuzW=s0",
     "subscriberCount": 775000
   },
-  "lastUpdated": "2026-12-12T13:31:16.909Z",
+  "lastUpdated": "2026-12-12T14:11:22.233Z",
   "videoCount": 2487,
   "videos": [
     {
@@ -17,17 +17,18 @@
       "published": "2026-12-12T13:27:24.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-12T13:45:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-12T13:44:54.000Z"
     },
     {
       "id": "7hk0DD5z3WU",
       "title": "【APEX】おはぺ【ぶいすぽ/一ノ瀬うるは】",
-      "published": "2026-12-12T07:39:55.000Z",
+      "published": "2026-12-12T12:26:28+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 14827,
+      "status": "past",
       "typedBy": "innertube",
       "scheduledStart": "2026-12-12T08:00:00.000Z",
       "actualStart": "2026-12-12T08:04:12.000Z"
