@@ -1,7 +1,7 @@
 {
   "channelId": "UCWQtYtq9EOB4-I5P-3fh8lA",
   "channelName": "Otonose Kanade",
-  "lastUpdated": "2026-12-10T15:04:20.372Z",
+  "lastUpdated": "2026-12-12T15:01:53.847Z",
   "streams": {
     "IHbC4UdyW6s": {
       "cur": {
@@ -8544,6 +8544,19 @@
       "milestone": 4,
       "gift": 2,
       "recv": 20,
+      "sent": 20
+    },
+    "T2DsoS5UrlM": {
+      "cur": {
+        "$": 5,
+        "¥": 650
+      },
+      "sc": 1,
+      "sticker": 1,
+      "member": 1,
+      "milestone": 5,
+      "gift": 1,
+      "recv": 19,
       "sent": 20
     }
   }
