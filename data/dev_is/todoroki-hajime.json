@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/1bjfFf_puKrXk8nnfnnjWmcEsgcAQd4s7ogcpdQ8TVMmk5dRLlJtJNfeK2U1uw8hZHGtphvMVg=s0",
     "subscriberCount": 1270000
   },
-  "lastUpdated": "2026-12-12T14:00:41.640Z",
+  "lastUpdated": "2026-12-12T16:08:48.553Z",
   "videoCount": 1194,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "【メンバー限定 】ぴょこっ【轟はじめ】",
       "published": "2026-12-12T13:38:24.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 2648,
+      "status": "past",
       "actualStart": "2026-12-12T13:45:48.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-12T13:45:00.000Z"
     },
     {
       "id": "nUZnaaIyZHI",
