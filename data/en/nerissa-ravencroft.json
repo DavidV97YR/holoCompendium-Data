@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/O8AT2TqQ__ZxIZcr4F5kTBGeEXe-1sdEfVAZX7L7znev8O1gtCqndxHUrGOOycVqZ9W3A9Nb=s0",
     "subscriberCount": 1040000
   },
-  "lastUpdated": "2026-12-11T18:17:11.083Z",
+  "lastUpdated": "2026-12-12T02:07:37.470Z",
   "videoCount": 729,
   "videos": [
+    {
+      "id": "DS2aMZrkXbg",
+      "title": "The Spherical City | Shattered Legends | Episode 5",
+      "published": "2026-12-12T02:00:07+00:00",
+      "type": "video",
+      "duration": 0,
+      "status": "live",
+      "scheduledStart": "2026-12-12T02:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-12T02:00:07.000Z"
+    },
     {
       "id": "NuHZYRSjgA4",
       "title": "How many temples can we run? | The Legend of Zelda™: Ocarina of Time(Remake)",
@@ -65,16 +76,6 @@
       "scheduledStart": "2026-12-02T01:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-02T00:55:09.000Z"
-    },
-    {
-      "id": "DS2aMZrkXbg",
-      "title": "The Spherical City | Shattered Legends | Episode 5",
-      "published": "2026-12-01T05:31:35.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-12T02:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "vql1rAAZpIA",
