@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zKD5BdupX59MQphlisd2ZswiBeuoC5TfcnW92BN--hjkJ2VlpzJJiw0nrZr1PMXKgcNEHLQVWJs=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-12T10:00:46.197Z",
+  "lastUpdated": "2026-12-12T10:04:52.476Z",
   "videoCount": 3640,
   "videos": [
     {
@@ -20,6 +20,17 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-13T09:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "KXJPJxg8FzI",
+      "title": "【DQM4】最新作！ドラクエモンスターズ4でビアンカ＆フローラと旅に出る！！！！！ #2 【博衣こより/ホロライブ】※ネタバレを含みます",
+      "published": "2026-12-12T09:22:48+00:00",
+      "type": "stream",
+      "duration": 25199,
+      "status": "past",
+      "scheduledStart": "2026-12-12T02:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-12T02:01:35.000Z"
     },
     {
       "id": "eSA6C-7HQAo",
@@ -70,17 +81,6 @@
       "duration": 29,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "KXJPJxg8FzI",
-      "title": "【DQM4】最新作！ドラクエモンスターズ4でビアンカ＆フローラと旅に出る！！！！！ #2 【博衣こより/ホロライブ】※ネタバレを含みます",
-      "published": "2026-12-10T14:35:44.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-12T02:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-12T02:01:35.000Z"
     },
     {
       "id": "Xv801gsbbwM",
