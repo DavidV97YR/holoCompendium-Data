@@ -1,7 +1,7 @@
 {
   "channelId": "UCqm3BQLlJfvkTsX_hvm0UmA",
   "channelName": "Tsunomaki Watame",
-  "lastUpdated": "2026-12-11T23:02:09.875Z",
+  "lastUpdated": "2026-12-12T00:02:44.399Z",
   "streams": {
     "iP4KuZLJGqk": {
       "cur": {
@@ -33811,8 +33811,21 @@
       "sc": 6
     },
     "VHMXJeeTZ00": {
-      "e": "http503",
-      "n": 0
+      "cur": {
+        "¥": 64120,
+        "HK$": 25,
+        "NT$": 105,
+        "ARS": 100,
+        "₩": 6000,
+        "$": 15
+      },
+      "sc": 49,
+      "sticker": 1,
+      "member": 12,
+      "milestone": 33,
+      "gift": 10,
+      "recv": 35,
+      "sent": 35
     }
   }
 }
