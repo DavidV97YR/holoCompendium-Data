@@ -6,9 +6,9 @@
     "slug": "juno-umezono",
     "avatarUrl": "https://yt3.ggpht.com/bztupxiQMfCNoxlX5ir_3qRpCzGPEzoTOs7gSq6jqgZ-oRAtbyS_seR_Jd9NlT0c0hUzS-kw",
     "bannerUrl": "https://yt3.googleusercontent.com/RLdIhoK7f6T-JZU3mv7W2YYLSbACn50nyahI52lI5yl4_wVXFhRzjSBQFVmi5_duw0BSdXpwHA=s0",
-    "subscriberCount": 45500
+    "subscriberCount": 45600
   },
-  "lastUpdated": "2026-12-13T04:14:09.732Z",
+  "lastUpdated": "2026-12-13T14:14:54.687Z",
   "videoCount": 280,
   "videos": [
     {
@@ -28,9 +28,10 @@
       "published": "2026-12-12T17:54:21.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-13T13:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-13T13:04:13.000Z"
     },
     {
       "id": "t2-WAcE1hQw",
