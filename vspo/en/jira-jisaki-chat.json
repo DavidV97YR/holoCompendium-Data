@@ -1,7 +1,7 @@
 {
   "channelId": "UCeCWj-SiJG9SWN6wGORiLmw",
   "channelName": "Jira Jisaki",
-  "lastUpdated": "2026-11-18T07:03:09.232Z",
+  "lastUpdated": "2026-12-13T07:02:07.092Z",
   "streams": {
     "PxbKX7vB7yk": {
       "gift": 1,
@@ -2352,6 +2352,10 @@
       "gift": 1,
       "recv": 1,
       "sent": 1
+    },
+    "WVFPQrDwdpc": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
