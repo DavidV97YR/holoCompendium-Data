@@ -1,7 +1,7 @@
 {
   "channelId": "UCgnfPPb9JI3e9A4cXHnWbyg",
   "channelName": "Shiori Novella",
-  "lastUpdated": "2026-12-11T07:04:52.558Z",
+  "lastUpdated": "2026-12-13T03:02:11.727Z",
   "streams": {
     "sEu1Yj-cICI": {
       "e": "noreplay",
@@ -12421,6 +12421,25 @@
       "gift": 10,
       "recv": 19,
       "sent": 50
+    },
+    "L1UZl_gSJlw": {
+      "cur": {
+        "$": 192.05,
+        "€": 31,
+        "₪": 30,
+        "¥": 1600,
+        "HK$": 25,
+        "₱": 625,
+        "ARS": 100,
+        "CA$": 7,
+        "₩": 2000
+      },
+      "sc": 44,
+      "member": 7,
+      "milestone": 45,
+      "gift": 17,
+      "recv": 123,
+      "sent": 123
     }
   }
 }
