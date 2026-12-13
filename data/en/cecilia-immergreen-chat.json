@@ -1,7 +1,7 @@
 {
   "channelId": "UCvN5h1ShZtc7nly3pezRayg",
   "channelName": "Cecilia Immergreen",
-  "lastUpdated": "2026-11-24T01:02:21.533Z",
+  "lastUpdated": "2026-12-13T01:01:53.122Z",
   "streams": {
     "L-MQsH7kNzE": {
       "cur": {
@@ -7208,6 +7208,26 @@
       "gift": 1,
       "recv": 1,
       "sent": 1
+    },
+    "J-f8CDhw13w": {
+      "cur": {
+        "$": 267,
+        "€": 45,
+        "CZK": 1000,
+        "CA$": 80,
+        "¥": 12000,
+        "NT$": 150,
+        "₱": 175,
+        "₹": 400,
+        "UYU": 750,
+        "THB": 1000
+      },
+      "sc": 32,
+      "member": 4,
+      "milestone": 458,
+      "gift": 6,
+      "recv": 31,
+      "sent": 31
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "channelId": "UCDHABijvPBnJm7F-KlNME3w",
   "channelName": "Gigi Murin",
-  "lastUpdated": "2026-11-22T21:01:27.240Z",
+  "lastUpdated": "2026-12-13T01:02:04.637Z",
   "streams": {
     "SQqpK0FbIQk": {
       "e": "noreplay",
@@ -7875,6 +7875,16 @@
       "sc": 5,
       "member": 1,
       "milestone": 1
+    },
+    "f9wM7t81984": {
+      "cur": {
+        "CA$": 13.99,
+        "$": 88.69,
+        "€": 10
+      },
+      "sc": 10,
+      "member": 6,
+      "milestone": 106
     }
   }
 }
