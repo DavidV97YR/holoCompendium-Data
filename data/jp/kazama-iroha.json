@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/463BQdwrff-GKTT3iO3xc6RaNtSRzx5azhDVC7sf9rXN9sRS3nVe6gICEZrXX0NUffMuJG8nQPk=s0",
     "subscriberCount": 1150000
   },
-  "lastUpdated": "2026-12-13T00:05:00.233Z",
+  "lastUpdated": "2026-12-13T02:05:33.823Z",
   "videoCount": 1381,
   "videos": [
     {
       "id": "2T1F6qcJ0vg",
       "title": "【マリオカート8DX】根性と気合の朝練DAY9🚙【風真いろは/ホロライブ】#ホロ年末CUP2026",
-      "published": "2026-12-12T15:30:18.000Z",
+      "published": "2026-12-13T01:10:04+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 7331,
+      "status": "past",
       "scheduledStart": "2026-12-12T23:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-12T23:00:34.000Z"
@@ -1338,7 +1338,8 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2026-08-23T08:00:00Z"
+      "scheduledStart": "2026-08-23T08:00:00Z",
+      "missStreak": 1
     },
     {
       "id": "NeAx7gIaKtk",
