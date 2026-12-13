@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/JCY2pnKwXdJ-vz9kY_UBwmFMMiql7X3Ic57KIlRaCDkaas_XAOLoitDUDuipD1qBKgcH_Dx5NQ=s0",
     "subscriberCount": 532000
   },
-  "lastUpdated": "2026-12-12T22:11:55.121Z",
+  "lastUpdated": "2026-12-13T00:11:06.638Z",
   "videoCount": 1583,
   "videos": [
     {
       "id": "sj93p2Ll2ww",
       "title": "【TFT】深夜から熱血のTFTエメいくぞ～ w/おしず【空澄セナ/ぶいすぽっ！】",
-      "published": "2026-12-12T14:41:15.000Z",
+      "published": "2026-12-12T23:24:23+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 29255,
+      "status": "past",
       "scheduledStart": "2026-12-12T14:58:00.000Z",
       "actualStart": "2026-12-12T14:59:12.000Z",
       "typedBy": "data-api"
@@ -15648,8 +15648,7 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2025-07-19T12:00:00.000Z",
-      "missStreak": 1
+      "scheduledStart": "2025-07-19T12:00:00.000Z"
     },
     {
       "id": "VL98Vx-FgXY",
