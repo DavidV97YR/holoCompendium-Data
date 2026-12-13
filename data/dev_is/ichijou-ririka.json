@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/eFO_bR55Ix6PV1u2_N12Nrbc2jD2kekokL5XqNjmmj03YnVBWhCg8wgTwz6YOtW86_LLtslMGw=s0",
     "subscriberCount": 760000
   },
-  "lastUpdated": "2026-12-13T06:20:02.151Z",
+  "lastUpdated": "2026-12-13T12:08:18.333Z",
   "videoCount": 1388,
   "videos": [
     {
@@ -17,9 +17,10 @@
       "published": "2026-12-12T15:40:42.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-13T12:00:00.000Z",
-      "typedBy": "data-api"
+      "typedBy": "data-api",
+      "actualStart": "2026-12-13T12:01:07.000Z"
     },
     {
       "id": "3U6O09F51nM",
@@ -47,7 +48,7 @@
       "title": "【 #ホロ新春ゲーム祭2027 】チーム＆ゲーム発表だ!!【常闇トワ 一条莉々華 / ホロライブ】",
       "published": "2026-12-11T11:47:55+00:00",
       "type": "stream",
-      "duration": 2662,
+      "duration": 2572,
       "status": "past",
       "scheduledStart": "2026-12-11T11:00:00.000Z",
       "typedBy": "innertube",

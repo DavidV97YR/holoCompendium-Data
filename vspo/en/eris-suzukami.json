@@ -8,18 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/q5a0qUOtmiui2tLa8Fb9aVjfDV2XW1PNgYPDK5t1xv7l8MVrODhAQdFroU1bVo9O-kbUZzJZ=s0",
     "subscriberCount": 49300
   },
-  "lastUpdated": "2026-12-13T10:14:13.400Z",
+  "lastUpdated": "2026-12-13T12:14:07.525Z",
   "videoCount": 236,
   "videos": [
+    {
+      "id": "hyy1cV6BfnA",
+      "title": "【DRAWQUARIUM】a game where your imaginations come to life!【 #VSPOEN #ErisSuzukami 】",
+      "published": "2026-12-13T10:17:28+00:00",
+      "type": "stream",
+      "duration": 9299,
+      "status": "past",
+      "scheduledStart": "2026-12-13T06:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-13T06:30:07.000Z"
+    },
     {
       "id": "tvW_9KvpwkY",
       "title": "【MEMBERSHIP】 the ribbon hero watchpa! 【#VSPOEN #ErisSuzukami】",
       "published": "2026-12-13T09:01:13.000Z",
       "type": "member",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-13T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-13T11:01:50.000Z"
     },
     {
       "id": "QDofWL8gJzY",
@@ -62,17 +74,6 @@
       "scheduledStart": "2026-12-08T06:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-08T07:02:43.000Z"
-    },
-    {
-      "id": "hyy1cV6BfnA",
-      "title": "【DRAWQUARIUM】a game where your imaginations come to life!【 #VSPOEN #ErisSuzukami 】",
-      "published": "2026-12-07T20:56:27.000Z",
-      "type": "stream",
-      "duration": 9299,
-      "status": "past",
-      "scheduledStart": "2026-12-13T06:30:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-13T06:30:07.000Z"
     },
     {
       "id": "YbhQRC-48JY",
