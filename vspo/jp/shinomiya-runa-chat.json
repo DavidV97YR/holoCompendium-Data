@@ -1,7 +1,7 @@
 {
   "channelId": "UCD5W21JqNMv_tV9nfjvF9sw",
   "channelName": "Shinomiya Runa",
-  "lastUpdated": "2026-12-13T09:03:14.126Z",
+  "lastUpdated": "2026-12-13T10:01:34.066Z",
   "streams": {
     "Nh3KrUumaSs": {
       "cur": {
@@ -10789,8 +10789,11 @@
       "sc": 5
     },
     "93CQmtFlcEQ": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 1630
+      },
+      "sc": 5,
+      "member": 1
     }
   }
 }
