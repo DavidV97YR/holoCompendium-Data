@@ -1,7 +1,7 @@
 {
   "channelId": "UCiMG6VdScBabPhJ1ZtaVmbw",
   "channelName": "Kaga Nazuna",
-  "lastUpdated": "2026-12-14T19:03:43.222Z",
+  "lastUpdated": "2026-12-14T20:02:12.249Z",
   "streams": {
     "qgdhjK9Gfyg": {
       "cur": {
@@ -19566,8 +19566,15 @@
       "member": 5
     },
     "15GaQK5gceU": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 7003,
+        "NT$": 330,
+        "HK$": 25,
+        "₩": 5000
+      },
+      "sc": 20,
+      "sticker": 3,
+      "member": 5
     }
   }
 }
