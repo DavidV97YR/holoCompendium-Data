@@ -1,7 +1,7 @@
 {
   "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
   "channelName": "Kikirara Vivi",
-  "lastUpdated": "2026-12-14T15:01:26.959Z",
+  "lastUpdated": "2026-12-14T16:01:24.169Z",
   "streams": {
     "X4W9H1wdYZI": {
       "cur": {
@@ -10428,8 +10428,8 @@
       "milestone": 1
     },
     "VAQ_371cZsE": {
-      "e": "noreplay",
-      "n": 3
+      "e": "http403",
+      "n": 4
     }
   }
 }
