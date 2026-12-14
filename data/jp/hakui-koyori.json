@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zKD5BdupX59MQphlisd2ZswiBeuoC5TfcnW92BN--hjkJ2VlpzJJiw0nrZr1PMXKgcNEHLQVWJs=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-14T10:04:46.747Z",
+  "lastUpdated": "2026-12-14T12:05:07.182Z",
   "videoCount": 3644,
   "videos": [
+    {
+      "id": "eRRPIA8Mbs8",
+      "title": "【 ハイシン -Haishin- 】今日は配信部屋を紹介します！！！！！【博衣こより/ホロライブ】",
+      "published": "2026-12-14T11:50:43+00:00",
+      "type": "stream",
+      "duration": 6346,
+      "status": "past",
+      "scheduledStart": "2026-12-14T10:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-14T10:00:43.000Z"
+    },
     {
       "id": "u36COHsVLWg",
       "title": "【〈物語〉シリーズコラボ】白金ディスコ / 博衣こより(cover) #歌ってみた #holoXmonogatari  #shorts #ホロライブ #hololive #vtuber #博衣こより",
@@ -29,17 +40,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-14T22:00:00.000Z",
       "typedBy": "data-api"
-    },
-    {
-      "id": "eRRPIA8Mbs8",
-      "title": "【 ハイシン -Haishin- 】今日は配信部屋を紹介します！！！！！【博衣こより/ホロライブ】",
-      "published": "2026-12-14T04:31:03.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-14T10:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2026-12-14T10:00:43.000Z"
     },
     {
       "id": "XQQ1HbDRgzo",

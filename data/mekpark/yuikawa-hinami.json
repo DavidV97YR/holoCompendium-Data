@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 77600
   },
-  "lastUpdated": "2026-12-14T12:01:40.363Z",
+  "lastUpdated": "2026-12-14T12:10:21.562Z",
   "videoCount": 467,
   "videos": [
     {
@@ -20,6 +20,17 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-15T03:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "6xT0WwAFb6s",
+      "title": "【 ドラゴンボールZ:KAKAROT 】#12 ドラゴンボールまだまだ終わらない🥳まだまだ悟空と冒険しよう！ ※ネタバレあり　#墨汐さやな ＃さやな時間",
+      "published": "2026-12-14T11:17:54+00:00",
+      "type": "stream",
+      "duration": 25180,
+      "status": "past",
+      "scheduledStart": "2026-12-14T04:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-14T04:00:24.000Z"
     },
     {
       "id": "jawn0o_Mneo",
@@ -75,9 +86,10 @@
       "published": "2026-12-12T15:05:22.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-14T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-14T10:59:34.000Z"
     },
     {
       "id": "XrZAzz0kl84",
@@ -100,17 +112,6 @@
       "scheduledStart": "2026-12-12T08:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-12T08:00:47.000Z"
-    },
-    {
-      "id": "6xT0WwAFb6s",
-      "title": "【 ドラゴンボールZ:KAKAROT 】#12 ドラゴンボールまだまだ終わらない🥳まだまだ悟空と冒険しよう！ ※ネタバレあり　#墨汐さやな ＃さやな時間",
-      "published": "2026-12-12T07:52:32.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-14T04:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-14T04:00:24.000Z"
     },
     {
       "id": "M0NXsN9j-jM",
