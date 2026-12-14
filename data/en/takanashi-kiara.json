@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/etTxNyV-Ex52BMiKXuSIMHu9reDymW_xa0BKz9a151VrEDHKzXj30yIUuVuNZcCKQDQ9o2GQ=s0",
     "subscriberCount": 1660000
   },
-  "lastUpdated": "2026-12-14T20:30:44.212Z",
+  "lastUpdated": "2026-12-14T22:06:23.169Z",
   "videoCount": 1801,
   "videos": [
+    {
+      "id": "D80YSEw9ujg",
+      "title": "【Warframe】WOAHframe with KIWAWA #ad #kfp #キアライブ",
+      "published": "2026-12-14T20:34:03+00:00",
+      "type": "stream",
+      "duration": 12061,
+      "status": "past",
+      "scheduledStart": "2026-12-14T17:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-14T17:01:14.000Z"
+    },
     {
       "id": "lV1wvAe79vU",
       "title": "【MEMBERS ONLY】FANTASTIC FOUR (THE NEWEST)",
       "published": "2026-12-14T20:23:44.000Z",
       "type": "member",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-14T21:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "D80YSEw9ujg",
-      "title": "【Warframe】WOAHframe with KIWAWA #ad #kfp #キアライブ",
-      "published": "2026-12-14T02:07:29.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-14T17:00:00.000Z",
+      "scheduledStart": "2026-12-14T21:00:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2026-12-14T17:01:14.000Z"
+      "actualStart": "2026-12-14T21:01:43.000Z"
     },
     {
       "id": "Y8goO-5I1Ig",
