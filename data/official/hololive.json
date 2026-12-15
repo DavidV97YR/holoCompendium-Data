@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 2990000
   },
-  "lastUpdated": "2026-12-15T10:01:11.194Z",
+  "lastUpdated": "2026-12-15T10:14:42.696Z",
   "videoCount": 2180,
   "videos": [
     {
@@ -19,6 +19,17 @@
       "duration": 10,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "rd39IVe9rqc",
+      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
+      "published": "2026-12-15T09:00:07+00:00",
+      "type": "video",
+      "duration": 98,
+      "status": "past",
+      "scheduledStart": "2026-12-15T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-15T09:00:07.000Z"
     },
     {
       "id": "lZrR6NR-LKI",
@@ -39,16 +50,6 @@
       "scheduledStart": "2026-12-14T09:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-14T09:00:09.000Z"
-    },
-    {
-      "id": "rd39IVe9rqc",
-      "title": "【新ボイス】キミと一緒だと、ついつい飲みすぎちゃうなぁ",
-      "published": "2026-12-14T05:37:38.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-15T09:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "DDf6I90CrNE",
