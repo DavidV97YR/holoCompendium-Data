@@ -1,7 +1,7 @@
 {
   "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
   "channelName": "Ichijou Ririka",
-  "lastUpdated": "2026-12-15T14:01:37.949Z",
+  "lastUpdated": "2026-12-15T15:02:06.255Z",
   "streams": {
     "F1PLQLDEyyM": {
       "cur": {
@@ -10249,8 +10249,14 @@
       "sent": 59
     },
     "FP3DluKPLCU": {
-      "e": "http403",
-      "n": 1
+      "gift": 1,
+      "sent": 20
+    },
+    "Yo7l4fWF5hY": {
+      "milestone": 2,
+      "gift": 6,
+      "recv": 43,
+      "sent": 44
     }
   }
 }
