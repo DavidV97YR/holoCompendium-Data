@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/FF7U-8fSNFmZalS5rOz0xblWY-wNC_IxZZ4AG_BctbqptVxfIAhNrn-6E3MYNCH33EgcASGJ=s0",
     "subscriberCount": 1590000
   },
-  "lastUpdated": "2026-12-15T14:01:02.038Z",
+  "lastUpdated": "2026-12-15T14:04:17.570Z",
   "videoCount": 1969,
   "videos": [
     {
@@ -20,6 +20,17 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-16T12:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "kxG8Fo71X-s",
+      "title": "【 サンリオ パーティランド】DOMINEX：かわいいゲームで仲良く✨️チームあっぷるぱい🍎【常闇トワ/ホロライブ】",
+      "published": "2026-12-15T13:04:54+00:00",
+      "type": "stream",
+      "duration": 10441,
+      "status": "past",
+      "scheduledStart": "2026-12-15T10:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-15T10:00:43.000Z"
     },
     {
       "id": "ACuf5xUywbc",
@@ -51,17 +62,6 @@
       "duration": 23,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "kxG8Fo71X-s",
-      "title": "【 サンリオ パーティランド】DOMINEX：かわいいゲームで仲良く✨️チームあっぷるぱい🍎【常闇トワ/ホロライブ】",
-      "published": "2026-12-11T07:50:07.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-15T10:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-15T10:00:43.000Z"
     },
     {
       "id": "-AYzLmJfJAE",
