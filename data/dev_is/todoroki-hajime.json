@@ -8,18 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/1bjfFf_puKrXk8nnfnnjWmcEsgcAQd4s7ogcpdQ8TVMmk5dRLlJtJNfeK2U1uw8hZHGtphvMVg=s0",
     "subscriberCount": 1270000
   },
-  "lastUpdated": "2026-12-16T08:30:43.670Z",
+  "lastUpdated": "2026-12-16T12:08:35.482Z",
   "videoCount": 1197,
   "videos": [
+    {
+      "id": "g3gT3MQ3kc4",
+      "title": "【アソビ大全】番長VS親分【轟はじめ/キズナアイ】＃呼び出しばんちょー",
+      "published": "2026-12-16T12:04:49+00:00",
+      "type": "stream",
+      "duration": 3636,
+      "status": "past",
+      "scheduledStart": "2026-12-16T11:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-16T11:00:31.000Z"
+    },
     {
       "id": "Y0r-3f0WE6M",
       "title": "【 #ホロ年末CUP2026 】本番想定スクリムでメンバーと走る！！【轟はじめ視点】",
       "published": "2026-12-16T08:22:04.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-16T12:05:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-16T12:03:51.000Z"
     },
     {
       "id": "HACLEX6VvAA",
@@ -31,16 +43,6 @@
       "scheduledStart": "2026-12-15T13:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-15T13:00:24.000Z"
-    },
-    {
-      "id": "g3gT3MQ3kc4",
-      "title": "【アソビ大全】番長VS親分【轟はじめ/キズナアイ】＃呼び出しばんちょー",
-      "published": "2026-12-15T12:52:10.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-16T11:00:00.000Z",
-      "typedBy": "data-api"
     },
     {
       "id": "MSjBiXkte5A",

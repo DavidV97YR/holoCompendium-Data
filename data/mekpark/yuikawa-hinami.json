@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 77800
   },
-  "lastUpdated": "2026-12-16T11:31:40.559Z",
+  "lastUpdated": "2026-12-16T12:10:19.018Z",
   "videoCount": 473,
   "videos": [
+    {
+      "id": "_W0DLt--HJs",
+      "title": "【お知らせあり】遂にファンネーム決定！？りららの生誕振り返りもするよ🎉【#ACHRORA】",
+      "published": "2026-12-16T11:12:44+00:00",
+      "type": "stream",
+      "duration": 3708,
+      "status": "past",
+      "scheduledStart": "2026-12-16T10:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-16T10:01:12.000Z"
+    },
     {
       "id": "uwGwRSaxOIk",
       "title": "【ポケモンダイパリメイク】ポケモン初心者、ジム戦のたびに語尾が迷子になるロゼ。#5【初見プレイ】#ひなみ通信 #由比河ひなみ",
@@ -43,17 +54,6 @@
       "typedBy": "data-api"
     },
     {
-      "id": "_W0DLt--HJs",
-      "title": "【お知らせあり】遂にファンネーム決定！？りららの生誕振り返りもするよ🎉【#ACHRORA】",
-      "published": "2026-12-15T06:32:02.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-16T10:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-16T10:01:12.000Z"
-    },
-    {
       "id": "2nrMtbnCloc",
       "title": "【 ドラゴンボールZ:KAKAROT 】#13 DAIMA続きやっていくよ！ドラゴンボール後１つ🥳  ※ネタバレあり　#墨汐さやな ＃さやな時間",
       "published": "2026-12-15T05:58:48.000Z",
@@ -69,9 +69,10 @@
       "published": "2026-12-15T05:56:45.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-16T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-16T11:02:50.000Z"
     },
     {
       "id": "mfXRduLVgzQ",
