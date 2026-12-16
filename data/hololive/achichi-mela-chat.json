@@ -1,7 +1,7 @@
 {
   "channelId": "UC8eitCE9Z6EwUCs-VUi1blg",
   "channelName": "Achichi Mela",
-  "lastUpdated": "2026-12-13T15:01:57.773Z",
+  "lastUpdated": "2026-12-16T01:03:12.974Z",
   "streams": {
     "CEo1T9NzynY": 0,
     "mvLjwGCje64": 0,
@@ -673,6 +673,18 @@
       "gift": 6,
       "recv": 30,
       "sent": 45
+    },
+    "GuSsiMd4F3I": {
+      "cur": {
+        "¥": 13240,
+        "$": 68.98,
+        "CA$": 10,
+        "£": 5,
+        "€": 5
+      },
+      "sc": 23,
+      "member": 2,
+      "milestone": 8
     }
   }
 }
