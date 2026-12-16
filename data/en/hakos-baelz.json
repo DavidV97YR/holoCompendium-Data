@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/NkXUXUTjsx3qc5eGa8ImyWqhj5fa7ROXQ0vyUhJu8G5BR6PHElx9W1E69iv1gOWFRuGnwaPf=s0",
     "subscriberCount": 1240000
   },
-  "lastUpdated": "2026-12-16T12:06:55.673Z",
+  "lastUpdated": "2026-12-16T14:07:31.662Z",
   "videoCount": 1425,
   "videos": [
+    {
+      "id": "qimjXoCd3Hs",
+      "title": "≪#ホロ年末CUP2026≫ Scrims. We YOLO.",
+      "published": "2026-12-16T13:56:47+00:00",
+      "type": "stream",
+      "duration": 7444,
+      "status": "past",
+      "scheduledStart": "2026-12-16T11:45:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-16T11:43:05.000Z"
+    },
     {
       "id": "V9kS65NskO4",
       "title": "사랑하는 Hebi와 ~ PT1 @hebich #headshot #hakosbaelz #hebi #hololive #vtuber",
@@ -19,17 +30,6 @@
       "duration": 60,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "qimjXoCd3Hs",
-      "title": "≪#ホロ年末CUP2026≫ Scrims. We YOLO.",
-      "published": "2026-12-15T14:48:28.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-16T11:45:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-16T11:43:05.000Z"
     },
     {
       "id": "DM2-FoAjboU",
