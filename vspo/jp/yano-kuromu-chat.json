@@ -1,7 +1,7 @@
 {
   "channelId": "UCX4WL24YEOUYd7qDsFSLDOw",
   "channelName": "Yano Kuromu",
-  "lastUpdated": "2026-12-15T15:12:23.895Z",
+  "lastUpdated": "2026-12-16T17:13:06.580Z",
   "streams": {
     "JkBfMSz4kcQ": {
       "cur": {
@@ -6244,6 +6244,19 @@
       "sc": 9,
       "member": 1,
       "milestone": 3
+    },
+    "gnKR4nHyBOg": {
+      "cur": {
+        "¥": 10960,
+        "NT$": 15
+      },
+      "sc": 14,
+      "sticker": 1,
+      "member": 4,
+      "milestone": 14,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
