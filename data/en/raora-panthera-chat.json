@@ -1,7 +1,7 @@
 {
   "channelId": "UCl69AEx4MdqMZH7Jtsm7Tig",
   "channelName": "Raora Panthera",
-  "lastUpdated": "2026-12-16T19:03:11.396Z",
+  "lastUpdated": "2026-12-16T20:01:41.577Z",
   "streams": {
     "OSt_jg3VRE8": {
       "cur": {
@@ -8737,8 +8737,21 @@
       "sent": 10
     },
     "g9vDeSQzyMc": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "MX$": 200,
+        "SGD": 10,
+        "$": 20,
+        "€": 15,
+        "NT$": 150,
+        "₱": 50,
+        "₫": 20000
+      },
+      "sc": 11,
+      "member": 3,
+      "milestone": 23,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
