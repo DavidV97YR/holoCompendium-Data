@@ -1,7 +1,7 @@
 {
   "channelId": "UCZLZ8Jjx_RN2CXloOmgTHVg",
   "channelName": "Kaela Kovalskia",
-  "lastUpdated": "2026-12-15T11:01:56.051Z",
+  "lastUpdated": "2026-12-17T11:01:51.810Z",
   "streams": {
     "o-FEa_9Sgmk": {
       "cur": {
@@ -30615,6 +30615,20 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "byMaoyhGMTg": {
+      "cur": {
+        "IDR": 155000,
+        "NT$": 75,
+        "₱": 50,
+        "$": 4.99,
+        "¥": 800,
+        "MX$": 90,
+        "MYR": 15
+      },
+      "sc": 11,
+      "member": 1,
+      "milestone": 1
     }
   }
 }
