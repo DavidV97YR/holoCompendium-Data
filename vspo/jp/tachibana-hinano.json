@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/IfFOR2qsXn8NaqpzsoxL_vU2WXEc-q8C1VRbVtUYXE-5ehhRJybRbLrC9_h3Bd42OSPJ2Xz59Q=s0",
     "subscriberCount": 1030000
   },
-  "lastUpdated": "2026-12-18T10:57:32.057Z",
+  "lastUpdated": "2026-12-18T19:22:52.264Z",
   "videoCount": 1899,
   "videos": [
     {
@@ -17,18 +17,19 @@
       "published": "2026-12-18T09:01:47.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-18T09:15:00.000Z",
       "typedBy": "innertube",
-      "missStreak": 1
+      "missStreak": 1,
+      "actualStart": "2026-12-18T09:03:11.000Z"
     },
     {
       "id": "wtRJBcEn0d4",
       "title": "【 Apex Legends 】ピンクのアークスターほしいっすねえ(;´∀｀)【ぶいすぽっ！/橘ひなの】",
       "published": "2026-12-18T08:41:07+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 4594,
+      "status": "past",
       "scheduledStart": "2026-12-18T07:20:00.000Z",
       "actualStart": "2026-12-18T07:19:03.000Z",
       "typedBy": "data-api",

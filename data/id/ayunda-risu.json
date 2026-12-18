@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/3DKF3nKOm2wZ4VmUNUS1zr69t104EtkbN-l-h2OLNGmB_kf_hW9bqilYVNeSmZR9HIn55W5K=s0",
     "subscriberCount": 1020000
   },
-  "lastUpdated": "2026-12-18T12:31:15.112Z",
+  "lastUpdated": "2026-12-18T18:37:03.427Z",
   "videoCount": 1791,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "PRISUNERS NIGHT (cat emoji)",
       "published": "2026-12-18T12:30:31.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 14216,
+      "status": "past",
       "scheduledStart": "2026-12-18T13:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-18T13:00:25.000Z"
     },
     {
       "id": "_iWimKjxcfk",

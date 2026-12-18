@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/8Nlha957UDRf6M8qAg8WGrHo5FH2aWjDs2hXBkGIjn4HoffmDLTcLv1NsOVmaMHYGNv_VH1EaZM=s0",
     "subscriberCount": 551000
   },
-  "lastUpdated": "2026-12-18T12:00:41.417Z",
+  "lastUpdated": "2026-12-18T19:04:51.951Z",
   "videoCount": 1023,
   "videos": [
     {
       "id": "WKcfdqyPZM4",
       "title": "【 #ホロ年末CUP2026 】予選DかE！！！突破したい🔥【響咲リオナ/ホロライブ】",
-      "published": "2026-12-18T11:41:07.000Z",
+      "published": "2026-12-18T12:59:08Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 3169,
+      "status": "past",
       "scheduledStart": "2026-12-18T12:00:00.000Z",
       "actualStart": "2026-12-18T11:59:55.000Z",
       "typedBy": "data-api"
@@ -25,13 +25,14 @@
     {
       "id": "JBU2fUVeq1Y",
       "title": "【 #ホロ年末CUP2026 】予選Bグループ！突破したい🔥【響咲リオナ/ホロライブ】",
-      "published": "2026-12-17T18:04:54.000Z",
+      "published": "2026-12-18T11:44:58Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 5937,
+      "status": "past",
       "scheduledStart": "2026-12-18T10:00:00.000Z",
       "typedBy": "innertube",
-      "missStreak": 1
+      "missStreak": 1,
+      "actualStart": "2026-12-18T10:00:53.000Z"
     },
     {
       "id": "VgpX22UmxOw",

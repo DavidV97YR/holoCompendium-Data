@@ -8,17 +8,19 @@
     "bannerUrl": "https://yt3.googleusercontent.com/WMGd5fRjaxWor-Z-6MBeIAl5RylNcbkd4StAGSc-KGvrGtjhYnenyJDG_lAvpULdNMfqNlBMQQ=s0",
     "subscriberCount": 1160000
   },
-  "lastUpdated": "2026-12-18T12:01:02.640Z",
+  "lastUpdated": "2026-12-18T18:19:26.658Z",
   "videoCount": 1953,
   "videos": [
     {
       "id": "Bd6QgiiMDHc",
       "title": "【MemberOnly】ちょっとお話【不知火フレア/ホロライブ】",
       "published": "2026-12-18T11:51:33.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "type": "member",
+      "duration": 2128,
+      "status": "past",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-18T12:00:00.000Z",
+      "actualStart": "2026-12-18T12:01:55.000Z"
     },
     {
       "id": "VjX773pZtGM",
