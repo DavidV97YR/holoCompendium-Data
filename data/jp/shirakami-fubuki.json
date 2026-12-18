@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/sZR7H8ye0MmNeLXg70SypSOH45r_OAgA-IbJrqKRmwk4T1CkWAh5g0n6kGv5t8o29Swcc1DiUg=s0",
     "subscriberCount": 2690000
   },
-  "lastUpdated": "2026-12-18T11:01:37.094Z",
+  "lastUpdated": "2026-12-18T22:02:11.099Z",
   "videoCount": 3369,
   "videos": [
+    {
+      "id": "pKraX7XDtxw",
+      "title": "【#ホロ年末CUP2026】ヨッシーバイク本当にありがとう、乗り換えて良かったぜ相棒！！【ホロライブ/白上フブキ】",
+      "published": "2026-12-18T18:09:38+00:00",
+      "type": "stream",
+      "duration": 4995,
+      "status": "past",
+      "scheduledStart": "2026-12-18T09:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-18T09:33:16.000Z"
+    },
     {
       "id": "M2ToMFo9-Vg",
       "title": "【#ホロ年末CUP2026】２枠目！！ヨッシーバイク本当にありがとう、乗り換えて良かったぜ相棒！！【ホロライブ/白上フブキ】",
       "published": "2026-12-18T10:55:47.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "live",
+      "status": "unavailable",
       "scheduledStart": "2026-12-18T11:00:00.000Z",
       "actualStart": "2026-12-18T11:00:27.000Z",
       "typedBy": "data-api"
-    },
-    {
-      "id": "pKraX7XDtxw",
-      "title": "【#ホロ年末CUP2026】ヨッシーバイク本当にありがとう、乗り換えて良かったぜ相棒！！【ホロライブ/白上フブキ】",
-      "published": "2026-12-18T06:57:30.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-18T09:30:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "HBkZ4ilB-Ss",
@@ -56,7 +57,7 @@
     },
     {
       "id": "EyHYNu0-Ivo",
-      "title": "【#鷹嶺ルイの反逆】鷹嶺ルイ1stライブ “REBELLION”  同時視聴【ホロライブ/白上フブキ/猫又おかゆ】",
+      "title": "【#鷹嶺ルイの反逆】鷹嶺ルイ1stライブ “REBELLION\"  同時視聴【ホロライブ/白上フブキ/猫又おかゆ】",
       "published": "2026-12-16T12:08:13+00:00",
       "type": "stream",
       "duration": 9750,
