@@ -1,7 +1,7 @@
 {
   "channelId": "UC7fk0CB07ly8oSl0aqKkqFg",
   "channelName": "Nakiri Ayame",
-  "lastUpdated": "2026-12-17T17:06:38.806Z",
+  "lastUpdated": "2026-12-18T20:14:54.252Z",
   "streams": {
     "g1jF4SJP2-E": {
       "cur": {
@@ -6802,6 +6802,18 @@
       },
       "sc": 19,
       "member": 5
+    },
+    "YD37OQtILAQ": {
+      "cur": {
+        "¥": 52400,
+        "$": 1,
+        "NT$": 405
+      },
+      "sc": 35,
+      "member": 10,
+      "gift": 2,
+      "recv": 2,
+      "sent": 2
     }
   }
 }

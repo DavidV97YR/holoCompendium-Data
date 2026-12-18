@@ -1,7 +1,7 @@
 {
   "channelId": "UCdXAk5MpyLD8594lm_OvtGQ",
   "channelName": "Juufuutei Raden",
-  "lastUpdated": "2026-12-17T15:03:14.231Z",
+  "lastUpdated": "2026-12-18T20:03:56.430Z",
   "streams": {
     "UZjSpAI9oWA": {
       "member": 2,
@@ -4648,6 +4648,13 @@
       "gift": 1,
       "recv": 1,
       "sent": 1
+    },
+    "FpwSlMkxNqc": {
+      "member": 2,
+      "milestone": 11,
+      "gift": 7,
+      "recv": 30,
+      "sent": 30
     }
   }
 }
