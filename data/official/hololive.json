@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 2990000
   },
-  "lastUpdated": "2026-12-18T03:01:24.890Z",
+  "lastUpdated": "2026-12-18T07:42:35.435Z",
   "videoCount": 2186,
   "videos": [
+    {
+      "id": "_IzyUJA80kU",
+      "title": "【新ボイス】二度ある幕は、三度ある!!!",
+      "published": "2026-12-18T07:30:08Z",
+      "type": "video",
+      "duration": 124,
+      "status": "past",
+      "scheduledStart": "2026-12-18T07:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-18T07:30:08.000Z"
+    },
     {
       "id": "S58YyHZ9Cxc",
       "title": "【アニメ】中身は大人のまま赤ちゃんに！？親友兼同期にお世話されることになりました",
@@ -37,16 +48,6 @@
       "duration": 70,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "_IzyUJA80kU",
-      "title": "【新ボイス】二度ある幕は、三度ある!!!",
-      "published": "2026-12-17T07:20:59.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-18T07:30:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "AUlr9-tYRAA",
@@ -127,7 +128,7 @@
     },
     {
       "id": "7NE4SNZZYOE",
-      "title": "ヤバい転入生の初登場回 / The Crazy Transfer Student's First Appearance #存在しない架空のアニメ",
+      "title": "ヤバい転入生の初登場回 / The Crazy Transfer Student’s First Appearance #存在しない架空のアニメ",
       "published": "2026-12-10T10:00:29.000Z",
       "type": "short",
       "duration": 45,
@@ -600,7 +601,7 @@
     },
     {
       "id": "Kd0nT-tybTA",
-      "title": "【ロケ】おもてなQ グルメ編!インドネシアの\"美味しい\"が集まる!名物料理をご馳走しよう![#CompassHorizon]",
+      "title": "【ロケ】おもてなQ グルメ編！インドネシアの”美味しい”が集まる！名物料理をご馳走しよう！[#CompassHorizon]",
       "published": "2026-10-23T10:00:08+00:00",
       "type": "video",
       "duration": 2155,

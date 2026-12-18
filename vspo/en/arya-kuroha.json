@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/LMg2UC_mscUw5qEN-BUXWD8Y4QMZSAVDQom9kSQ9gtHPpT64QxRyXUS4yFQfiAoByM_r-JetSg=s0",
     "subscriberCount": 103000
   },
-  "lastUpdated": "2026-12-18T06:32:29.893Z",
+  "lastUpdated": "2026-12-18T07:37:40.368Z",
   "videoCount": 678,
   "videos": [
     {
@@ -110,10 +110,11 @@
       "title": "【APEX LEGENDS】solo fun !!【#VSPOEN #AryaKuroha】",
       "published": "2026-12-07T01:20:09.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 12158,
+      "status": "past",
       "scheduledStart": "2026-12-17T23:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-17T23:02:37.000Z"
     },
     {
       "id": "rP43H6EY7b0",
@@ -155,7 +156,8 @@
       "type": "member",
       "duration": 0,
       "status": "upcoming",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-18T22:00:00.000Z"
     },
     {
       "id": "lsYX4IG-BKQ",
@@ -210,7 +212,7 @@
     },
     {
       "id": "rKBAIORnwPU",
-      "title": "GTA 6 NPC'S BREAK CHECK YOU ??",
+      "title": "GTA 6 NPC’S BREAK CHECK YOU ??",
       "published": "2026-11-26T23:00:24.000Z",
       "type": "short",
       "duration": 31,

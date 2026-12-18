@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 78000
   },
-  "lastUpdated": "2026-12-17T22:10:26.122Z",
+  "lastUpdated": "2026-12-18T07:12:24.961Z",
   "videoCount": 478,
   "videos": [
+    {
+      "id": "G9Il6ekbCfE",
+      "title": "【朝活雑談】儚すぎるさやなのミームが知りたい朝・・・🥳　#墨汐さやな ＃さやな時間",
+      "published": "2026-12-18T00:42:24Z",
+      "type": "stream",
+      "duration": 8294,
+      "status": "past",
+      "scheduledStart": "2026-12-17T22:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-17T22:01:07.000Z"
+    },
     {
       "id": "91a4g6ia130",
       "title": "【昭和アイドル歌枠】令和に響け！儚いさやなの昭和アイドルソング歌枠🎤✨  #墨汐さやな ＃さやな時間",
@@ -37,9 +48,10 @@
       "published": "2026-12-17T07:55:39.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-18T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-18T03:00:09.000Z"
     },
     {
       "id": "mfXRduLVgzQ",
@@ -147,17 +159,6 @@
       "scheduledStart": "2026-12-14T11:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-14T10:59:34.000Z"
-    },
-    {
-      "id": "G9Il6ekbCfE",
-      "title": "【朝活雑談】儚すぎるさやなのミームが知りたい朝・・・🥳　#墨汐さやな ＃さやな時間",
-      "published": "2026-12-14T13:53:02.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-17T22:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-17T22:01:07.000Z"
     },
     {
       "id": "6xT0WwAFb6s",

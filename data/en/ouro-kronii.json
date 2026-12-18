@@ -8,17 +8,19 @@
     "bannerUrl": "https://yt3.googleusercontent.com/_NQ77FtBBRiAByPu9_fvkeaJAvkH3ouASvRsaudPPdqOBZ8LTFmvTQF9jFMGo3m4aJ7sWQlXmQA=s0",
     "subscriberCount": 1170000
   },
-  "lastUpdated": "2026-12-18T03:00:50.822Z",
+  "lastUpdated": "2026-12-18T06:50:17.846Z",
   "videoCount": 802,
   "videos": [
     {
       "id": "4FC98Cx5-eg",
       "title": "【They Breathe】Hope That's Okay",
-      "published": "2026-12-18T02:31:41.000Z",
+      "published": "2026-12-18T06:12:11Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "duration": 10605,
+      "status": "past",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-18T03:00:00.000Z",
+      "actualStart": "2026-12-18T03:08:19.000Z"
     },
     {
       "id": "c7KGsW4-t70",
@@ -598,7 +600,7 @@
     },
     {
       "id": "KmczU8q1oqE",
-      "title": "#holoSerendipity It's Time for Octo'Clock!",
+      "title": "#holoSerendipity It’s Time for Octo’Clock!",
       "published": "2026-06-24T19:00:21.000Z",
       "type": "short",
       "duration": 39,
