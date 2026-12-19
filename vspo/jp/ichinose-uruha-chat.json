@@ -1,7 +1,7 @@
 {
   "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
   "channelName": "Ichinose Uruha",
-  "lastUpdated": "2026-12-19T19:09:00.306Z",
+  "lastUpdated": "2026-12-19T20:02:26.128Z",
   "streams": {
     "jLzEiITrba4": {
       "cur": {
@@ -18574,8 +18574,13 @@
       "member": 10
     },
     "0bcaqY84HrA": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 28099,
+        "NT$": 30
+      },
+      "sc": 24,
+      "sticker": 2,
+      "member": 5
     }
   }
 }
