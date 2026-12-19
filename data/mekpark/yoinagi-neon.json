@@ -8,9 +8,31 @@
     "bannerUrl": "https://yt3.googleusercontent.com/0_7eoGziREZ_4HR5nV-Wg8EoK8bEQMNm0nVk3TTdlsiwzbIkACYGogjumTO51jTUpKQCCa9OmtQ=s0",
     "subscriberCount": 126000
   },
-  "lastUpdated": "2026-12-19T10:10:25.971Z",
+  "lastUpdated": "2026-12-19T12:09:52.265Z",
   "videoCount": 348,
   "videos": [
+    {
+      "id": "CpPkI5bdkZw",
+      "title": "君のグレア / 清澄ライラ【demo】",
+      "published": "2026-12-19T11:10:21+00:00",
+      "type": "video",
+      "duration": 107,
+      "status": "past",
+      "scheduledStart": "2026-12-19T11:10:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-19T11:10:21.000Z"
+    },
+    {
+      "id": "sbZ-jOPL2j4",
+      "title": "【#清澄ライラ生誕祭2026】めいっぱいの歌とギターをお届けします。【 #UNIT_B / #清澄ライラ】",
+      "published": "2026-12-19T11:06:35+00:00",
+      "type": "stream",
+      "duration": 3560,
+      "status": "past",
+      "scheduledStart": "2026-12-19T10:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-19T10:04:08.000Z"
+    },
     {
       "id": "Iku9jmgIDRU",
       "title": "【逆転裁判】異議あり！！！！逆転するぞ！！！！！⚠️ネタバレ有【 #UNIT_B / #宵凪ネオン】",
@@ -21,17 +43,6 @@
       "scheduledStart": "2026-12-19T04:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-19T03:59:38.000Z"
-    },
-    {
-      "id": "sbZ-jOPL2j4",
-      "title": "【#清澄ライラ生誕祭2026】めいっぱいの歌とギターをお届けします。【 #UNIT_B / #清澄ライラ】",
-      "published": "2026-12-18T16:57:49.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-19T10:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-19T10:04:08.000Z"
     },
     {
       "id": "sqxO80vltfQ",
@@ -65,16 +76,6 @@
       "typedBy": "innertube",
       "missStreak": 1,
       "actualStart": "2026-12-18T09:59:23.000Z"
-    },
-    {
-      "id": "CpPkI5bdkZw",
-      "title": "君のグレア / 清澄ライラ【demo】",
-      "published": "2026-12-18T10:13:49.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-19T11:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "A_Q0ySXXmEM",

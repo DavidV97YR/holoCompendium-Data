@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/YqdUog51dxbv59-FNrUjbu_ZiqhWN5yxdc0clphUqHQZ-nIPmWR9kiUcDEiKheVSYFFc_rjvQg=s0",
     "subscriberCount": 769000
   },
-  "lastUpdated": "2026-12-19T10:10:02.522Z",
+  "lastUpdated": "2026-12-19T12:09:27.469Z",
   "videoCount": 1334,
   "videos": [
+    {
+      "id": "HhYw2jQ3D_I",
+      "title": "【 #ホロ幸運研究所 】ゲーム事前説明➕切り抜き鑑賞【水宮枢／ホロライブ】",
+      "published": "2026-12-19T10:28:05+00:00",
+      "type": "stream",
+      "duration": 4960,
+      "status": "past",
+      "scheduledStart": "2026-12-19T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-19T09:00:19.000Z"
+    },
     {
       "id": "sVzg69JisdM",
       "title": "Observer／ダンスブレイク #vtuber #dance #hololive",
@@ -19,17 +30,6 @@
       "duration": 16,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "HhYw2jQ3D_I",
-      "title": "【 #ホロ幸運研究所 】ゲーム事前説明➕切り抜き鑑賞【水宮枢／ホロライブ】",
-      "published": "2026-12-18T15:11:26.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-19T09:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-19T09:00:19.000Z"
     },
     {
       "id": "2J4u5SVX_U0",
@@ -180,9 +180,10 @@
       "published": "2026-12-13T04:21:01.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-19T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-19T11:00:54.000Z"
     },
     {
       "id": "1W3u6EDPqDA",
