@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/iBaGLA10FOOPnKA8dJP-KYJJW099KsNFrZEgjWH-8IBTArRVsm455XrcSAZdxT9ev7xHdrL4z7o=s0",
     "subscriberCount": 622000
   },
-  "lastUpdated": "2026-12-18T22:08:05.244Z",
+  "lastUpdated": "2026-12-19T00:08:04.159Z",
   "videoCount": 611,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "【GREMBERS】QUICK CANDLESIDE CHAT?!?!",
       "published": "2026-12-18T21:21:08.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 5825,
+      "status": "past",
       "scheduledStart": "2026-12-18T22:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-18T22:03:59.000Z"
     },
     {
       "id": "RbJYXHbpHt8",
