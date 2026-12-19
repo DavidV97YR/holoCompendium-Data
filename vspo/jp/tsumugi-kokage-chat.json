@@ -1,7 +1,7 @@
 {
   "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
   "channelName": "Tsumugi Kokage",
-  "lastUpdated": "2026-12-18T20:28:56.771Z",
+  "lastUpdated": "2026-12-19T15:12:06.916Z",
   "streams": {
     "LlM5i6LOaP4": {
       "cur": {
@@ -10580,6 +10580,10 @@
       "gift": 5,
       "recv": 5,
       "sent": 5
+    },
+    "mN6RkyqnPvo": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
