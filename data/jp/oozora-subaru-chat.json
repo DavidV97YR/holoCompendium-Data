@@ -1,7 +1,7 @@
 {
   "channelId": "UCvzGlP9oQwU--Y0r9id_jnA",
   "channelName": "Oozora Subaru",
-  "lastUpdated": "2026-12-19T15:08:59.607Z",
+  "lastUpdated": "2026-12-19T16:08:41.494Z",
   "streams": {
     "LhjsifCe7tQ": {
       "milestone": 4
@@ -21470,8 +21470,11 @@
       "sent": 1
     },
     "ykQg3EKKTaA": {
-      "e": "noreplay",
-      "n": 1
+      "member": 5,
+      "milestone": 3,
+      "gift": 2,
+      "recv": 15,
+      "sent": 15
     }
   }
 }

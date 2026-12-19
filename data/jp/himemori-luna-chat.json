@@ -1,7 +1,7 @@
 {
   "channelId": "UCa9Y57gfeY0Zro_noHRVrnw",
   "channelName": "Himemori Luna",
-  "lastUpdated": "2026-12-19T15:05:52.290Z",
+  "lastUpdated": "2026-12-19T16:06:11.660Z",
   "streams": {
     "eqVTJnrlhFc": {
       "cur": {
@@ -17434,7 +17434,7 @@
     },
     "sAPi2fWszyI": {
       "e": "noreplay",
-      "n": 20
+      "n": 21
     },
     "QF5MR5fC9Hc": {
       "cur": {
@@ -17446,8 +17446,16 @@
       "sent": 20
     },
     "z2Gdu35dSiI": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "CA$": 20,
+        "¥": 7700,
+        "HK$": 50
+      },
+      "sc": 8,
+      "member": 1,
+      "gift": 8,
+      "recv": 65,
+      "sent": 65
     }
   }
 }

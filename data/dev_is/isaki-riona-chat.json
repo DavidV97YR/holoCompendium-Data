@@ -1,7 +1,7 @@
 {
   "channelId": "UC9LSiN9hXI55svYEBrrK-tw",
   "channelName": "Isaki Riona",
-  "lastUpdated": "2026-12-19T15:01:51.559Z",
+  "lastUpdated": "2026-12-19T16:02:32.031Z",
   "streams": {
     "9LpZ1cm-1zQ": {
       "cur": {
@@ -8533,8 +8533,17 @@
       "sent": 10
     },
     "hReJcn6vJdg": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 23651,
+        "₩": 7000,
+        "NT$": 150
+      },
+      "sc": 31,
+      "member": 2,
+      "milestone": 1,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
     }
   }
 }
