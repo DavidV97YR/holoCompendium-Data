@@ -1,7 +1,7 @@
 {
   "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
   "channelName": "Tosaki Mimi",
-  "lastUpdated": "2026-12-19T20:02:54.558Z",
+  "lastUpdated": "2026-12-19T21:02:16.186Z",
   "streams": {
     "TRP7I1wiP-E": {
       "cur": {
@@ -12808,8 +12808,15 @@
       "member": 1
     },
     "a71mH-RhRsk": {
-      "e": "noreplay",
-      "n": 2
+      "cur": {
+        "¥": 10808,
+        "NT$": 30
+      },
+      "sc": 23,
+      "member": 2,
+      "gift": 1,
+      "recv": 20,
+      "sent": 20
     }
   }
 }
