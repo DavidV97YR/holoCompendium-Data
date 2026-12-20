@@ -284,9 +284,9 @@
       "gen": "VSPO! JP",
       "handle": "saine_ginjo",
       "avatar": "https://pbs.twimg.com/profile_images/2059604005437972480/tAF1EGZU_400x400.jpg",
-      "n": 798,
+      "n": 799,
       "oldest": "2026-01-11T08:59:15.159Z",
-      "newest": "2026-12-20T08:59:18.893Z"
+      "newest": "2026-12-20T23:14:29.056Z"
     },
     "chise_tatsumaki": {
       "name": "Tatsumaki Chise",
@@ -308,9 +308,9 @@
       "gen": "VSPO! EN",
       "handle": "RemiaAotsuki",
       "avatar": "https://pbs.twimg.com/profile_images/2088289781201383424/dvNv5cvu_400x400.png",
-      "n": 2221,
+      "n": 2222,
       "oldest": "2024-06-24T01:00:01.243Z",
-      "newest": "2026-12-20T16:24:29.315Z"
+      "newest": "2026-12-20T23:31:53.179Z"
     },
     "aryakuroha": {
       "name": "Arya Kuroha",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1592
+      1594
     ],
     [
       "2026-11",
@@ -624,5 +624,5 @@
       1
     ]
   ],
-  "total": 81569
+  "total": 81571
 }
