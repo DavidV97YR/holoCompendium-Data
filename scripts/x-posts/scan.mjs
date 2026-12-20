@@ -8,7 +8,27 @@ export async function scan(store, handle, older, request, now = new Date().toISO
   let latest = older ? null : s.resume?.latest, count = 0;
   do {
     seen.add(cursor);
-    const {posts,next,avatar,warnings=[]} = await request(handle, cursor);
+    const {posts,next,avatar,warnings=[],empty} = await request(handle, cursor);
+    // Teapawt sometimes answers "No items found" for a page that has posts a
+    // few minutes later. Only the same older page coming back empty on three
+    // separate runs ends this account's history; until then the run reports
+    // it and the next one asks again. An empty first page is an account with
+    // no posts, as before.
+    if (empty && cursor) {
+      if (!older) throw Error('Empty profile page');
+      const tries = s.empty?.cursor === cursor ? s.empty.tries + 1 : 1;
+      if (tries < 3) {
+        s.empty = {cursor, tries};
+        store.commit(handle, s, []);
+        throw Error('Empty history page, try ' + tries + ' of 3');
+      }
+      s.empty = undefined;
+      s.next = null;
+      s.historyAt = now;
+      store.commit(handle, s, []);
+      return count;
+    }
+    if (older) s.empty = undefined;
     count += posts.length;
     if (avatar) s.avatar = avatar;
     const ids = posts.filter(p => !p.pinned).map(p => p.id);

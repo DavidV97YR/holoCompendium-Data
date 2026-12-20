@@ -67,7 +67,7 @@ export function openStore(org, root = process.cwd()) {
   function progress(h,s) {
     const a = state[h];
     const next = {latest:s.latest,next:s.next,checked:s.checked,historyAt:s.historyAt,
-      recentCursors:s.recentCursors,resume:s.resume,pending:s.pending};
+      recentCursors:s.recentCursors,resume:s.resume,pending:s.pending,empty:s.empty};
     if (a.checked && a.latest === next.latest) next.checked = a.checked;
     state[h] = next;
     if (s.avatar) accounts[h].avatar = s.avatar;

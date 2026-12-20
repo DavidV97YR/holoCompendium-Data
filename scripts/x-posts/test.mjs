@@ -113,3 +113,58 @@ test('member files hold each account\'s whole history and rebuild themselves',as
   fs.writeFileSync(members,'{"posts":[\n]}\n');
   assert.throws(()=>load().verify(),/members\/alice\.json differs/);
 });
+test('an empty older page ends the history only after three separate runs',async t=>{
+  const {load}=fixture(t);
+  const store=load();
+  await scan(store,'alice',false,async()=>page([3,2],'older'));
+  store.save();
+  const empty={posts:[],next:null,empty:true};
+  for (const n of [1,2]) {
+    const run=load();
+    await assert.rejects(scan(run,'alice',true,async(h,c)=>{assert.equal(c,'older');return empty}),new RegExp('try '+n+' of 3'));
+    run.save();
+    assert.equal(load().get('alice').next,'older');
+  }
+  const last=load();
+  await scan(last,'alice',true,async()=>empty);
+  last.save();
+  assert.equal(load().get('alice').next,null);
+  assert.equal(load().get('alice').empty,undefined);
+  assert.equal(load().verify().posts,2);
+  // A recent check never takes an empty deeper page as the end.
+  const sync=load();
+  await assert.rejects(scan(sync,'alice',false,async(h,c)=>c ? empty : page([5,4],'deeper')),/Empty profile page/);
+});
+test('posts between empty answers start the count again',async t=>{
+  const {load}=fixture(t);
+  const store=load();
+  await scan(store,'alice',false,async()=>page([5,4],'p1'));
+  store.save();
+  const empty={posts:[],next:null,empty:true};
+  let run=load();
+  await assert.rejects(scan(run,'alice',true,async()=>empty),/try 1 of 3/);
+  run.save();
+  run=load();
+  await scan(run,'alice',true,async()=>page([3,2],'p2'));
+  run.save();
+  assert.equal(load().get('alice').empty,undefined);
+  for (const n of [1,2]) {
+    run=load();
+    await assert.rejects(scan(run,'alice',true,async()=>empty),new RegExp('try '+n+' of 3'));
+    run.save();
+  }
+  assert.equal(load().get('alice').next,'p2');
+});
+test('a "Load newest" link with "No items found" is an empty page, not an error',()=>{
+  const html='<a class="profile-card-username" href="/Alice">@Alice</a><div class="timeline-item show-more"><a href="/alice">Load newest</a></div>'+
+    '<div class="timeline-header"><h2 class="timeline-none">No items found</h2></div>';
+  const got=parsePage(html,'alice');
+  assert.equal(got.empty,true);
+  assert.deepEqual(got.warnings,[]);
+  assert.deepEqual(got.posts,[]);
+  // A real page with a "Load newest" link still reads its posts.
+  const item='<div class="timeline-item"><a class="tweet-link" href="/Alice/status/'+post(2).id+'"></a><div class="tweet-content">Hi</div></div>';
+  const real=parsePage('<div class="timeline-item show-more"><a href="/alice">Load newest</a></div>'+item+'<div class="timeline-end"></div>','alice');
+  assert.deepEqual(real.posts.map(p=>p.id),[post(2).id]);
+  assert.deepEqual(real.warnings,[]);
+});

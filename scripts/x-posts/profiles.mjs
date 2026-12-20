@@ -43,18 +43,26 @@ function quoteBlock(item) {
 }
 
 export function parsePage(html, handle) {
-  const parts = html.split(/<div class="timeline-item\b/);
+  // "Load newest" and "Load more" links are timeline items too: navigation,
+  // not posts, so a page holding only those is an empty page.
+  const parts = html.split(/<div class="timeline-item\b/)
+    .filter((item, i) => !i || !item.split('"', 1)[0].split(/\s+/).includes('show-more'));
   const head = parts.shift();
   const avatar = avatarOf(head);
   const ended = /class="timeline-(?:end|none)|no more items|no more tweets|no more posts/i.test(html);
   if (!parts.length) {
     // Teapawt renders the profile card even when the account has no posts.
     // Do not mistake a generic empty search or blocked response for a profile.
-    const owner = head.match(/class="profile-card-username"[^>]*>\s*@(\w{1,15})\s*<\/a>/i)?.[1];
+    // The whole page, not only what comes before the first item: on an older
+    // page the "No items found" heading follows the "Load newest" link.
+    const owner = html.match(/class="profile-card-username"[^>]*>\s*@(\w{1,15})\s*<\/a>/i)?.[1];
     if (owner && owner.toLowerCase() !== handle.toLowerCase()) throw Error('Unexpected profile');
-    const empty = owner && /class="timeline-none"[^>]*>\s*No items found\s*</i.test(head);
-    const lastPage = /class="(?:error-panel|timeline-none|timeline-end)/.test(head) && /no more items|no more tweets|no more posts/i.test(head);
-    if (empty || lastPage) return { posts:[], next:null, avatar, entries:0, warnings:[] };
+    const empty = owner && /class="timeline-none"[^>]*>\s*No items found\s*</i.test(html);
+    const lastPage = /class="(?:error-panel|timeline-none|timeline-end)/.test(html) && /no more items|no more tweets|no more posts/i.test(html);
+    // An older page answering "No items found" may be the end of what Teapawt
+    // keeps, or a passing blank: scan() decides, over several runs.
+    if (empty) return { posts:[], next:null, avatar, entries:0, warnings:[], empty:true };
+    if (lastPage) return { posts:[], next:null, avatar, entries:0, warnings:[] };
     throw Error('Profile unavailable or format changed');
   }
   const posts = new Map(), warnings = [];
