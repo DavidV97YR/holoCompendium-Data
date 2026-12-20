@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/nEcq8iu62Snzvbyt7Stzz3ZeNDIGcEok5Fe8sCu1ybiUfjWsSLwOW3QfyB9hSs2biUdYMHr6=s0",
     "subscriberCount": 440000
   },
-  "lastUpdated": "2026-12-20T13:30:48.840Z",
+  "lastUpdated": "2026-12-20T14:10:42.541Z",
   "videoCount": 131,
   "videos": [
     {
       "id": "Ocg74tWKBdU",
       "title": "熱千めら先生はじめてのめっちゃカメレオン【ホロライブ/熱千めら】",
-      "published": "2026-12-20T13:08:04.000Z",
+      "published": "2026-12-20T14:08:17+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 3252,
+      "status": "past",
       "scheduledStart": "2026-12-20T13:10:00.000Z",
       "actualStart": "2026-12-20T13:10:50.000Z",
       "typedBy": "data-api"
@@ -28,7 +28,7 @@
       "published": "2026-12-20T04:55:46.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "unavailable",
       "scheduledStart": "2026-12-20T13:00:00.000Z",
       "typedBy": "innertube"
     },
