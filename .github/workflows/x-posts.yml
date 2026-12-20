@@ -1,0 +1,88 @@
+name: X Posts
+
+# Manual or cron-job.org dispatch only. No runs on push or pull request.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Check files offline, sync recent posts, or read one older page per account
+        type: choice
+        options: [check, sync, history]
+        default: check
+      org:
+        description: Agency
+        type: choice
+        options: [both, hololive, vspo]
+        default: both
+      handle:
+        description: Optional single X account without the leading @
+        required: false
+        type: string
+        default: ''
+
+concurrency:
+  group: x-posts-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/x-posts/
+            /data/x-posts/
+            /vspo/x-posts/
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Test the collector
+        run: node --test scripts/x-posts/test.mjs
+      - name: Collect public posts or verify the archive
+        id: collect
+        env:
+          X_MODE: ${{ inputs.mode }}
+          X_ORG: ${{ inputs.org }}
+          X_HANDLE: ${{ inputs.handle }}
+        shell: bash
+        run: |
+          result=0
+          node scripts/x-posts/collect.mjs || result=$?
+          case "$result" in
+            0) ;;
+            2) echo "partial=true" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$result" ;;
+          esac
+      - name: Save only the two X data folders
+        if: inputs.mode != 'check'
+        shell: bash
+        run: |
+          git add -- data/x-posts/ vspo/x-posts/
+          if git diff --cached --quiet; then
+            echo "No changes to save."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "X posts: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          # Chat and YouTube jobs may have pushed while profiles were being read.
+          # A real conflict must stop the run. Never force a push.
+          for attempt in 1 2 3 4; do
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          exit 1
+      - name: Flag incomplete checks after saving good pages
+        if: steps.collect.outputs.partial == 'true'
+        run: |
+          echo "::error::At least one profile check failed. See the logs before retrying."
+          exit 1
