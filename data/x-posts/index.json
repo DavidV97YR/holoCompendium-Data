@@ -116,9 +116,9 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 1060,
+      "n": 1061,
       "oldest": "2026-07-21T07:52:07.665Z",
-      "newest": "2026-12-20T04:48:18.917Z"
+      "newest": "2026-12-20T10:00:02.016Z"
     },
     "yozoramel": {
       "name": "Yozora Mel",
@@ -176,9 +176,9 @@
       "gen": "Gen 2",
       "handle": "yuzukichococh",
       "avatar": "https://pbs.twimg.com/profile_images/1897660871565778944/LvnJ2PcM_400x400.jpg",
-      "n": 1073,
+      "n": 1074,
       "oldest": "2025-12-29T07:25:15.990Z",
-      "newest": "2026-12-20T03:34:22.472Z"
+      "newest": "2026-12-20T09:52:18.376Z"
     },
     "oozorasubaru": {
       "name": "Oozora Subaru",
@@ -212,9 +212,9 @@
       "gen": "Gen 3",
       "handle": "shiranuiflare",
       "avatar": "https://pbs.twimg.com/profile_images/1688585227567005696/1HEjaOD8_400x400.png",
-      "n": 1073,
+      "n": 1074,
       "oldest": "2026-04-02T12:30:00.745Z",
-      "newest": "2026-12-18T12:41:27.739Z"
+      "newest": "2026-12-20T10:00:32.150Z"
     },
     "shiroganenoel": {
       "name": "Shirogane Noel",
@@ -306,9 +306,9 @@
       "gen": "Gen 4",
       "handle": "tokoyamitowa",
       "avatar": "https://pbs.twimg.com/profile_images/2077749951136985088/tupElBCk_400x400.jpg",
-      "n": 963,
+      "n": 965,
       "oldest": "2026-01-05T11:19:49.701Z",
-      "newest": "2026-12-20T02:58:57.193Z"
+      "newest": "2026-12-20T09:53:13.134Z"
     },
     "himemoriluna": {
       "name": "Himemori Luna",
@@ -438,9 +438,9 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 1110,
+      "n": 1111,
       "oldest": "2026-10-11T14:31:19.108Z",
-      "newest": "2026-12-20T09:06:20.639Z"
+      "newest": "2026-12-20T10:00:50.634Z"
     },
     "sakamatachloe": {
       "name": "Sakamata Chloe",
@@ -594,9 +594,9 @@
       "gen": "ASOBI★MAWARI-TAI!",
       "handle": "sorashina_sopia",
       "avatar": "https://pbs.twimg.com/profile_images/2100759343893487616/eOn1qC9t_400x400.png",
-      "n": 671,
+      "n": 672,
       "oldest": "2026-09-18T03:02:12.132Z",
-      "newest": "2026-12-19T14:02:58.030Z"
+      "newest": "2026-12-20T09:57:01.132Z"
     },
     "suzuna_tsuzuri": {
       "name": "Suzuna Tsuzuri",
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      5270
+      5277
     ],
     [
       "2026-11",
@@ -1293,5 +1293,5 @@
       107
     ]
   ],
-  "total": 82340
+  "total": 82347
 }
