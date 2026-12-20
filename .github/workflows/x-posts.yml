@@ -23,6 +23,9 @@ on:
 
 concurrency:
   group: x-posts-write
+  # Both timers may fire while another pass is finishing. Keep waiting
+  # runs in the same queue so only one writer operates at a time.
+  queue: max
   cancel-in-progress: false
 
 permissions:
@@ -88,5 +91,5 @@ jobs:
       - name: Flag incomplete checks after saving good pages
         if: steps.collect.outputs.partial == 'true'
         run: |
-          echo "::error::At least one profile check failed. See the logs before retrying."
+          echo "::error::Collection incomplete. See the run summary for the account and reason. The next scheduled run uses saved progress."
           exit 1
