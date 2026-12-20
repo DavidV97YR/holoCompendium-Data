@@ -69,6 +69,7 @@ jobs:
             *) exit "$result" ;;
           esac
       - name: Save only the two X data folders
+        id: save
         if: inputs.mode != 'check'
         shell: bash
         run: |
@@ -84,10 +85,53 @@ jobs:
           # A real conflict must stop the run. Never force a push.
           for attempt in 1 2 3 4; do
             git pull --rebase origin "$GITHUB_REF_NAME"
-            if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then exit 0; fi
+            if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then echo "saved=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             sleep $((attempt * 5))
           done
           exit 1
+      # The site reads the X files from R2 (db.holocompendium.cc), which sends
+      # them compressed and quickly; GitHub's raw server sent the newest month
+      # uncompressed and could take seconds. Paths on R2: x-posts/... for
+      # hololive and vspo/x-posts/... for VSPO!, beside the other R2 files.
+      # A sync or history run uploads only the files its own commit changed.
+      # A Check run uploads every X file: run it once to fill R2, and again if
+      # an upload ever fails, to bring R2 back in line with the repo.
+      - name: Publish the X files to R2
+        if: steps.save.outputs.saved == 'true' || inputs.mode == 'check'
+        env:
+          AWS_ACCESS_KEY_ID:     ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION:    auto
+          # AWS CLI >= 2.23 sends CRC32 checksums by default; not every
+          # S3-compatible endpoint accepts them. Only send when required.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          ACCOUNT_ID:            ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          FULL: ${{ inputs.mode == 'check' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$FULL" = true ]; then
+            find data/x-posts vspo/x-posts -name '*.json' -type f 2>/dev/null > /tmp/x-files || true
+          else
+            git diff --name-only --diff-filter=ACMR HEAD~1 HEAD -- data/x-posts/ vspo/x-posts/ > /tmp/x-files
+          fi
+          STAGE=$(mktemp -d)
+          while IFS= read -r f; do
+            case "$f" in
+              data/x-posts/*.json) key="x-posts/${f#data/x-posts/}" ;;
+              vspo/x-posts/*.json) key="$f" ;;
+              *) continue ;;
+            esac
+            mkdir -p "$STAGE/$(dirname "$key")"
+            cp "$f" "$STAGE/$key"
+          done < /tmp/x-files
+          n=$(find "$STAGE" -type f | wc -l)
+          echo "Uploading $n X files ($(du -sh "$STAGE" | cut -f1))"
+          [ "$n" -gt 0 ] || exit 0
+          aws s3 cp "$STAGE" "s3://holocompendium-db/" --recursive --only-show-errors \
+            --endpoint-url "https://${ACCOUNT_ID}.r2.cloudflarestorage.com" \
+            --content-type application/json --cache-control "public, max-age=300"
+          echo "### R2: $n X files uploaded" >> "$GITHUB_STEP_SUMMARY"
       - name: Flag incomplete checks after saving good pages
         if: steps.collect.outputs.partial == 'true'
         run: |
