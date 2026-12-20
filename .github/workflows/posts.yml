@@ -142,6 +142,7 @@ jobs:
       # still commit what it gathered — otherwise a long backfill slice loses
       # everything on any failure.
       - name: Commit updated data
+        id: commit
         if: always()
         run: |
           git config user.name  "github-actions[bot]"
@@ -161,3 +162,33 @@ jobs:
             echo "push attempt $i rejected — rebasing onto latest main and retrying"; sleep 10
           done
           echo "push failed after 10 attempts" >&2; exit 1
+
+      # The site reads these files from R2 (db.holocompendium.cc), which sends
+      # them compressed and quickly; GitHub's raw server sent jp.json (4 MB)
+      # uncompressed and could take seven seconds. Paths on R2: posts/... for
+      # hololive and its official channels, vspo/posts/... for VSPO!, beside
+      # the other R2 files. They are few and small (about 9 MB), so every run
+      # uploads them all, whether or not it changed them: a failed upload is
+      # mended by the next run, and the first run fills R2.
+      - name: Publish the posts files to R2
+        if: ${{ always() && steps.commit.outcome == 'success' }}
+        env:
+          AWS_ACCESS_KEY_ID:     ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION:    auto
+          # AWS CLI >= 2.23 sends CRC32 checksums by default; not every
+          # S3-compatible endpoint accepts them. Only send when required.
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          ACCOUNT_ID:            ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+          STAGE=$(mktemp -d)
+          mkdir -p "$STAGE/posts" "$STAGE/vspo/posts"
+          cp data/posts/*.json "$STAGE/posts/"
+          if compgen -G 'vspo/posts/*.json' > /dev/null; then cp vspo/posts/*.json "$STAGE/vspo/posts/"; fi
+          n=$(find "$STAGE" -type f | wc -l)
+          echo "Uploading $n posts files ($(du -sh "$STAGE" | cut -f1))"
+          aws s3 cp "$STAGE" "s3://holocompendium-db/" --recursive --only-show-errors \
+            --endpoint-url "https://${ACCOUNT_ID}.r2.cloudflarestorage.com" \
+            --content-type application/json --cache-control "public, max-age=300"
+          echo "### R2: $n posts files uploaded" >> "$GITHUB_STEP_SUMMARY"
