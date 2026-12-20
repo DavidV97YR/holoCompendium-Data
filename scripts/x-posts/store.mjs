@@ -1,5 +1,8 @@
 // Monthly files are the archive. Only load a month when a profile page touches
 // it, or when explicitly checking the entire archive. No runner cache needed.
+// Each account also gets members/<handle>.json: the same posts, all of that
+// account's, so the site's member filter and Oshi mode can show one person's
+// whole history without reading every month. They are kept in step on save.
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -18,6 +21,9 @@ export function openStore(org, root = process.cwd()) {
   const read = key => JSON.parse(fs.readFileSync(file(key),'utf8'));
   const index = read('index'), state = read('state'), videos = read('videos');
   const counts = new Map(index.months), loaded = new Map(), dirty = new Set();
+  const touched = new Map();   // handle -> Map(id -> record) changed since the last save
+  const memberFile = h => file('members/'+h);
+  const postsFile = rows => '{"posts":[\n'+rows.map(p=>JSON.stringify(p)).join(',\n')+'\n]}\n';
   const accounts = index.accounts;
   const handles = Object.keys(accounts);
   assert(handles.length && counts.size === index.months.length, 'Incomplete X index');
@@ -90,10 +96,19 @@ export function openStore(org, root = process.cwd()) {
       if (JSON.stringify(record) !== JSON.stringify(prior)) {
         entries.set(p.id,record);
         dirty.add(m);
+        if (!touched.has(h)) touched.set(h,new Map());
+        touched.get(h).set(p.id,record);
         counts.set(m,entries.size);
       }
     }
     progress(h,s);
+  }
+
+  // Every post of the given accounts, read from the month files.
+  function fromMonths(want) {
+    const out = new Map([...want].map(h=>[h,new Map()]));
+    for (const m of counts.keys()) for (const p of month(m).values()) out.get(p.channel)?.set(p.id,p);
+    return out;
   }
 
   function verify() {
@@ -111,8 +126,18 @@ export function openStore(org, root = process.cwd()) {
     }
     for (const [id,url] of Object.entries(videos)) assert.equal(safeVideo.exec(url)?.[1],id);
     for (const h of handles) assert.equal(totals.get(h)||0,accounts[h].n,'Count mismatch for @'+h);
+    // Member files must hold exactly what the months hold. Any that is
+    // missing or wrong is rebuilt by the next sync once it is deleted.
+    let memberFiles = 0;
+    for (const [h,rows] of fromMonths(handles)) {
+      if (!fs.existsSync(memberFile(h))) continue;
+      memberFiles++;
+      const want = postsFile([...rows.values()].sort(byDate));
+      assert.equal(fs.readFileSync(memberFile(h),'utf8'),want,
+        'members/'+h+'.json differs from the month files. Delete it and run sync to rebuild it.');
+    }
     assert.equal(unique.size,index.total);
-    return {posts:unique.size,accounts:handles.length,unmapped:index.missing.length,
+    return {posts:unique.size,accounts:handles.length,memberFiles,unmapped:index.missing.length,
       videoLinks:Object.keys(videos).length,missingVideos:missing.size};
   }
 
@@ -126,7 +151,26 @@ export function openStore(org, root = process.cwd()) {
     }
     for (const m of dirty) {
       const rows = [...month(m).values()].sort(byDate);
-      write(m,'{"posts":[\n'+rows.map(p=>JSON.stringify(p)).join(',\n')+'\n]}\n');
+      write(m,postsFile(rows));
+    }
+    // Member files: an account with new or changed posts has them merged into
+    // its file. A missing file (the first save after this was added, or a new
+    // account), or one whose count no longer matches, is rebuilt from the
+    // months instead, so the folder repairs itself.
+    fs.mkdirSync(path.join(folder,'members'),{recursive:true});
+    const rebuild = new Set(handles.filter(h=>!fs.existsSync(memberFile(h))));
+    const members = new Map();
+    for (const [h,changed] of touched) {
+      if (rebuild.has(h)) continue;
+      const rows = new Map(JSON.parse(fs.readFileSync(memberFile(h),'utf8')).posts.map(p=>[p.id,p]));
+      for (const [id,p] of changed) rows.set(id,p);
+      if (rows.size === accounts[h].n) members.set(h,rows);
+      else rebuild.add(h);
+    }
+    if (rebuild.size) for (const [h,rows] of fromMonths(rebuild)) members.set(h,rows);
+    for (const [h,rows] of members) {
+      assert.equal(rows.size,accounts[h].n,'Member file count for @'+h);
+      write('members/'+h,postsFile([...rows.values()].sort(byDate)));
     }
     index.months = [...counts].sort(([a],[b])=>b.localeCompare(a));
     index.total = index.months.reduce((n,[,v])=>n+v,0);
@@ -135,6 +179,7 @@ export function openStore(org, root = process.cwd()) {
     write('videos',format(videos));
     write('index',format(index));
     dirty.clear();
+    touched.clear();
   }
   return {handles,get,commit,save,verify,videos,accounts,missing:index.missing};
 }

@@ -44,7 +44,7 @@ test('failed reads leave the archive and progress intact',async t=>{
   const store=load();
   await scan(store,'alice',false,async()=>page([4,3],'older'));
   store.save();
-  const contents=()=>fs.readdirSync(out).sort().map(f=>fs.readFileSync(join(out,f),'utf8'));
+  const contents=()=>fs.readdirSync(out,{recursive:true}).sort().filter(f=>fs.statSync(join(out,f)).isFile()).map(f=>f+'\n'+fs.readFileSync(join(out,f),'utf8'));
   const before=contents(), next=load();
   await assert.rejects(scan(next,'alice',false,async()=>{throw Error('Teapawt HTTP 503')}),/503/);
   next.save();
@@ -88,4 +88,28 @@ test('only originals and quotes are kept, including the matching video link',asy
   assert.equal(got.videos['123'],clip);
   await assert.rejects(profile('invalid/path'),/Invalid handle/);
   assert.throws(()=>parsePage('<p>Not available</p>','alice'),/unavailable/);
+});
+test('member files hold each account\'s whole history and rebuild themselves',async t=>{
+  const {load,out}=fixture(t);
+  const members=join(out,'members','alice.json');
+  const ids=()=>JSON.parse(fs.readFileSync(members,'utf8')).posts.map(p=>p.id);
+  const store=load();
+  await scan(store,'alice',false,async()=>page([3,2],'older'));
+  store.save();
+  assert.deepEqual(ids(),[post(3).id,post(2).id]);
+  // New posts are merged in, newest first, and an edited post is replaced.
+  const next=load();
+  await scan(next,'alice',false,async()=>({posts:[{...post(4),text:'Four'},{...post(3),likes:'9'}],next:'x'}));
+  next.save();
+  assert.deepEqual(ids(),[post(4).id,post(3).id,post(2).id]);
+  assert.equal(JSON.parse(fs.readFileSync(members,'utf8')).posts[1].likes,'9');
+  assert.equal(load().verify().memberFiles,1);
+  // A deleted file is rebuilt on the next save, even with nothing new to add.
+  fs.rmSync(members);
+  const again=load();
+  again.save();
+  assert.deepEqual(ids(),[post(4).id,post(3).id,post(2).id]);
+  // A file that disagrees with the months fails the check.
+  fs.writeFileSync(members,'{"posts":[\n]}\n');
+  assert.throws(()=>load().verify(),/members\/alice\.json differs/);
 });
