@@ -1,4 +1,5 @@
 // Run from the repository root with Node 24. No npm install or X key.
+import { appendFileSync } from 'node:fs';
 import { setTimeout as delay } from 'node:timers/promises';
 import { openStore, orgs } from './store.mjs';
 import { profile } from './profiles.mjs';
@@ -20,40 +21,74 @@ for (const store of stores) {
 if (!jobs.length) throw Error('Handle not present in selected roster');
 if (mode === 'check') process.exit(0);
 
-// A bounded manual history run advances one older page per selected account.
-// Scheduled runs read new posts only, stopping when the prior marker is found.
-let last = 0, consecutive = 0, failures = 0, done = 0;
+// One page per account per round keeps a slow run fair. A sync still lets
+// scan() follow recent pages to the last known ID independently of history.
+const history = mode === 'history';
+const rounds = history ? 4 : 1;
+const total = () => jobs.reduce((sum,{store,handle})=>sum + store.accounts[handle].n,0);
+const before = total();
+const hasHistory = ({store,handle}) => {
+  const s = store.get(handle);
+  return !s.checked || !!s.next;
+};
+let last = 0, consecutive = 0, failures = 0, pages = 0;
 const start = Date.now();
 const age = ({store,handle}) => {
   const s = store.get(handle);
-  return (mode === 'history' ? s.historyAt : s.checked) || '';
+  return (history ? s.historyAt : s.checked) || '';
 };
-jobs.sort((a,b)=>age(a).localeCompare(age(b)));
-for (const {handle,store} of jobs) {
-  const older = mode === 'history' && !!store.get(handle).checked;
-  if (older && !store.get(handle).next) continue;
-  const request = async (key,cursor) => {
-    await delay(Math.max(0,last + 2100 - Date.now()));
-    last = Date.now();
-    if (last - start > 21 * 60000) throw Object.assign(Error('Time budget reached'),{status:408});
-    const page = await profile(key,cursor);
-    if (page.warnings.length) throw Error(page.warnings[0]);
-    Object.assign(store.videos,page.videos);
-    return page;
-  };
-  try {
-    const n = await scan(store,handle,older,request);
-    done++;
-    consecutive = 0;
-    console.log('@'+handle,n,'posts read');
-    if (store.get(handle).pending) console.warn('@'+handle,store.get(handle).pending);
-  } catch (err) {
-    if (err.code === 'ERR_ASSERTION' || err instanceof SyntaxError || err.syscall) throw err;
-    console.warn('@'+handle,err.message);
-    failures++;
-    if ([401,402,403,408,429].includes(err.status) || ++consecutive >= 5) break;
+async function request(store,key,cursor) {
+  await delay(Math.max(0,last + 2100 - Date.now()));
+  last = Date.now();
+  if (last - start >= 21 * 60000) throw Object.assign(Error('Time budget reached'),{status:408});
+  const page = await profile(key,cursor);
+  if (page.warnings.length) throw Error(page.warnings[0]);
+  Object.assign(store.videos,page.videos);
+  pages++;
+  return page;
+}
+
+let queue = jobs.filter(job=>!history || hasHistory(job));
+queue.sort((a,b)=>age(a).localeCompare(age(b)));
+collect: for (let round=1; round<=rounds && queue.length; round++) {
+  console.log(mode,'round',round+'/'+rounds,'for',queue.length,'accounts');
+  const nextRound = [];
+  for (const job of queue) {
+    const {handle,store} = job;
+    const older = history && !!store.get(handle).checked;
+    try {
+      const n = await scan(store,handle,older,(key,cursor)=>request(store,key,cursor));
+      consecutive = 0;
+      console.log('@'+handle,n,'posts read');
+      if (store.get(handle).pending) console.warn('@'+handle,store.get(handle).pending);
+      // scan commits the cursor for this page. Do not start a finished
+      // account over or retry an unsuccessful page in the same run.
+      if (history && hasHistory(job)) nextRound.push(job);
+    } catch (err) {
+      if (err.code === 'ERR_ASSERTION' || err instanceof SyntaxError || err.syscall) throw err;
+      console.warn('@'+handle,err.message);
+      failures++;
+      if ([401,402,403,408,429,530].includes(err.status) || ++consecutive >= 5) break collect;
+    }
+  }
+  queue = nextRound;
+}
+// Even a partial run publishes the successfully collected pages through
+// the existing workflow's save step, before it reports errors.
+for (const store of stores) store.save();
+const summary = [
+  '### X Posts · '+mode+' · '+org+(only ? ' · '+only : ''),
+  '- Pages read: '+pages,
+  '- New posts: '+(total()-before),
+  '- Failed checks: '+failures
+];
+if (history) {
+  const left = jobs.filter(hasHistory).length;
+  summary.push('- Accounts with history remaining: '+left+' of '+jobs.length);
+  if (!left && !failures && org === 'both' && !only) {
+    summary.push('', 'No older pages available for the configured accounts. Disable the history cron job and keep sync enabled.');
   }
 }
-for (const store of stores) store.save();
-console.log(done,'feeds checked successfully,',failures,'checks failed');
+console.log(summary.join('\n'));
+if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary.join('\n')+'\n');
 if (failures) process.exitCode = 2;
