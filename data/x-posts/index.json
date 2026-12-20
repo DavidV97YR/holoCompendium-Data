@@ -20,9 +20,9 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 1711,
+      "n": 1712,
       "oldest": "2026-05-13T17:00:55.865Z",
-      "newest": "2026-12-20T12:47:58.835Z"
+      "newest": "2026-12-20T14:07:19.537Z"
     },
     "robocosan": {
       "name": "Robocosan",
@@ -104,9 +104,9 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 1609,
+      "n": 1610,
       "oldest": "2026-07-29T10:37:05.811Z",
-      "newest": "2026-12-20T12:55:05.286Z"
+      "newest": "2026-12-20T14:27:21.617Z"
     },
     "natsuiromatsuri": {
       "name": "Natsuiro Matsuri",
@@ -116,9 +116,9 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 1670,
+      "n": 1671,
       "oldest": "2026-05-13T07:59:39.110Z",
-      "newest": "2026-12-20T13:00:03.615Z"
+      "newest": "2026-12-20T14:08:19.485Z"
     },
     "yozoramel": {
       "name": "Yozora Mel",
@@ -366,9 +366,9 @@
       "gen": "Gen 5",
       "handle": "yukihanalamy",
       "avatar": "https://pbs.twimg.com/profile_images/2127013444067209216/qdhR4Lht_400x400.jpg",
-      "n": 1683,
+      "n": 1684,
       "oldest": "2025-09-15T16:01:30.789Z",
-      "newest": "2026-12-20T12:56:43.687Z"
+      "newest": "2026-12-20T14:09:20.796Z"
     },
     "momosuzunene": {
       "name": "Momosuzu Nene",
@@ -438,9 +438,9 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 1719,
+      "n": 1721,
       "oldest": "2026-09-04T10:02:58.973Z",
-      "newest": "2026-12-20T10:00:50.634Z"
+      "newest": "2026-12-20T14:09:33.164Z"
     },
     "sakamatachloe": {
       "name": "Sakamata Chloe",
@@ -510,9 +510,9 @@
       "gen": "ReGLOSS",
       "handle": "todoroki_hajime",
       "avatar": "https://pbs.twimg.com/profile_images/2098729179617677312/Ng1nyCuj_400x400.png",
-      "n": 1686,
+      "n": 1687,
       "oldest": "2025-09-24T07:43:23.552Z",
-      "newest": "2026-12-19T17:39:05.852Z"
+      "newest": "2026-12-20T14:07:15.249Z"
     },
     "hiodoshiao": {
       "name": "Hiodoshi Ao",
@@ -582,9 +582,9 @@
       "gen": "ASOBI★MAWARI-TAI!",
       "handle": "achichi_mela",
       "avatar": "https://pbs.twimg.com/profile_images/2103079211145838592/0RxOpE7q_400x400.png",
-      "n": 995,
+      "n": 997,
       "oldest": "2026-09-18T03:02:00.368Z",
-      "newest": "2026-12-20T13:11:28.674Z"
+      "newest": "2026-12-20T14:10:12.483Z"
     },
     "sorashina_sopia": {
       "name": "Sorashina Sopia",
@@ -690,9 +690,9 @@
       "gen": "holoro",
       "handle": "pavoliareine",
       "avatar": "https://pbs.twimg.com/profile_images/1860929815672721408/Vv67r9Uh_400x400.jpg",
-      "n": 1644,
+      "n": 1645,
       "oldest": "2025-08-03T12:29:38.697Z",
-      "newest": "2026-12-20T13:43:08.596Z"
+      "newest": "2026-12-20T14:19:07.632Z"
     },
     "vestiazeta": {
       "name": "Vestia Zeta",
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      5331
+      5341
     ],
     [
       "2026-11",
@@ -1317,5 +1317,5 @@
       68
     ]
   ],
-  "total": 126521
+  "total": 126531
 }
