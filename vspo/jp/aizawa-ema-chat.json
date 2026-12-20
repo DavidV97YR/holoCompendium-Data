@@ -1,7 +1,7 @@
 {
   "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
   "channelName": "Aizawa Ema",
-  "lastUpdated": "2026-12-20T19:10:24.953Z",
+  "lastUpdated": "2026-12-20T20:01:58.721Z",
   "streams": {
     "Go6FaEy_dUE": {
       "cur": {
@@ -15507,8 +15507,13 @@
       "member": 3
     },
     "o8IBdrnD1MI": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 9022
+      },
+      "sc": 21,
+      "sticker": 2,
+      "member": 18,
+      "milestone": 1
     }
   }
 }
