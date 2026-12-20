@@ -1,11 +1,12 @@
 name: X Posts
+run-name: X Posts · ${{ inputs.mode }} · ${{ inputs.org }}
 
 # Manual or cron-job.org dispatch only. No runs on push or pull request.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Check files offline, sync recent posts, or read one older page per account
+        description: Check files offline, sync recent posts, or read up to four older pages per account
         type: choice
         options: [check, sync, history]
         default: check
@@ -35,6 +36,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          # A scheduled run may have waited for the other mode to publish.
+          # Start from the latest branch state, including its saved cursors.
+          ref: ${{ github.ref }}
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/x-posts/
