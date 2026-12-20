@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/JCY2pnKwXdJ-vz9kY_UBwmFMMiql7X3Ic57KIlRaCDkaas_XAOLoitDUDuipD1qBKgcH_Dx5NQ=s0",
     "subscriberCount": 532000
   },
-  "lastUpdated": "2026-12-20T16:12:15.517Z",
+  "lastUpdated": "2026-12-20T18:12:59.089Z",
   "videoCount": 1588,
   "videos": [
     {
       "id": "tpAxHnwj9Ms",
       "title": "【雑談】おやすみChill Time【空澄セナ/ぶいすぽっ!】",
-      "published": "2026-12-20T12:17:24.000Z",
+      "published": "2026-12-20T17:30:31+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 10295,
+      "status": "past",
       "scheduledStart": "2026-12-20T14:30:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-20T14:30:21.000Z"
@@ -15703,7 +15703,8 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2025-07-19T12:00:00.000Z"
+      "scheduledStart": "2025-07-19T12:00:00.000Z",
+      "missStreak": 1
     },
     {
       "id": "VL98Vx-FgXY",
