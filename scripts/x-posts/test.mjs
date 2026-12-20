@@ -121,7 +121,8 @@ test('an empty older page ends the history only after three separate runs',async
   const empty={posts:[],next:null,empty:true};
   for (const n of [1,2]) {
     const run=load();
-    await assert.rejects(scan(run,'alice',true,async(h,c)=>{assert.equal(c,'older');return empty}),new RegExp('try '+n+' of 3'));
+    await assert.rejects(scan(run,'alice',true,async(h,c)=>{assert.equal(c,'older');return empty}),
+      err=>err.waiting===true && new RegExp('try '+n+' of 3').test(err.message));
     run.save();
     assert.equal(load().get('alice').next,'older');
   }

@@ -32,7 +32,7 @@ const hasHistory = ({store,handle}) => {
   return !s.checked || !!s.next;
 };
 let last = 0, consecutive = 0, retries = 0, pages = 0;
-const failures = [];
+const failures = [], waiting = [];
 const start = Date.now();
 const age = ({store,handle}) => {
   const s = store.get(handle);
@@ -81,6 +81,17 @@ collect: for (let round=1; round<=rounds && queue.length; round++) {
       if (history && hasHistory(job)) nextRound.push(job);
     } catch (err) {
       if (err.code === 'ERR_ASSERTION' || err instanceof SyntaxError || err.syscall) throw err;
+      // An empty older page being confirmed over three runs (scan.mjs) is
+      // expected near the end of an account's history: noted, not a failure,
+      // and not part of the five-in-a-row stop. The account rests until the
+      // next run, so each try is a separate run.
+      if (err.waiting) {
+        const detail = '@'+handle+': '+reason(err);
+        waiting.push(detail);
+        console.log(detail);
+        if (process.env.GITHUB_ACTIONS === 'true') console.log('::notice::'+detail);
+        continue;
+      }
       const detail = '@'+handle+' (round '+round+'/'+rounds+'): '+reason(err);
       failures.push(detail);
       console.warn(detail);
@@ -98,7 +109,8 @@ const summary = [
   '- Pages read: '+pages,
   '- New posts: '+(total()-before),
   '- Extra attempts: '+retries,
-  '- Failed checks: '+failures.length
+  '- Failed checks: '+failures.length,
+  ...(waiting.length ? ['- Waiting to confirm the end of history: '+waiting.length] : [])
 ];
 if (history) {
   const left = jobs.filter(hasHistory).length;
@@ -109,6 +121,9 @@ if (history) {
 }
 if (failures.length) {
   summary.push('', '#### Incomplete checks', ...failures.map(detail=>'- `'+detail+'`'));
+}
+if (waiting.length) {
+  summary.push('', '#### Waiting to confirm the end of history', ...waiting.map(detail=>'- `'+detail+'`'));
 }
 console.log(summary.join('\n'));
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary.join('\n')+'\n');

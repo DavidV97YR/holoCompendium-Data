@@ -20,7 +20,8 @@ export async function scan(store, handle, older, request, now = new Date().toISO
       if (tries < 3) {
         s.empty = {cursor, tries};
         store.commit(handle, s, []);
-        throw Error('Empty history page, try ' + tries + ' of 3');
+        // Not a failure: collect.mjs lists it as waiting, and the run goes on.
+        throw Object.assign(Error('Empty history page, try ' + tries + ' of 3'), {waiting:true});
       }
       s.empty = undefined;
       s.next = null;
