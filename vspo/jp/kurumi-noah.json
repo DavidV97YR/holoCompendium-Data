@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5eeeR5MicXGp-wrT04AutRX4kT3Sb1WVKmGBqCToXpj4frJSIdNXKKM75zBF0H2ivpTyEj79eQ=s0",
     "subscriberCount": 816000
   },
-  "lastUpdated": "2026-12-20T09:01:36.054Z",
+  "lastUpdated": "2026-12-20T10:11:46.856Z",
   "videoCount": 2878,
   "videos": [
+    {
+      "id": "zGjMeWOBD6I",
+      "title": "【 APEX 】#Peace祭 に参加します！/えでんさん、てとち【 ぶいすぽっ！胡桃のあ 】",
+      "published": "2026-12-20T08:50:02+00:00",
+      "type": "stream",
+      "duration": 12566,
+      "status": "past",
+      "scheduledStart": "2026-12-20T06:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-20T05:08:55.000Z"
+    },
     {
       "id": "_73s6LQ-uJ8",
       "title": "【 APEX 】#Peace祭 決勝いくぞ！/えでんさん、てとち【 ぶいすぽっ！胡桃のあ 】",
       "published": "2026-12-20T08:39:18.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-20T09:30:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "zGjMeWOBD6I",
-      "title": "【 APEX 】#Peace祭 に参加します！/えでんさん、てとち【 ぶいすぽっ！胡桃のあ 】",
-      "published": "2026-12-20T04:52:47.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-20T06:00:00.000Z",
+      "scheduledStart": "2026-12-20T09:30:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2026-12-20T05:08:55.000Z"
+      "actualStart": "2026-12-20T09:34:14.000Z"
     },
     {
       "id": "CdMVth2NEpA",
