@@ -1,7 +1,7 @@
 {
   "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
   "channelName": "Yukihana Lamy",
-  "lastUpdated": "2026-12-20T17:03:20.029Z",
+  "lastUpdated": "2026-12-20T18:20:23.199Z",
   "streams": {
     "yssZGngfE7E": {
       "cur": {
@@ -21322,8 +21322,13 @@
       "milestone": 3
     },
     "0PIZCUG0y1Q": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "NT$": 180,
+        "¥": 3000
+      },
+      "sc": 15,
+      "member": 3,
+      "milestone": 2
     }
   }
 }

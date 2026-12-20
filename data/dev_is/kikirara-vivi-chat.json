@@ -1,7 +1,7 @@
 {
   "channelId": "UCGzTVXqMQHa4AgJVJIVvtDQ",
   "channelName": "Kikirara Vivi",
-  "lastUpdated": "2026-12-20T17:01:52.368Z",
+  "lastUpdated": "2026-12-20T18:03:44.683Z",
   "streams": {
     "X4W9H1wdYZI": {
       "cur": {
@@ -10491,8 +10491,17 @@
       "member": 2
     },
     "yHhKJp2IyeU": {
-      "e": "http403",
-      "n": 3
+      "cur": {
+        "CA$": 5,
+        "$": 31.98,
+        "TRY": 899.98,
+        "SGD": 10,
+        "¥": 3520
+      },
+      "sc": 14,
+      "sticker": 1,
+      "member": 5,
+      "milestone": 3
     }
   }
 }

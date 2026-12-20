@@ -1,7 +1,7 @@
 {
   "channelId": "UCy9mgxB8pn2C4aNK_MPthDQ",
   "channelName": "Suzuna Tsuzuri",
-  "lastUpdated": "2026-12-20T17:02:16.636Z",
+  "lastUpdated": "2026-12-20T18:08:00.796Z",
   "streams": {
     "M9sb87e-IVM": 0,
     "BFlpKxkM7oM": 0,
@@ -563,8 +563,14 @@
       "sent": 61
     },
     "dQX7PMOHJNM": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "¥": 30560,
+        "NT$": 15,
+        "₩": 7500
+      },
+      "sc": 36,
+      "member": 4,
+      "milestone": 2
     }
   }
 }
