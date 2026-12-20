@@ -31,17 +31,33 @@ const hasHistory = ({store,handle}) => {
   const s = store.get(handle);
   return !s.checked || !!s.next;
 };
-let last = 0, consecutive = 0, failures = 0, pages = 0;
+let last = 0, consecutive = 0, retries = 0, pages = 0;
+const failures = [];
 const start = Date.now();
 const age = ({store,handle}) => {
   const s = store.get(handle);
   return (history ? s.historyAt : s.checked) || '';
 };
-async function request(store,key,cursor) {
-  await delay(Math.max(0,last + 2100 - Date.now()));
+function reason(err) {
+  return String(err.message || 'Unknown error').replace(/[^a-zA-Z0-9 .(),_-]/g,' ').slice(0,120);
+}
+async function request(store,key,cursor,retry=false) {
+  await delay(retry ? 5000 : Math.max(0,last + 2100 - Date.now()));
   last = Date.now();
   if (last - start >= 21 * 60000) throw Object.assign(Error('Time budget reached'),{status:408});
-  const page = await profile(key,cursor);
+  let page;
+  try {
+    page = await profile(key,cursor);
+  } catch (err) {
+    // Retry the identical read once, before any page or cursor is committed.
+    // Keep a small shared budget. Leave outages and rate limits for later.
+    const transient = [500,502,503,504,520,522,524].includes(err.status)
+      || err.name === 'TimeoutError' || (err instanceof TypeError && err.message === 'fetch failed');
+    if (!transient || retry || retries >= 3 || Date.now() - start + 5000 >= 21 * 60000) throw err;
+    retries++;
+    console.warn('@'+key,reason(err),'Retrying this page once in 5 seconds.');
+    return request(store,key,cursor,true);
+  }
   if (page.warnings.length) throw Error(page.warnings[0]);
   Object.assign(store.videos,page.videos);
   pages++;
@@ -61,13 +77,14 @@ collect: for (let round=1; round<=rounds && queue.length; round++) {
       consecutive = 0;
       console.log('@'+handle,n,'posts read');
       if (store.get(handle).pending) console.warn('@'+handle,store.get(handle).pending);
-      // scan commits the cursor for this page. Do not start a finished
-      // account over or retry an unsuccessful page in the same run.
+      // Only successful pages with more history join the next round.
       if (history && hasHistory(job)) nextRound.push(job);
     } catch (err) {
       if (err.code === 'ERR_ASSERTION' || err instanceof SyntaxError || err.syscall) throw err;
-      console.warn('@'+handle,err.message);
-      failures++;
+      const detail = '@'+handle+' (round '+round+'/'+rounds+'): '+reason(err);
+      failures.push(detail);
+      console.warn(detail);
+      if (process.env.GITHUB_ACTIONS === 'true') console.log('::warning::'+detail);
       if ([401,402,403,408,429,530].includes(err.status) || ++consecutive >= 5) break collect;
     }
   }
@@ -80,15 +97,19 @@ const summary = [
   '### X Posts · '+mode+' · '+org+(only ? ' · '+only : ''),
   '- Pages read: '+pages,
   '- New posts: '+(total()-before),
-  '- Failed checks: '+failures
+  '- Extra attempts: '+retries,
+  '- Failed checks: '+failures.length
 ];
 if (history) {
   const left = jobs.filter(hasHistory).length;
   summary.push('- Accounts with history remaining: '+left+' of '+jobs.length);
-  if (!left && !failures && org === 'both' && !only) {
+  if (!left && !failures.length && org === 'both' && !only) {
     summary.push('', 'No older pages available for the configured accounts. Disable the history cron job and keep sync enabled.');
   }
 }
+if (failures.length) {
+  summary.push('', '#### Incomplete checks', ...failures.map(detail=>'- `'+detail+'`'));
+}
 console.log(summary.join('\n'));
 if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary.join('\n')+'\n');
-if (failures) process.exitCode = 2;
+if (failures.length) process.exitCode = 2;
