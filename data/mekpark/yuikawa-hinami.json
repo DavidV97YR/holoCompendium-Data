@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 78300
   },
-  "lastUpdated": "2026-12-21T10:11:37.958Z",
+  "lastUpdated": "2026-12-21T12:10:26.890Z",
   "videoCount": 489,
   "videos": [
+    {
+      "id": "YWcYECYJ_mk",
+      "title": "【ポケモンダイパリメイク】ポケモン初心者、でんきだま持ちピカチュウ捕獲耐久するおりゅん！#8【初見プレイ】#ひなみ通信 #由比河ひなみ",
+      "published": "2026-12-21T11:12:46+00:00",
+      "type": "stream",
+      "duration": 17531,
+      "status": "past",
+      "scheduledStart": "2026-12-21T06:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-21T06:03:16.000Z"
+    },
     {
       "id": "om7bJfWID0c",
       "title": "【初心者ソロARK】#6 テイム編!いっぱい話しながら恐竜めちゃめちゃテイムしていくぞ！！！  【目指せブルードマザー討伐】　#墨汐さやな ＃さやな時間 ＃ASA",
@@ -74,17 +85,6 @@
       "actualStart": "2026-12-20T03:01:01.000Z"
     },
     {
-      "id": "YWcYECYJ_mk",
-      "title": "【ポケモンダイパリメイク】ポケモン初心者、でんきだま持ちピカチュウ捕獲耐久するおりゅん！#8【初見プレイ】#ひなみ通信 #由比河ひなみ",
-      "published": "2026-12-19T17:19:29.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-21T06:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-21T06:03:16.000Z"
-    },
-    {
       "id": "CFy5DncWv3M",
       "title": "【ポケモンダイパリメイク】ポケモン初心者、勝てるかはさておきギンガ団は許さないヌオー！#7【初見プレイ】#ひなみ通信 #由比河ひなみ",
       "published": "2026-12-19T09:48:04+00:00",
@@ -101,9 +101,10 @@
       "published": "2026-12-19T05:01:58.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-21T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-21T11:00:07.000Z"
     },
     {
       "id": "7dUhTLNMYLM",
