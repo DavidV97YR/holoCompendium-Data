@@ -32,9 +32,9 @@
       "gen": "VSPO! JP",
       "handle": "toto_kogara",
       "avatar": "https://pbs.twimg.com/profile_images/2001967634213212160/yTVsx2pS_400x400.jpg",
-      "n": 4474,
+      "n": 4475,
       "oldest": "2021-09-07T10:14:26.324Z",
-      "newest": "2026-12-21T07:20:51.638Z"
+      "newest": "2026-12-21T09:03:16.202Z"
     },
     "uruha_ichinose": {
       "name": "Ichinose Uruha",
@@ -104,9 +104,9 @@
       "gen": "VSPO! JP",
       "handle": "Lisa_hanabusa",
       "avatar": "https://pbs.twimg.com/profile_images/1874097043301699584/zi7RmmP3_400x400.jpg",
-      "n": 4579,
+      "n": 4581,
       "oldest": "2023-02-12T00:20:15.216Z",
-      "newest": "2026-12-21T07:33:41.736Z"
+      "newest": "2026-12-21T09:13:37.604Z"
     },
     "ren_kisaragi__": {
       "name": "Kisaragi Ren",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 763,
+      "n": 764,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-21T03:27:57.809Z"
+      "newest": "2026-12-21T08:55:37.152Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1616
+      1620
     ],
     [
       "2026-11",
@@ -664,5 +664,5 @@
       71
     ]
   ],
-  "total": 111786
+  "total": 111790
 }
