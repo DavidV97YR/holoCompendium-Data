@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/463BQdwrff-GKTT3iO3xc6RaNtSRzx5azhDVC7sf9rXN9sRS3nVe6gICEZrXX0NUffMuJG8nQPk=s0",
     "subscriberCount": 1150000
   },
-  "lastUpdated": "2026-12-21T06:11:17.978Z",
+  "lastUpdated": "2026-12-21T10:06:33.252Z",
   "videoCount": 1391,
   "videos": [
+    {
+      "id": "eI8f-nD1Xzg",
+      "title": "#風真いろは5周年 京都にご褒美ロケに行ってきた📍【風真いろは/ホロライブ】",
+      "published": "2026-12-21T09:00:08+00:00",
+      "type": "video",
+      "duration": 2463,
+      "status": "past",
+      "scheduledStart": "2026-12-21T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-21T09:00:08.000Z"
+    },
     {
       "id": "ACEvEQCu52M",
       "title": "風真いろはの #ねるまえらじお 📻❣ #32",
@@ -32,16 +43,6 @@
       "scheduledStart": "2026-12-20T23:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-20T23:00:46.000Z"
-    },
-    {
-      "id": "eI8f-nD1Xzg",
-      "title": "#風真いろは5周年 京都にご褒美ロケに行ってきた📍【風真いろは/ホロライブ】",
-      "published": "2026-12-20T07:55:44.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-21T09:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "9E0QAdJiYIo",
@@ -1445,7 +1446,8 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2026-08-23T08:00:00Z"
+      "scheduledStart": "2026-08-23T08:00:00Z",
+      "missStreak": 1
     },
     {
       "id": "NeAx7gIaKtk",
