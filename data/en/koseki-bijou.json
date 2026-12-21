@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zShm3O93N6Ivv09pQbGLa86PjU1WLnUXEXN7ITNlErXScJhkD00cog8lUBSo7t_7NOpYFqukWA=s0",
     "subscriberCount": 1010000
   },
-  "lastUpdated": "2026-12-21T02:07:34.311Z",
+  "lastUpdated": "2026-12-21T04:07:39.714Z",
   "videoCount": 1013,
   "videos": [
     {
@@ -17,17 +17,18 @@
       "published": "2026-12-20T16:32:01.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-21T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-21T02:59:53.000Z"
     },
     {
       "id": "Mc_MqvD3oVY",
       "title": "【CHATTING STREAM】HOLIDAY YAP YAP",
       "published": "2026-12-20T16:31:30.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 5643,
+      "status": "past",
       "scheduledStart": "2026-12-21T01:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-21T00:59:38.000Z"
