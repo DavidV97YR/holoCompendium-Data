@@ -1,7 +1,7 @@
 {
   "channelId": "UCS5l_Y0oMVTjEos2LuyeSZQ",
   "channelName": "Yumeno Akari",
-  "lastUpdated": "2026-10-21T16:12:23.027Z",
+  "lastUpdated": "2026-12-22T23:06:01.771Z",
   "streams": {
     "aJQG8X80Az8": {
       "milestone": 1
@@ -130,6 +130,10 @@
       "sticker": 2,
       "member": 123,
       "milestone": 38
+    },
+    "uRNTVDfDkoQ": {
+      "e": "http503",
+      "n": 0
     }
   }
 }
