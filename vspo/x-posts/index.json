@@ -80,9 +80,9 @@
       "gen": "VSPO! JP",
       "handle": "sena_asumi",
       "avatar": "https://pbs.twimg.com/profile_images/2086259513313869824/4LONmKHY_400x400.jpg",
-      "n": 6058,
+      "n": 6060,
       "oldest": "2020-07-16T12:00:00.256Z",
-      "newest": "2026-12-22T16:12:53.791Z"
+      "newest": "2026-12-22T22:27:45.780Z"
     },
     "hinano_tachiba7": {
       "name": "Tachibana Hinano",
@@ -152,9 +152,9 @@
       "gen": "VSPO! JP",
       "handle": "Ema_Aizawa",
       "avatar": "https://pbs.twimg.com/profile_images/2008150120018415617/hl-RM_7S_400x400.jpg",
-      "n": 9086,
+      "n": 9087,
       "oldest": "2022-01-08T08:40:03.836Z",
-      "newest": "2026-12-22T09:20:13.762Z"
+      "newest": "2026-12-22T22:19:36.346Z"
     },
     "runa_shinomiya": {
       "name": "Shinomiya Runa",
@@ -212,9 +212,9 @@
       "gen": "VSPO! JP",
       "handle": "AKARINdaooo",
       "avatar": "https://pbs.twimg.com/profile_images/1804138636423892995/8e6VfxvB_400x400.jpg",
-      "n": 5924,
+      "n": 5925,
       "oldest": "2020-09-18T02:02:00.337Z",
-      "newest": "2026-12-22T21:58:42.843Z"
+      "newest": "2026-12-22T22:19:45.430Z"
     },
     "kuromu_yano": {
       "name": "Yano Kuromu",
@@ -260,9 +260,9 @@
       "gen": "VSPO! JP",
       "handle": "Hanabi_Choya",
       "avatar": "https://pbs.twimg.com/profile_images/1851908795443916800/iOVHANSX_400x400.jpg",
-      "n": 4503,
+      "n": 4505,
       "oldest": "2024-10-31T09:03:43.308Z",
-      "newest": "2026-12-22T21:55:37.541Z"
+      "newest": "2026-12-22T22:30:08.841Z"
     },
     "amayui_moka": {
       "name": "Amayui Moka",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1732
+      1738
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       36
     ]
   ],
-  "total": 169412
+  "total": 169418
 }
