@@ -1,7 +1,7 @@
 {
   "channelId": "UC1uv2Oq6kNxgATlCiez59hw",
   "channelName": "Tokoyami Towa",
-  "lastUpdated": "2026-12-20T11:06:34.440Z",
+  "lastUpdated": "2026-12-22T17:11:01.807Z",
   "streams": {
     "bQ8PMeJiruQ": {
       "cur": {
@@ -25739,6 +25739,19 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "05oMvgyfgXg": {
+      "cur": {
+        "₱": 250,
+        "¥": 5508,
+        "$": 50,
+        "£": 1.99,
+        "₪": 6,
+        "HK$": 25
+      },
+      "sc": 9,
+      "member": 6,
+      "milestone": 5
     }
   }
 }
