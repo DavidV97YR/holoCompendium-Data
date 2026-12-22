@@ -68,9 +68,9 @@
       "gen": "VSPO! JP",
       "handle": "mimi_tosaki",
       "avatar": "https://pbs.twimg.com/profile_images/2132729781712281600/dPHTXSy0_400x400.jpg",
-      "n": 6716,
+      "n": 6717,
       "oldest": "2020-10-14T20:41:41.965Z",
-      "newest": "2026-12-21T06:29:45.207Z"
+      "newest": "2026-12-22T06:13:46.568Z"
     },
     "sena_asumi": {
       "name": "Asumi Sena",
@@ -176,9 +176,9 @@
       "gen": "VSPO! JP",
       "handle": "tsuna_nekota",
       "avatar": "https://pbs.twimg.com/profile_images/2111462360598900737/r805VwyL_400x400.jpg",
-      "n": 6738,
+      "n": 6739,
       "oldest": "2022-06-24T15:08:47.614Z",
-      "newest": "2026-12-21T18:00:08.184Z"
+      "newest": "2026-12-22T06:21:33.593Z"
     },
     "ramune_shirana3": {
       "name": "Shiranami Ramune",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 765,
+      "n": 766,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-22T01:51:24.767Z"
+      "newest": "2026-12-22T06:37:54.710Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1673
+      1676
     ],
     [
       "2026-11",
@@ -736,5 +736,5 @@
       19
     ]
   ],
-  "total": 145345
+  "total": 145348
 }
