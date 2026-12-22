@@ -20,9 +20,9 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 7629,
+      "n": 7630,
       "oldest": "2024-02-11T04:00:00.199Z",
-      "newest": "2026-12-22T07:48:16.276Z"
+      "newest": "2026-12-22T12:20:38.997Z"
     },
     "robocosan": {
       "name": "Robocosan",
@@ -44,9 +44,9 @@
       "gen": "Gen 0",
       "handle": "AZKi_VDiVA",
       "avatar": "https://pbs.twimg.com/profile_images/2039357571904249856/JbrLwsNk_400x400.jpg",
-      "n": 7635,
+      "n": 7636,
       "oldest": "2021-02-24T11:08:38.515Z",
-      "newest": "2026-12-22T08:02:22.630Z"
+      "newest": "2026-12-22T12:18:01.150Z"
     },
     "sakuramiko35": {
       "name": "Sakura Miko",
@@ -104,9 +104,9 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 7467,
+      "n": 7468,
       "oldest": "2025-04-03T13:10:03.527Z",
-      "newest": "2026-12-22T09:41:14.075Z"
+      "newest": "2026-12-22T12:22:32.179Z"
     },
     "natsuiromatsuri": {
       "name": "Natsuiro Matsuri",
@@ -294,9 +294,9 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 7572,
+      "n": 7575,
       "oldest": "2024-09-09T13:05:23.556Z",
-      "newest": "2026-12-22T12:09:15.767Z"
+      "newest": "2026-12-22T12:33:21.975Z"
     },
     "tokoyamitowa": {
       "name": "Tokoyami Towa",
@@ -366,9 +366,9 @@
       "gen": "Gen 5",
       "handle": "yukihanalamy",
       "avatar": "https://pbs.twimg.com/profile_images/2127013444067209216/qdhR4Lht_400x400.jpg",
-      "n": 7613,
+      "n": 7614,
       "oldest": "2022-07-20T03:07:50.046Z",
-      "newest": "2026-12-22T07:54:59.454Z"
+      "newest": "2026-12-22T12:18:56.392Z"
     },
     "momosuzunene": {
       "name": "Momosuzu Nene",
@@ -498,9 +498,9 @@
       "gen": "ReGLOSS",
       "handle": "juufuuteiraden",
       "avatar": "https://pbs.twimg.com/profile_images/2098728433828462592/u8l2nGAi_400x400.png",
-      "n": 5247,
+      "n": 5248,
       "oldest": "2023-09-04T07:01:14.788Z",
-      "newest": "2026-12-22T07:51:35.313Z"
+      "newest": "2026-12-22T12:16:17.887Z"
     },
     "todoroki_hajime": {
       "name": "Todoroki Hajime",
@@ -702,9 +702,9 @@
       "gen": "holoh3ro",
       "handle": "vestiazeta",
       "avatar": "https://pbs.twimg.com/profile_images/1879880502548770816/wmuNj293_400x400.jpg",
-      "n": 7586,
+      "n": 7587,
       "oldest": "2022-08-16T00:12:56.390Z",
-      "newest": "2026-12-22T06:58:19.950Z"
+      "newest": "2026-12-22T12:23:10.026Z"
     },
     "kaelakovalskia": {
       "name": "Kaela Kovalskia",
@@ -918,9 +918,9 @@
       "gen": "Justice",
       "handle": "ERBloodflame",
       "avatar": "https://pbs.twimg.com/profile_images/1803258377948315649/E-Uv9YfS_400x400.png",
-      "n": 1660,
+      "n": 1661,
       "oldest": "2024-06-19T03:04:14.606Z",
-      "newest": "2026-12-20T18:49:53.980Z"
+      "newest": "2026-12-22T12:12:25.520Z"
     },
     "gigimurin": {
       "name": "Gigi Murin",
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      5824
+      5834
     ],
     [
       "2026-11",
@@ -1421,5 +1421,5 @@
       27
     ]
   ],
-  "total": 452539
+  "total": 452549
 }
