@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5eeeR5MicXGp-wrT04AutRX4kT3Sb1WVKmGBqCToXpj4frJSIdNXKKM75zBF0H2ivpTyEj79eQ=s0",
     "subscriberCount": 816000
   },
-  "lastUpdated": "2026-12-23T07:33:59.780Z",
+  "lastUpdated": "2026-12-23T08:12:34.201Z",
   "videoCount": 2882,
   "videos": [
     {
@@ -17,13 +17,15 @@
       "published": "2026-12-23T07:24:29.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "status": "live",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-23T07:30:00.000Z",
+      "actualStart": "2026-12-23T07:46:41.000Z"
     },
     {
       "id": "M442QissPDg",
       "title": "【 APEX 】15時まで！【 ぶいすぽっ！胡桃のあ 】",
-      "published": "2026-12-23T04:07:36.000Z",
+      "published": "2026-12-23T06:29:01+00:00",
       "type": "stream",
       "duration": 7718,
       "status": "past",
