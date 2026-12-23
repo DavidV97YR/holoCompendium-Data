@@ -8,18 +8,19 @@
     "bannerUrl": "https://yt3.googleusercontent.com/BMYYoRRyxad4xtG8T-rKkkeR041IJ-1nlIDZXkDhd7nmu5JsXpMkwQnrNFbTXI0LaMcmNHzVVO0=s0",
     "subscriberCount": 1600000
   },
-  "lastUpdated": "2026-12-23T06:03:55.744Z",
+  "lastUpdated": "2026-12-23T10:02:37.224Z",
   "videoCount": 1758,
   "videos": [
     {
       "id": "xJllFoUkZo4",
       "title": "YouTube, marry me.",
-      "published": "2026-12-22T16:57:59.000Z",
+      "published": "2026-12-23T10:00:10+00:00",
       "type": "video",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-23T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-23T10:00:10.000Z"
     },
     {
       "id": "cwZ_79gagUE",
