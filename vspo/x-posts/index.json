@@ -248,9 +248,9 @@
       "gen": "VSPO! JP",
       "handle": "yuuhi_sendo",
       "avatar": "https://pbs.twimg.com/profile_images/1785226750089433088/mrijg6NS_400x400.jpg",
-      "n": 3937,
+      "n": 3938,
       "oldest": "2024-04-30T09:02:58.787Z",
-      "newest": "2026-12-22T12:20:41.542Z"
+      "newest": "2026-12-23T03:01:00.405Z"
     },
     "hanabi_choya": {
       "name": "Choya Hanabi",
@@ -368,9 +368,9 @@
       "gen": "VSPO! EN",
       "handle": "erissuzukami",
       "avatar": "https://pbs.twimg.com/profile_images/2130005920172404736/BLDPsTkj_400x400.jpg",
-      "n": 1188,
+      "n": 1189,
       "oldest": "2025-11-14T02:00:13.773Z",
-      "newest": "2026-12-23T01:37:05.343Z"
+      "newest": "2026-12-23T03:00:00.212Z"
     },
     "junoumezono": {
       "name": "Juno Umezono",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 767,
+      "n": 768,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-22T15:41:44.631Z"
+      "newest": "2026-12-23T03:05:00.500Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1746
+      1749
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       36
     ]
   ],
-  "total": 174794
+  "total": 174797
 }
