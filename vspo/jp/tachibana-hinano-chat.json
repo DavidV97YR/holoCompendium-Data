@@ -1,7 +1,7 @@
 {
   "channelId": "UCvUc0m317LWTTPZoBQV479A",
   "channelName": "Tachibana Hinano",
-  "lastUpdated": "2026-12-23T19:13:34.444Z",
+  "lastUpdated": "2026-12-23T20:02:52.758Z",
   "streams": {
     "VZ4VwhwELcY": {
       "cur": {
@@ -15435,8 +15435,12 @@
       "milestone": 2
     },
     "Sb07c6wa6Q0": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 7020,
+        "CA$": 2
+      },
+      "sc": 17,
+      "milestone": 2
     }
   }
 }
