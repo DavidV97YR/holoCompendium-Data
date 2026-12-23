@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/eFqh1G4dN-AW9DaZYpgAYXHfi9dHft9r8z2kw63a7wTxfa0iokwGfaOyZEKWvOGA6CitCcHYqw=s0",
     "subscriberCount": 670000
   },
-  "lastUpdated": "2026-12-23T14:03:06.129Z",
+  "lastUpdated": "2026-12-23T16:14:38.028Z",
   "videoCount": 1800,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "【メン限】いぶいぶ【ぶいすぽ/八雲べに】",
       "published": "2026-12-23T13:51:33.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 6382,
+      "status": "past",
       "actualStart": "2026-12-23T13:59:17.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-23T14:00:00.000Z"
     },
     {
       "id": "ARPxc8lsjVQ",
