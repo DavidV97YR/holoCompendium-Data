@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/LMg2UC_mscUw5qEN-BUXWD8Y4QMZSAVDQom9kSQ9gtHPpT64QxRyXUS4yFQfiAoByM_r-JetSg=s0",
     "subscriberCount": 103000
   },
-  "lastUpdated": "2026-12-23T03:01:58.692Z",
+  "lastUpdated": "2026-12-23T04:15:32.374Z",
   "videoCount": 685,
   "videos": [
     {
@@ -39,7 +39,8 @@
       "duration": 0,
       "status": "upcoming",
       "scheduledStart": "2026-12-25T23:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "missStreak": 1
     },
     {
       "id": "aO0OBmUwMU4",
@@ -66,8 +67,8 @@
       "title": "【NAUGHTY OR NICE】JUDGING YOUR MOST UNHINGED CONFESSIONS !!【#VSPOEN #AryaKuroha】",
       "published": "2026-12-20T06:48:56.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 13194,
+      "status": "past",
       "scheduledStart": "2026-12-22T23:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-22T23:00:33.000Z"
