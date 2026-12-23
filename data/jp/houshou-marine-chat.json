@@ -1,7 +1,7 @@
 {
   "channelId": "UCCzUftO8KOVkV4wQG1vkUvg",
   "channelName": "Houshou Marine",
-  "lastUpdated": "2026-12-22T16:05:28.850Z",
+  "lastUpdated": "2026-12-23T17:06:07.712Z",
   "streams": {
     "AZX3tWkfk3M": {
       "cur": {
@@ -14665,6 +14665,10 @@
       "gift": 6,
       "recv": 17,
       "sent": 22
+    },
+    "6O71IQamhTI": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
