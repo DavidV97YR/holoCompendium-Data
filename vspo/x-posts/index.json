@@ -44,9 +44,9 @@
       "gen": "VSPO! JP",
       "handle": "uruha_ichinose",
       "avatar": "https://pbs.twimg.com/profile_images/1753117533664940032/NP-aP5RZ_400x400.jpg",
-      "n": 11013,
+      "n": 11014,
       "oldest": "2020-07-18T14:20:46.349Z",
-      "newest": "2026-12-23T09:59:40.724Z"
+      "newest": "2026-12-23T11:08:47.324Z"
     },
     "n0ah_kurumi": {
       "name": "Kurumi Noah",
@@ -176,9 +176,9 @@
       "gen": "VSPO! JP",
       "handle": "tsuna_nekota",
       "avatar": "https://pbs.twimg.com/profile_images/2111462360598900737/r805VwyL_400x400.jpg",
-      "n": 8275,
+      "n": 8276,
       "oldest": "2022-06-21T09:00:03.301Z",
-      "newest": "2026-12-23T10:09:31.511Z"
+      "newest": "2026-12-23T11:01:55.581Z"
     },
     "ramune_shirana3": {
       "name": "Shiranami Ramune",
@@ -224,9 +224,9 @@
       "gen": "VSPO! JP",
       "handle": "kuromu_yano",
       "avatar": "https://pbs.twimg.com/profile_images/2125113325508063233/pyOwMHQz_400x400.jpg",
-      "n": 4181,
+      "n": 4182,
       "oldest": "2023-12-06T12:04:06.561Z",
-      "newest": "2026-12-23T09:03:58.726Z"
+      "newest": "2026-12-23T10:42:21.173Z"
     },
     "kokage_tsumugi": {
       "name": "Tsumugi Kokage",
@@ -236,9 +236,9 @@
       "gen": "VSPO! JP",
       "handle": "kokage_tsumugi",
       "avatar": "https://pbs.twimg.com/profile_images/1985270023305527296/rwq7HlFJ_400x400.jpg",
-      "n": 2870,
+      "n": 2871,
       "oldest": "2024-03-17T11:06:51.724Z",
-      "newest": "2026-12-23T10:20:34.438Z"
+      "newest": "2026-12-23T10:38:39.785Z"
     },
     "yuuhi_sendo": {
       "name": "Sendo Yuuhi",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 768,
+      "n": 769,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-23T03:05:00.500Z"
+      "newest": "2026-12-23T11:11:00.242Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1796
+      1801
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       36
     ]
   ],
-  "total": 180386
+  "total": 180391
 }
