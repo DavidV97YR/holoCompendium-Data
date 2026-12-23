@@ -68,9 +68,9 @@
       "gen": "VSPO! JP",
       "handle": "mimi_tosaki",
       "avatar": "https://pbs.twimg.com/profile_images/2132729781712281600/dPHTXSy0_400x400.jpg",
-      "n": 7229,
+      "n": 7230,
       "oldest": "2020-07-02T04:00:00.206Z",
-      "newest": "2026-12-23T08:30:08.898Z"
+      "newest": "2026-12-23T09:06:43.962Z"
     },
     "sena_asumi": {
       "name": "Asumi Sena",
@@ -128,9 +128,9 @@
       "gen": "VSPO! JP",
       "handle": "KaminariQpi",
       "avatar": "https://pbs.twimg.com/profile_images/2055950997676261376/EjyMhxN2_400x400.jpg",
-      "n": 6613,
+      "n": 6614,
       "oldest": "2020-02-28T04:05:08.045Z",
-      "newest": "2026-12-23T02:00:01.028Z"
+      "newest": "2026-12-23T09:03:00.657Z"
     },
     "beni_yakumo": {
       "name": "Yakumo Beni",
@@ -164,9 +164,9 @@
       "gen": "VSPO! JP",
       "handle": "Runa_shinomiyA",
       "avatar": "https://pbs.twimg.com/profile_images/1839045768423817216/549FecAA_400x400.jpg",
-      "n": 3808,
+      "n": 3809,
       "oldest": "2021-09-23T10:04:23.313Z",
-      "newest": "2026-12-20T09:07:11.476Z"
+      "newest": "2026-12-23T09:00:14.432Z"
     },
     "tsuna_nekota": {
       "name": "Nekota Tsuna",
@@ -224,9 +224,9 @@
       "gen": "VSPO! JP",
       "handle": "kuromu_yano",
       "avatar": "https://pbs.twimg.com/profile_images/2125113325508063233/pyOwMHQz_400x400.jpg",
-      "n": 4180,
+      "n": 4181,
       "oldest": "2023-12-06T12:04:06.561Z",
-      "newest": "2026-12-23T02:14:10.099Z"
+      "newest": "2026-12-23T09:03:58.726Z"
     },
     "kokage_tsumugi": {
       "name": "Tsumugi Kokage",
@@ -248,9 +248,9 @@
       "gen": "VSPO! JP",
       "handle": "yuuhi_sendo",
       "avatar": "https://pbs.twimg.com/profile_images/1785226750089433088/mrijg6NS_400x400.jpg",
-      "n": 3939,
+      "n": 3940,
       "oldest": "2024-04-30T09:02:58.787Z",
-      "newest": "2026-12-23T08:16:48.802Z"
+      "newest": "2026-12-23T09:10:42.755Z"
     },
     "hanabi_choya": {
       "name": "Choya Hanabi",
@@ -284,9 +284,9 @@
       "gen": "VSPO! JP",
       "handle": "saine_ginjo",
       "avatar": "https://pbs.twimg.com/profile_images/2059604005437972480/tAF1EGZU_400x400.jpg",
-      "n": 801,
+      "n": 802,
       "oldest": "2026-01-11T08:59:15.159Z",
-      "newest": "2026-12-22T15:30:58.460Z"
+      "newest": "2026-12-23T08:59:45.410Z"
     },
     "chise_tatsumaki": {
       "name": "Tatsumaki Chise",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1775
+      1781
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       36
     ]
   ],
-  "total": 179176
+  "total": 179182
 }
