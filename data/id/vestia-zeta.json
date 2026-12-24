@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/CC8vsiTQUF_14W3YShXYHudJZJSUMgmsn46RBO5Yj2W_vMYvv0Aa5XqbdRFGag6nq5QvmnCZsKE=s0",
     "subscriberCount": 1060000
   },
-  "lastUpdated": "2026-12-24T12:08:17.686Z",
+  "lastUpdated": "2026-12-24T14:06:55.517Z",
   "videoCount": 1115,
   "videos": [
+    {
+      "id": "5QsrQ-G8oxA",
+      "title": "【Free Talk】I'll explain the concept of time!",
+      "published": "2026-12-24T12:48:51+00:00",
+      "type": "stream",
+      "duration": 6241,
+      "status": "past",
+      "scheduledStart": "2026-12-24T11:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-24T10:59:14.000Z"
+    },
     {
       "id": "HsKKloLJi5k",
       "title": "【Members】Karaoke! ♪【Unarchived】",
@@ -20,17 +31,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-25T12:00:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "5QsrQ-G8oxA",
-      "title": "【Free Talk】I'll explain the concept of time!",
-      "published": "2026-12-23T13:56:14.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-24T11:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-24T10:59:14.000Z"
     },
     {
       "id": "bdwM8QxwWSA",

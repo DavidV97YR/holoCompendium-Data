@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/JafmaaGU8bTW-rPXpH_NdUn7w1we8KQH4lxgOYj4TvX4gtPbzi-MgG_kwlepLEEsH4hmkaVD=s0",
     "subscriberCount": 1730000
   },
-  "lastUpdated": "2026-12-24T12:31:50.127Z",
+  "lastUpdated": "2026-12-24T14:02:54.948Z",
   "videoCount": 513,
   "videos": [
     {
@@ -19,17 +19,19 @@
       "duration": 0,
       "status": "live",
       "actualStart": "2026-12-24T12:17:50.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-24T12:15:00.000Z"
     },
     {
       "id": "fRexD24_MaQ",
       "title": "【メン限ASMR】クリスマス一緒に過ごしてくれる・・？🎁【百鬼あやめ/ホロライブ】",
       "published": "2026-12-24T10:38:25.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 394,
+      "status": "past",
       "scheduledStart": "2026-12-24T12:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-24T12:08:04.000Z"
     },
     {
       "id": "0tPxOjbP7DQ",
