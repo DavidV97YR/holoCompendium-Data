@@ -6,9 +6,9 @@
     "slug": "riko-solari",
     "avatarUrl": "https://yt3.ggpht.com/bGho6eDQPk7uQl3wvAPi2vt-upGXZr99KDjaHiWoQBKstD75_Em7GvT7svwM98WS1t6YHAjXBHc",
     "bannerUrl": "https://yt3.googleusercontent.com/J3gNrWHDsyHiY43K_Jonj23gn2jlX5y4qWH0DfWSnfVZ79uc7dBemaVzUSL2WvEL5UKLPCBx2zk=s0",
-    "subscriberCount": 73600
+    "subscriberCount": 73700
   },
-  "lastUpdated": "2026-12-24T06:28:15.335Z",
+  "lastUpdated": "2026-12-24T10:15:26.168Z",
   "videoCount": 579,
   "videos": [
     {
@@ -17,9 +17,10 @@
       "published": "2026-12-24T03:13:37.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-24T09:00:00.000Z",
-      "typedBy": "data-api"
+      "typedBy": "data-api",
+      "actualStart": "2026-12-24T09:04:18.000Z"
     },
     {
       "id": "fuGe5BXVGoc",
@@ -290,7 +291,7 @@
       "published": "2026-10-31T06:19:04.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "unavailable",
       "scheduledStart": "2026-12-22T22:00:00.000Z",
       "typedBy": "innertube"
     },
