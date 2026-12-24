@@ -661,6 +661,15 @@
           "width": 543,
           "height": 543,
           "bytes": 292040
+        },
+        {
+          "date": "2026-12-24",
+          "key": "en/mori-calliope/2026-12-24/avatar.webp",
+          "src": "https://yt3.ggpht.com/VLv-2YWK6Jg5i2aes01K52lbueX2Tj8IKgzhBCLUAyrartteXY-rYAofj_l5zDQwPvkdNkg-MQ",
+          "sha256": "7e69ef9e5e58c1d5e5aad109a9adf8bcf0459975ba15037e498fa3f5c974589f",
+          "width": 698,
+          "height": 699,
+          "bytes": 427624
         }
       ],
       "banner": [
@@ -675,7 +684,7 @@
         }
       ],
       "latest": {
-        "avatar": "en/mori-calliope/2026-09-26/avatar.webp",
+        "avatar": "en/mori-calliope/2026-12-24/avatar.webp",
         "banner": "en/mori-calliope/2026-09-26/banner.webp"
       }
     },
@@ -2706,5 +2715,5 @@
       }
     }
   },
-  "lastUpdated": "2026-11-29T14:17:46.327Z"
+  "lastUpdated": "2026-12-24T18:20:25.164Z"
 }
