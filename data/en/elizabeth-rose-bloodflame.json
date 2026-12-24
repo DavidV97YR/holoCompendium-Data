@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/wkioFy6NFpeZJi6LkB521yFmJxPhvUvunQyVLkGJqXszKiffPUtfeICzg0ZPxOI_NTHVBdH2dxc=s0",
     "subscriberCount": 667000
   },
-  "lastUpdated": "2026-12-23T22:31:48.990Z",
+  "lastUpdated": "2026-12-24T00:09:27.260Z",
   "videoCount": 365,
   "videos": [
     {
@@ -17,8 +17,10 @@
       "published": "2026-12-23T22:29:59.000Z",
       "type": "member",
       "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
+      "status": "live",
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-23T22:30:00.000Z",
+      "actualStart": "2026-12-23T22:32:20.000Z"
     },
     {
       "id": "jKVnLZOQQxY",
@@ -46,8 +48,8 @@
       "title": "【MEMBERSHIP】ARTHUR CHRISTMAS Watch-A-Long ~! 💄",
       "published": "2026-12-19T16:32:38.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 12543,
+      "status": "past",
       "scheduledStart": "2026-12-23T19:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-23T19:02:16.000Z"
