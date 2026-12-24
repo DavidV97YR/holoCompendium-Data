@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/EP1u-nLVWBd7baERapt2e_-iI4YVl1wCukSEmw0FP2CJFompE-7TtSlxG0uKk2oT5Kn8l54g1w=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-24T10:05:28.718Z",
+  "lastUpdated": "2026-12-24T12:06:47.417Z",
   "videoCount": 2582,
   "videos": [
     {
@@ -16,8 +16,8 @@
       "title": "【ポルカの伝説】プレゼント交換会しよ！！！！！",
       "published": "2026-12-24T10:00:09+00:00",
       "type": "video",
-      "duration": 0,
-      "status": "live",
+      "duration": 597,
+      "status": "past",
       "scheduledStart": "2026-12-24T10:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-24T10:00:09.000Z"
@@ -28,9 +28,10 @@
       "published": "2026-12-24T08:18:38.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-24T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-24T11:02:11.000Z"
     },
     {
       "id": "zbfNNc9uP44",

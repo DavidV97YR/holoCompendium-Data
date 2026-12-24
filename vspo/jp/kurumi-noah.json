@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5eeeR5MicXGp-wrT04AutRX4kT3Sb1WVKmGBqCToXpj4frJSIdNXKKM75zBF0H2ivpTyEj79eQ=s0",
     "subscriberCount": 816000
   },
-  "lastUpdated": "2026-12-24T12:02:59.570Z",
+  "lastUpdated": "2026-12-24T12:14:10.017Z",
   "videoCount": 2884,
   "videos": [
     {
@@ -26,10 +26,11 @@
       "title": "【 メン限 】おてやわらかに【 ぶいすぽっ！胡桃のあ 】",
       "published": "2026-12-24T10:03:36.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 4701,
+      "status": "past",
       "actualStart": "2026-12-24T10:10:37.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-24T10:05:00.000Z"
     },
     {
       "id": "YzPS4ZMd79s",
