@@ -32,9 +32,9 @@
       "gen": "VSPO! JP",
       "handle": "toto_kogara",
       "avatar": "https://pbs.twimg.com/profile_images/2001967634213212160/yTVsx2pS_400x400.jpg",
-      "n": 8399,
+      "n": 8400,
       "oldest": "2019-03-13T11:40:23.749Z",
-      "newest": "2026-12-21T11:22:46.042Z"
+      "newest": "2026-12-24T06:23:42.400Z"
     },
     "uruha_ichinose": {
       "name": "Ichinose Uruha",
@@ -44,9 +44,9 @@
       "gen": "VSPO! JP",
       "handle": "uruha_ichinose",
       "avatar": "https://pbs.twimg.com/profile_images/1753117533664940032/NP-aP5RZ_400x400.jpg",
-      "n": 13979,
+      "n": 13980,
       "oldest": "2019-07-23T13:33:04.750Z",
-      "newest": "2026-12-24T05:55:52.817Z"
+      "newest": "2026-12-24T06:03:06.657Z"
     },
     "n0ah_kurumi": {
       "name": "Kurumi Noah",
@@ -368,9 +368,9 @@
       "gen": "VSPO! EN",
       "handle": "erissuzukami",
       "avatar": "https://pbs.twimg.com/profile_images/2130005920172404736/BLDPsTkj_400x400.jpg",
-      "n": 1192,
+      "n": 1193,
       "oldest": "2025-11-14T02:00:13.773Z",
-      "newest": "2026-12-24T01:17:58.529Z"
+      "newest": "2026-12-24T06:30:58.914Z"
     },
     "junoumezono": {
       "name": "Juno Umezono",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1848
+      1851
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 186369
+  "total": 186372
 }
