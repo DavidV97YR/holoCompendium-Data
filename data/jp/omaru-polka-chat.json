@@ -1,7 +1,7 @@
 {
   "channelId": "UCK9V2B22uJYu3N7eR_BT9QA",
   "channelName": "Omaru Polka",
-  "lastUpdated": "2026-12-24T13:05:40.989Z",
+  "lastUpdated": "2026-12-24T15:06:04.041Z",
   "streams": {
     "5xy1_s3emDM": {
       "cur": {
@@ -23836,6 +23836,19 @@
       "sc": 3,
       "sticker": 5,
       "milestone": 1
+    },
+    "v456Xm68RQU": {
+      "cur": {
+        "¥": 48624,
+        "SGD": 10,
+        "€": 2
+      },
+      "sc": 45,
+      "member": 4,
+      "milestone": 8,
+      "gift": 5,
+      "recv": 24,
+      "sent": 35
     }
   }
 }
