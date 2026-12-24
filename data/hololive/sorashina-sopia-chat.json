@@ -1,7 +1,7 @@
 {
   "channelId": "UCROQtXcp2loQEmvpe5rhJzQ",
   "channelName": "Sorashina Sopia",
-  "lastUpdated": "2026-12-23T15:02:37.283Z",
+  "lastUpdated": "2026-12-24T11:02:50.852Z",
   "streams": {
     "NBPgxu6pLgk": 0,
     "-4_GMEGhyBk": 0,
@@ -467,6 +467,19 @@
       },
       "sc": 39,
       "member": 3
+    },
+    "uvDbq6opDdA": {
+      "cur": {
+        "¥": 91835,
+        "NT$": 135,
+        "₩": 10000
+      },
+      "sc": 69,
+      "sticker": 3,
+      "member": 5,
+      "gift": 6,
+      "recv": 70,
+      "sent": 70
     }
   }
 }
