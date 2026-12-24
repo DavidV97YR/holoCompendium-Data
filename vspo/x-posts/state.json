@@ -61,12 +61,10 @@
   },
   "uruha_ichinose": {
     "latest": "2136033621479972961",
-    "next": "originals:DAAHCgABHZyOgcl_uk0LAAIAAAATMTExNTA3MzUzNjA2MDU2MzQ1NQgAAwAAAAIAAA",
+    "next": "originals:DAAHCgABHZyOgcl_uioLAAIAAAATMTEwODMwNzM5MjMzOTQ2ODI5MQgAAwAAAAIAAA",
     "checked": "2026-12-24T09:39:45.278Z",
-    "historyAt": "2026-12-24T16:04:13.587Z",
+    "historyAt": "2026-12-24T16:39:19.350Z",
     "recentCursors": [
-      "originals:DAAHCgABHZyOgcl_u1ULAAIAAAATMTEyMzk1MjczNTcyMjgzNTk3MAgAAwAAAAIAAA",
-      "originals:DAAHCgABHZyOgcl_uz8LAAIAAAATMTEyMzY0OTY5MzgzMTk3NDkxMQgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOgcl_uykLAAIAAAATMTEyMzQzMTUyOTAwNTM2NzI5NwgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOgcl_uxMLAAIAAAATMTEyMjkyMDgzNTc0Mjc0NDU3NQgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOgcl_uv0LAAIAAAATMTEyMjUzMjc3MzQ2NDQ2MTMxMQgAAwAAAAIAAA",
@@ -76,8 +74,14 @@
       "originals:DAAHCgABHZyOgcl_uqULAAIAAAATMTEyMDM4MzY1MTgzMTg1MzA1NggAAwAAAAIAAA",
       "originals:DAAHCgABHZyOgcl_uo8LAAIAAAATMTExOTU4MzIwMzQ2NTg5MTg0MAgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOgcl_unkLAAIAAAATMTExODY3Mzg1MDE3NzE3OTY0OQgAAwAAAAIAAA",
-      "originals:DAAHCgABHZyOgcl_umMLAAIAAAATMTExNzIxMzgzMjAxNzg5OTUyMAgAAwAAAAIAAA"
-    ]
+      "originals:DAAHCgABHZyOgcl_umMLAAIAAAATMTExNzIxMzgzMjAxNzg5OTUyMAgAAwAAAAIAAA",
+      "originals:DAAHCgABHZyOgcl_uk0LAAIAAAATMTExNTA3MzUzNjA2MDU2MzQ1NQgAAwAAAAIAAA",
+      "originals:DAAHCgABHZyOgcl_ujcLAAIAAAATMTExMTg3NjczNzAxOTczNjA2NggAAwAAAAIAAA"
+    ],
+    "empty": {
+      "cursor": "originals:DAAHCgABHZyOgcl_uioLAAIAAAATMTEwODMwNzM5MjMzOTQ2ODI5MQgAAwAAAAIAAA",
+      "tries": 1
+    }
   },
   "n0ah_kurumi": {
     "latest": "2136073756888211934",
