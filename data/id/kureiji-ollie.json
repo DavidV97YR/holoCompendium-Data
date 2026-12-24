@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/RrSQcWKgnUWc6d5er-RJTZv_6I6PD8635RYKnkUyMJDio7pnAVN1HlS20SYzWCHoO26z7Q_6dg=s0",
     "subscriberCount": 1420000
   },
-  "lastUpdated": "2026-12-23T18:16:11.651Z",
+  "lastUpdated": "2026-12-24T04:06:31.336Z",
   "videoCount": 1861,
   "videos": [
     {
@@ -173,10 +173,11 @@
       "title": "【歌ってみた】 Trancing Pulse - Triad Primus/トライアドプリムス w/@AnyaMelfissa @PavoliaReine 【holoro cover】",
       "published": "2026-11-28T16:52:27.000Z",
       "type": "video",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 305,
+      "status": "past",
       "scheduledStart": "2026-12-24T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-24T03:00:06.000Z"
     },
     {
       "id": "Cd--7YUbqvQ",

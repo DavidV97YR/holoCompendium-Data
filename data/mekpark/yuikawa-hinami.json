@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 78500
   },
-  "lastUpdated": "2026-12-24T00:12:08.163Z",
+  "lastUpdated": "2026-12-24T04:11:55.765Z",
   "videoCount": 499,
   "videos": [
     {
@@ -60,17 +60,18 @@
       "published": "2026-12-23T13:42:52.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-24T03:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-24T03:00:06.000Z"
     },
     {
       "id": "TvMP4yFcYRM",
       "title": "【利用規約に同意したい】今日は同意できる女になります。【初見プレイ】#ひなみ通信 #由比河ひなみ #ACHRORA",
       "published": "2026-12-23T10:04:24.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 14359,
+      "status": "past",
       "scheduledStart": "2026-12-23T23:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-23T23:00:36.000Z"
