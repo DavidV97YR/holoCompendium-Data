@@ -152,9 +152,9 @@
       "gen": "VSPO! JP",
       "handle": "Ema_Aizawa",
       "avatar": "https://pbs.twimg.com/profile_images/2008150120018415617/hl-RM_7S_400x400.jpg",
-      "n": 9743,
+      "n": 9744,
       "oldest": "2021-09-14T10:00:04.801Z",
-      "newest": "2026-12-23T18:15:50.109Z"
+      "newest": "2026-12-24T03:47:05.082Z"
     },
     "runa_shinomiya": {
       "name": "Shinomiya Runa",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 769,
+      "n": 770,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-23T11:11:00.242Z"
+      "newest": "2026-12-24T03:45:00.196Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1839
+      1841
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       36
     ]
   ],
-  "total": 185932
+  "total": 185934
 }
