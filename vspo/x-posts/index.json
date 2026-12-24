@@ -92,9 +92,9 @@
       "gen": "VSPO! JP",
       "handle": "hinano_tachiba7",
       "avatar": "https://pbs.twimg.com/profile_images/1941584710591000576/-QPqvSMd_400x400.jpg",
-      "n": 10678,
+      "n": 10679,
       "oldest": "2020-08-11T11:00:59.287Z",
-      "newest": "2026-12-24T14:41:41.749Z"
+      "newest": "2026-12-24T18:10:31.155Z"
     },
     "lisa_hanabusa": {
       "name": "Hanabusa Lisa",
@@ -104,9 +104,9 @@
       "gen": "VSPO! JP",
       "handle": "Lisa_hanabusa",
       "avatar": "https://pbs.twimg.com/profile_images/1874097043301699584/zi7RmmP3_400x400.jpg",
-      "n": 9468,
+      "n": 9471,
       "oldest": "2020-08-11T11:09:49.198Z",
-      "newest": "2026-12-24T14:30:19.208Z"
+      "newest": "2026-12-24T18:39:03.964Z"
     },
     "ren_kisaragi__": {
       "name": "Kisaragi Ren",
@@ -152,9 +152,9 @@
       "gen": "VSPO! JP",
       "handle": "Ema_Aizawa",
       "avatar": "https://pbs.twimg.com/profile_images/2008150120018415617/hl-RM_7S_400x400.jpg",
-      "n": 9745,
+      "n": 9747,
       "oldest": "2021-09-14T10:00:04.801Z",
-      "newest": "2026-12-24T08:58:33.791Z"
+      "newest": "2026-12-24T18:21:02.562Z"
     },
     "runa_shinomiya": {
       "name": "Shinomiya Runa",
@@ -224,9 +224,9 @@
       "gen": "VSPO! JP",
       "handle": "kuromu_yano",
       "avatar": "https://pbs.twimg.com/profile_images/2125113325508063233/pyOwMHQz_400x400.jpg",
-      "n": 4185,
+      "n": 4186,
       "oldest": "2023-12-06T12:04:06.561Z",
-      "newest": "2026-12-24T10:23:14.914Z"
+      "newest": "2026-12-24T18:13:48.216Z"
     },
     "kokage_tsumugi": {
       "name": "Tsumugi Kokage",
@@ -296,9 +296,9 @@
       "gen": "VSPO! JP",
       "handle": "chise_tatsumaki",
       "avatar": "https://pbs.twimg.com/profile_images/2010239073391390722/2BynM-o8_400x400.jpg",
-      "n": 984,
+      "n": 985,
       "oldest": "2026-01-11T08:59:13.438Z",
-      "newest": "2026-12-24T10:58:50.274Z"
+      "newest": "2026-12-24T18:15:40.943Z"
     },
     "remiaaotsuki": {
       "name": "Remia Aotsuki",
@@ -308,9 +308,9 @@
       "gen": "VSPO! EN",
       "handle": "RemiaAotsuki",
       "avatar": "https://pbs.twimg.com/profile_images/2088289781201383424/dvNv5cvu_400x400.png",
-      "n": 2232,
+      "n": 2233,
       "oldest": "2024-06-24T01:00:01.243Z",
-      "newest": "2026-12-24T15:00:03.913Z"
+      "newest": "2026-12-24T18:11:06.183Z"
     },
     "aryakuroha": {
       "name": "Arya Kuroha",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1907
+      1916
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 187901
+  "total": 187910
 }
