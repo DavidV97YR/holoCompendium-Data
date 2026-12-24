@@ -296,9 +296,9 @@
       "gen": "VSPO! JP",
       "handle": "chise_tatsumaki",
       "avatar": "https://pbs.twimg.com/profile_images/2010239073391390722/2BynM-o8_400x400.jpg",
-      "n": 981,
+      "n": 982,
       "oldest": "2026-01-11T08:59:13.438Z",
-      "newest": "2026-12-23T18:10:23.968Z"
+      "newest": "2026-12-24T07:49:06.889Z"
     },
     "remiaaotsuki": {
       "name": "Remia Aotsuki",
@@ -356,9 +356,9 @@
       "gen": "VSPO! EN",
       "handle": "rikosolari",
       "avatar": "https://pbs.twimg.com/profile_images/2039463699639926786/C63Fl2dH_400x400.jpg",
-      "n": 2815,
+      "n": 2816,
       "oldest": "2024-08-22T01:00:00.997Z",
-      "newest": "2026-12-24T03:00:04.903Z"
+      "newest": "2026-12-24T07:48:24.100Z"
     },
     "erissuzukami": {
       "name": "Eris Suzukami",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 770,
+      "n": 771,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-24T03:45:00.196Z"
+      "newest": "2026-12-24T08:00:54.016Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      1853
+      1856
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 186526
+  "total": 186529
 }
