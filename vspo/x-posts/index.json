@@ -56,9 +56,9 @@
       "gen": "VSPO! JP",
       "handle": "n0ah_kurumi",
       "avatar": "https://pbs.twimg.com/profile_images/1907727455085015045/PBwEYx6D_400x400.jpg",
-      "n": 11228,
+      "n": 11229,
       "oldest": "2020-02-07T10:00:05.133Z",
-      "newest": "2026-12-24T10:07:46.326Z"
+      "newest": "2026-12-24T12:00:19.337Z"
     },
     "mimi_tosaki": {
       "name": "Tosaki Mimi",
@@ -80,9 +80,9 @@
       "gen": "VSPO! JP",
       "handle": "sena_asumi",
       "avatar": "https://pbs.twimg.com/profile_images/2086259513313869824/4LONmKHY_400x400.jpg",
-      "n": 6063,
+      "n": 6064,
       "oldest": "2020-07-16T12:00:00.256Z",
-      "newest": "2026-12-24T05:32:03.035Z"
+      "newest": "2026-12-24T11:45:54.172Z"
     },
     "hinano_tachiba7": {
       "name": "Tachibana Hinano",
@@ -128,9 +128,9 @@
       "gen": "VSPO! JP",
       "handle": "KaminariQpi",
       "avatar": "https://pbs.twimg.com/profile_images/2055950997676261376/EjyMhxN2_400x400.jpg",
-      "n": 6614,
+      "n": 6616,
       "oldest": "2020-02-28T04:05:08.045Z",
-      "newest": "2026-12-23T09:03:00.657Z"
+      "newest": "2026-12-24T11:56:44.086Z"
     },
     "beni_yakumo": {
       "name": "Yakumo Beni",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      1882
+      1886
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 187163
+  "total": 187167
 }
