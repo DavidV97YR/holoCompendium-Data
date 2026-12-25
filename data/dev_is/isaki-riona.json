@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/8Nlha957UDRf6M8qAg8WGrHo5FH2aWjDs2hXBkGIjn4HoffmDLTcLv1NsOVmaMHYGNv_VH1EaZM=s0",
     "subscriberCount": 553000
   },
-  "lastUpdated": "2026-12-25T15:01:42.252Z",
+  "lastUpdated": "2026-12-25T16:10:05.026Z",
   "videoCount": 1037,
   "videos": [
+    {
+      "id": "gKgA9GcQcgM",
+      "title": "【雑談】アフタークリスマスやで🎄【響咲リオナ/ホロライブ】",
+      "published": "2026-12-25T14:54:29+00:00",
+      "type": "stream",
+      "duration": 1860,
+      "status": "past",
+      "scheduledStart": "2026-12-25T14:20:00.000Z",
+      "actualStart": "2026-12-25T14:20:36.000Z",
+      "typedBy": "data-api"
+    },
     {
       "id": "zkOD44jjmpE",
       "title": "【雑談】アフタークリスマスやで🎄【響咲リオナ/ホロライブ】",
       "published": "2026-12-25T14:50:37.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 2110,
+      "status": "past",
       "actualStart": "2026-12-25T14:51:47.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "gKgA9GcQcgM",
-      "title": "【雑談】アフタークリスマスやで🎄【響咲リオナ/ホロライブ】",
-      "published": "2026-12-25T14:08:05.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-25T14:20:00.000Z",
-      "actualStart": "2026-12-25T14:20:36.000Z",
-      "typedBy": "data-api"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-25T14:51:37.000Z"
     },
     {
       "id": "vYb4_Cu-Pqc",
