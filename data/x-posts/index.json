@@ -318,9 +318,9 @@
       "gen": "Gen 4",
       "handle": "himemoriluna",
       "avatar": "https://pbs.twimg.com/profile_images/2031220341050413056/3qIy_pPN_400x400.jpg",
-      "n": 7861,
+      "n": 7862,
       "oldest": "2020-01-01T01:01:19.098Z",
-      "newest": "2026-12-25T03:23:44.042Z"
+      "newest": "2026-12-25T06:01:00.315Z"
     },
     "ookamimio": {
       "name": "Ookami Mio",
@@ -402,9 +402,9 @@
       "gen": "Gen 5",
       "handle": "omarupolka",
       "avatar": "https://pbs.twimg.com/profile_images/2070665836080312320/F625qbnC_400x400.jpg",
-      "n": 17460,
+      "n": 17462,
       "oldest": "2020-08-06T03:09:14.904Z",
-      "newest": "2026-12-24T15:29:54.338Z"
+      "newest": "2026-12-25T10:09:08.211Z"
     },
     "laplusdarknesss": {
       "name": "La+ Darknesss",
@@ -438,9 +438,9 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 18161,
+      "n": 18162,
       "oldest": "2023-07-11T10:00:40.160Z",
-      "newest": "2026-12-25T10:01:46.668Z"
+      "newest": "2026-12-25T10:24:10.386Z"
     },
     "sakamatachloe": {
       "name": "Sakamata Chloe",
@@ -534,9 +534,9 @@
       "gen": "FLOW GLOW",
       "handle": "koganeiniko",
       "avatar": "https://pbs.twimg.com/profile_images/2133241609139752960/CXfHSbkA_400x400.jpg",
-      "n": 4064,
+      "n": 4065,
       "oldest": "2024-11-07T03:00:00.776Z",
-      "newest": "2026-12-25T08:45:50.776Z"
+      "newest": "2026-12-25T10:26:16.837Z"
     },
     "mizumiya_su": {
       "name": "Mizumiya Su",
@@ -930,9 +930,9 @@
       "gen": "Justice",
       "handle": "gigimurin",
       "avatar": "https://pbs.twimg.com/profile_images/1803258654424178688/eSys6_WT_400x400.png",
-      "n": 2238,
+      "n": 2239,
       "oldest": "2024-06-19T03:02:14.198Z",
-      "newest": "2026-12-25T08:29:08.376Z"
+      "newest": "2026-12-25T10:10:06.527Z"
     },
     "ceciliaimgreen": {
       "name": "Cecilia Immergreen",
@@ -954,9 +954,9 @@
       "gen": "Justice",
       "handle": "raorapanthera",
       "avatar": "https://pbs.twimg.com/profile_images/1874865990393110528/6u8DRYW5_400x400.jpg",
-      "n": 3009,
+      "n": 3010,
       "oldest": "2024-06-19T03:02:45.850Z",
-      "newest": "2026-12-25T02:03:02.651Z"
+      "newest": "2026-12-25T10:20:11.869Z"
     }
   },
   "missing": [
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      6782
+      6789
     ],
     [
       "2026-11",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 687444
+  "total": 687451
 }
