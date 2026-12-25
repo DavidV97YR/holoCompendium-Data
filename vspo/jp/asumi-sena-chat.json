@@ -1,7 +1,7 @@
 {
   "channelId": "UCF_U2GCKHvDz52jWdizppIA",
   "channelName": "Asumi Sena",
-  "lastUpdated": "2026-12-25T19:07:06.339Z",
+  "lastUpdated": "2026-12-25T20:02:22.824Z",
   "streams": {
     "W718e-CUu_8": {
       "cur": {
@@ -12439,8 +12439,14 @@
       "sent": 5
     },
     "gykFwL8rhWQ": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 53617,
+        "NT$": 150
+      },
+      "sc": 8,
+      "sticker": 1,
+      "member": 3,
+      "milestone": 3
     }
   }
 }
