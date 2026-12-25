@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 2990000
   },
-  "lastUpdated": "2026-12-25T10:02:04.710Z",
+  "lastUpdated": "2026-12-25T12:15:40.956Z",
   "videoCount": 2196,
   "videos": [
     {
@@ -215,10 +215,11 @@
       "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
       "published": "2026-12-10T14:22:54.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 4218,
+      "status": "past",
       "scheduledStart": "2026-12-25T11:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T10:55:16.000Z"
     },
     {
       "id": "7NE4SNZZYOE",
