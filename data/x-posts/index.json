@@ -20,9 +20,9 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 17808,
+      "n": 17809,
       "oldest": "2020-11-10T10:54:36.241Z",
-      "newest": "2026-12-25T02:58:10.972Z"
+      "newest": "2026-12-25T08:46:23.620Z"
     },
     "robocosan": {
       "name": "Robocosan",
@@ -56,9 +56,9 @@
       "gen": "Gen 0",
       "handle": "sakuramiko35",
       "avatar": "https://pbs.twimg.com/profile_images/2134943937848889344/PqUTKIuQ_400x400.png",
-      "n": 18514,
+      "n": 18515,
       "oldest": "2019-02-17T05:28:37.525Z",
-      "newest": "2026-12-25T05:46:07.776Z"
+      "newest": "2026-12-25T09:03:41.412Z"
     },
     "suisei_hosimati": {
       "name": "Hoshimachi Suisei",
@@ -294,9 +294,9 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 17606,
+      "n": 17608,
       "oldest": "2022-01-12T17:38:49.272Z",
-      "newest": "2026-12-25T08:19:40.103Z"
+      "newest": "2026-12-25T08:54:26.160Z"
     },
     "tokoyamitowa": {
       "name": "Tokoyami Towa",
@@ -366,9 +366,9 @@
       "gen": "Gen 5",
       "handle": "yukihanalamy",
       "avatar": "https://pbs.twimg.com/profile_images/2127013444067209216/qdhR4Lht_400x400.jpg",
-      "n": 13991,
+      "n": 13994,
       "oldest": "2020-08-06T03:07:18.367Z",
-      "newest": "2026-12-24T23:07:53.050Z"
+      "newest": "2026-12-25T09:02:56.096Z"
     },
     "momosuzunene": {
       "name": "Momosuzu Nene",
@@ -438,9 +438,9 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 17949,
+      "n": 17950,
       "oldest": "2023-07-24T10:02:42.540Z",
-      "newest": "2026-12-25T08:00:02.832Z"
+      "newest": "2026-12-25T09:03:08.240Z"
     },
     "sakamatachloe": {
       "name": "Sakamata Chloe",
@@ -498,9 +498,9 @@
       "gen": "ReGLOSS",
       "handle": "juufuuteiraden",
       "avatar": "https://pbs.twimg.com/profile_images/2098728433828462592/u8l2nGAi_400x400.png",
-      "n": 5257,
+      "n": 5258,
       "oldest": "2023-09-04T07:01:14.788Z",
-      "newest": "2026-12-25T07:19:47.366Z"
+      "newest": "2026-12-25T09:02:51.058Z"
     },
     "todoroki_hajime": {
       "name": "Todoroki Hajime",
@@ -534,9 +534,9 @@
       "gen": "FLOW GLOW",
       "handle": "koganeiniko",
       "avatar": "https://pbs.twimg.com/profile_images/2133241609139752960/CXfHSbkA_400x400.jpg",
-      "n": 4063,
+      "n": 4064,
       "oldest": "2024-11-07T03:00:00.776Z",
-      "newest": "2026-12-25T06:37:58.507Z"
+      "newest": "2026-12-25T08:45:50.776Z"
     },
     "mizumiya_su": {
       "name": "Mizumiya Su",
@@ -570,9 +570,9 @@
       "gen": "FLOW GLOW",
       "handle": "kikiraravivi",
       "avatar": "https://pbs.twimg.com/profile_images/2116772276867874816/nP6C7eue_400x400.png",
-      "n": 4844,
+      "n": 4845,
       "oldest": "2024-11-07T03:01:00.474Z",
-      "newest": "2026-12-25T06:52:34.468Z"
+      "newest": "2026-12-25T09:01:18.173Z"
     },
     "achichi_mela": {
       "name": "Achichi Mela",
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      6738
+      6749
     ],
     [
       "2026-11",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 685433
+  "total": 685444
 }
