@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 2990000
   },
-  "lastUpdated": "2026-12-25T12:15:40.956Z",
+  "lastUpdated": "2026-12-25T18:29:01.787Z",
   "videoCount": 2196,
   "videos": [
+    {
+      "id": "OhhdgYVVJ-A",
+      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
+      "published": "2026-12-25T12:16:05Z",
+      "type": "stream",
+      "duration": 4235,
+      "status": "past",
+      "scheduledStart": "2026-12-25T11:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T10:55:16.000Z"
+    },
     {
       "id": "1Lz58-RXRUk",
       "title": "修行パートの音楽が脳内で流れるシーン #存在しない架空のアニメ #hololive #ホロライブ #anime",
@@ -209,17 +220,6 @@
       "duration": 8,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "OhhdgYVVJ-A",
-      "title": "【3D LIVE】Merry Go Home【#ホロ0期生ライブ2026】",
-      "published": "2026-12-10T14:22:54.000Z",
-      "type": "stream",
-      "duration": 4218,
-      "status": "past",
-      "scheduledStart": "2026-12-25T11:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-25T10:55:16.000Z"
     },
     {
       "id": "7NE4SNZZYOE",
