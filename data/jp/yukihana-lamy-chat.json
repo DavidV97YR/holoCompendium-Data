@@ -1,7 +1,7 @@
 {
   "channelId": "UCFKOVgVbGmX65RxO3EtH3iw",
   "channelName": "Yukihana Lamy",
-  "lastUpdated": "2026-12-24T18:02:42.515Z",
+  "lastUpdated": "2026-12-25T15:08:35.759Z",
   "streams": {
     "yssZGngfE7E": {
       "cur": {
@@ -21345,6 +21345,22 @@
     "dFQAli6uV2A": {
       "e": "noreplay",
       "n": 2
+    },
+    "XD8VETbFn6g": {
+      "cur": {
+        "¥": 186697,
+        "NT$": 465,
+        "IDR": 20000,
+        "₩": 22000,
+        "€": 15,
+        "$": 12.25
+      },
+      "sc": 156,
+      "member": 9,
+      "milestone": 32,
+      "gift": 3,
+      "recv": 12,
+      "sent": 12
     }
   }
 }
