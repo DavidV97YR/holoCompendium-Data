@@ -6,9 +6,9 @@
     "slug": "kikirara-vivi",
     "avatarUrl": "https://yt3.ggpht.com/GoNhfGdAjTpVy0Ej1lHd1Sg42DZgyfwMD-E0Kt2QcjWV9RrKVEO9cxPFqOmxjGvB_pUAPugOSg",
     "bannerUrl": "https://yt3.googleusercontent.com/A7HABJbkFvIMWyQeTAQ51LFKuZlc7WCgmH02dPTEu0pWLYK-cTg4Fp0Pi2KIWnPwMDOKBvWCFg=s0",
-    "subscriberCount": 779000
+    "subscriberCount": 780000
   },
-  "lastUpdated": "2026-12-25T08:31:59.443Z",
+  "lastUpdated": "2026-12-25T10:10:20.705Z",
   "videoCount": 1437,
   "videos": [
     {
@@ -36,9 +36,10 @@
       "published": "2026-12-24T19:23:38.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-25T09:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T09:00:13.000Z"
     },
     {
       "id": "9_SG-4u8Tzo",

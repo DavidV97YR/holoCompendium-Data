@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/RXwTHTGL4yK-ctVJGkW3A7-5KUafCYaeC52TSwIZ3VPVyBQMKv3iN__EqQHKKf3HPHGlh_8cdA=s0",
     "subscriberCount": 607000
   },
-  "lastUpdated": "2026-12-25T10:02:02.246Z",
+  "lastUpdated": "2026-12-25T10:15:56.735Z",
   "videoCount": 893,
   "videos": [
     {
@@ -23,12 +23,24 @@
     {
       "id": "SzKFdSBoXng",
       "title": "ReGLOSS 'Gratitune'  Performance Video from AR LIVE『X-ReCHORD』",
-      "published": "2026-12-25T08:41:42.000Z",
+      "published": "2026-12-25T09:30:07+00:00",
       "type": "video",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 180,
+      "status": "past",
       "scheduledStart": "2026-12-25T09:30:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T09:30:07.000Z"
+    },
+    {
+      "id": "GShwkr2vex4",
+      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
+      "published": "2026-12-25T09:00:10+00:00",
+      "type": "video",
+      "duration": 1523,
+      "status": "past",
+      "scheduledStart": "2026-12-25T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T09:00:10.000Z"
     },
     {
       "id": "638Fkf9jwJE",
@@ -38,16 +50,6 @@
       "duration": 32,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "GShwkr2vex4",
-      "title": "サンタを目指せ！プレゼント運びやアドリブ演技に挑戦！【#ReGLOSSサンタ試験】",
-      "published": "2026-12-22T11:16:09.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-25T09:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "meahI7coQCo",

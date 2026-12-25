@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/lS_8xng9FBW43-gQbWyBkQjMKId6Vi0ECeEEup6lXJ582V_k5nsONUcmhudOBnQFuVOIofH3=s0",
     "subscriberCount": 465000
   },
-  "lastUpdated": "2026-12-25T06:34:13.391Z",
+  "lastUpdated": "2026-12-25T10:14:04.891Z",
   "videoCount": 1030,
   "videos": [
     {
       "id": "M2pu6HYI_ng",
       "title": "【Crimson Snow (2023)】クリスマスなのでホラゲーを少々・・・🎅【ぶいすぽっ！ / 紡木こかげ】",
-      "published": "2026-12-25T06:17:12.000Z",
+      "published": "2026-12-25T08:29:38+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 6767,
+      "status": "past",
       "scheduledStart": "2026-12-25T06:30:00.000Z",
       "actualStart": "2026-12-25T06:31:56.000Z",
       "typedBy": "data-api"
@@ -28,9 +28,10 @@
       "published": "2026-12-25T06:14:02.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-25T09:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-25T09:11:25.000Z"
     },
     {
       "id": "2LxFz6X-ZqU",
