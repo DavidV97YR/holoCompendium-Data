@@ -1,7 +1,7 @@
 {
   "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
   "channelName": "Remia Aotsuki",
-  "lastUpdated": "2026-12-25T05:02:57.150Z",
+  "lastUpdated": "2026-12-25T21:02:23.005Z",
   "streams": {
     "fg_msVOcBCU": {
       "cur": {
@@ -3519,6 +3519,18 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "DVW01r2hYV0": {
+      "cur": {
+        "$": 50,
+        "₱": 500
+      },
+      "sc": 2,
+      "member": 1,
+      "milestone": 2,
+      "gift": 1,
+      "recv": 20,
+      "sent": 20
     }
   }
 }
