@@ -284,9 +284,9 @@
       "gen": "VSPO! JP",
       "handle": "saine_ginjo",
       "avatar": "https://pbs.twimg.com/profile_images/2059604005437972480/tAF1EGZU_400x400.jpg",
-      "n": 807,
+      "n": 808,
       "oldest": "2026-01-11T08:59:15.159Z",
-      "newest": "2026-12-25T09:35:21.732Z"
+      "newest": "2026-12-26T04:17:15.448Z"
     },
     "chise_tatsumaki": {
       "name": "Tatsumaki Chise",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 774,
+      "n": 775,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-25T11:44:09.587Z"
+      "newest": "2026-12-26T04:15:00.310Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      2047
+      2049
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188041
+  "total": 188043
 }
