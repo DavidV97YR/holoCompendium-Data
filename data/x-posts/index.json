@@ -20,8 +20,8 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 20662,
-      "oldest": "2019-10-31T12:06:02.902Z",
+      "n": 20738,
+      "oldest": "2019-10-12T04:37:57.351Z",
       "newest": "2026-12-26T08:20:41.237Z"
     },
     "robocosan": {
@@ -32,8 +32,8 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 20864,
-      "oldest": "2019-04-12T06:11:44.023Z",
+      "n": 20940,
+      "oldest": "2019-04-06T12:43:40.910Z",
       "newest": "2026-12-26T10:59:25.708Z"
     },
     "azki_vdiva": {
@@ -80,8 +80,8 @@
       "gen": "Gen 1",
       "handle": "akirosenthal",
       "avatar": "https://pbs.twimg.com/profile_images/2023778110207041536/_tUt5cQG_400x400.jpg",
-      "n": 20812,
-      "oldest": "2018-07-27T07:59:40.049Z",
+      "n": 20831,
+      "oldest": "2018-07-26T04:43:21.171Z",
       "newest": "2026-12-24T14:05:47.076Z"
     },
     "akaihaato": {
@@ -104,8 +104,8 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 20682,
-      "oldest": "2022-11-13T09:10:48.205Z",
+      "n": 20758,
+      "oldest": "2022-11-09T10:24:38.893Z",
       "newest": "2026-12-26T11:03:03.872Z"
     },
     "natsuiromatsuri": {
@@ -116,8 +116,8 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 20600,
-      "oldest": "2020-06-30T09:58:06.425Z",
+      "n": 20676,
+      "oldest": "2020-06-25T04:26:08.102Z",
       "newest": "2026-12-26T06:27:14.875Z"
     },
     "yozoramel": {
@@ -212,8 +212,8 @@
       "gen": "Gen 3",
       "handle": "shiranuiflare",
       "avatar": "https://pbs.twimg.com/profile_images/1688585227567005696/1HEjaOD8_400x400.png",
-      "n": 20752,
-      "oldest": "2019-11-13T14:33:48.540Z",
+      "n": 20771,
+      "oldest": "2019-11-11T12:33:11.685Z",
       "newest": "2026-12-25T17:26:42.471Z"
     },
     "shiroganenoel": {
@@ -294,8 +294,8 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 20549,
-      "oldest": "2021-04-27T15:12:41.260Z",
+      "n": 20625,
+      "oldest": "2021-04-21T04:29:51.092Z",
       "newest": "2026-12-26T10:55:44.374Z"
     },
     "tokoyamitowa": {
@@ -438,8 +438,8 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 20838,
-      "oldest": "2023-02-01T23:26:53.919Z",
+      "n": 20876,
+      "oldest": "2023-01-30T23:32:38.726Z",
       "newest": "2026-12-26T10:00:36.705Z"
     },
     "sakamatachloe": {
@@ -1190,11 +1190,11 @@
     ],
     [
       "2023-02",
-      7169
+      7192
     ],
     [
       "2023-01",
-      7295
+      7310
     ],
     [
       "2022-12",
@@ -1202,7 +1202,7 @@
     ],
     [
       "2022-11",
-      7802
+      7878
     ],
     [
       "2022-10",
@@ -1278,7 +1278,7 @@
     ],
     [
       "2021-04",
-      7170
+      7246
     ],
     [
       "2021-03",
@@ -1318,7 +1318,7 @@
     ],
     [
       "2020-06",
-      6421
+      6497
     ],
     [
       "2020-05",
@@ -1346,11 +1346,11 @@
     ],
     [
       "2019-11",
-      3855
+      3874
     ],
     [
       "2019-10",
-      3682
+      3758
     ],
     [
       "2019-09",
@@ -1374,7 +1374,7 @@
     ],
     [
       "2019-04",
-      3535
+      3611
     ],
     [
       "2019-03",
@@ -1410,7 +1410,7 @@
     ],
     [
       "2018-07",
-      528
+      547
     ],
     [
       "2018-06",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 711803
+  "total": 712259
 }
