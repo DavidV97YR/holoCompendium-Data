@@ -1,7 +1,7 @@
 {
   "channelId": "UCDqI2jOz0weumE8s7paEk6g",
   "channelName": "Robocosan",
-  "lastUpdated": "2026-12-24T15:08:51.172Z",
+  "lastUpdated": "2026-12-26T13:03:27.003Z",
   "streams": {
     "u9blvdasFBA": 0,
     "dbary4r2nQs": {
@@ -18388,6 +18388,13 @@
       "gift": 8,
       "recv": 42,
       "sent": 47
+    },
+    "DScxy2t3elc": {
+      "member": 1,
+      "milestone": 6,
+      "gift": 10,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
