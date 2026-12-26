@@ -20,8 +20,8 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 21185,
-      "oldest": "2019-06-29T04:02:23.779Z",
+      "n": 21261,
+      "oldest": "2019-06-14T15:51:08.469Z",
       "newest": "2026-12-26T13:51:54.071Z"
     },
     "robocosan": {
@@ -32,8 +32,8 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 21378,
-      "oldest": "2019-02-28T15:40:45.364Z",
+      "n": 21454,
+      "oldest": "2019-02-22T12:41:06.721Z",
       "newest": "2026-12-26T13:31:14.386Z"
     },
     "azki_vdiva": {
@@ -80,8 +80,8 @@
       "gen": "Gen 1",
       "handle": "akirosenthal",
       "avatar": "https://pbs.twimg.com/profile_images/2023778110207041536/_tUt5cQG_400x400.jpg",
-      "n": 21286,
-      "oldest": "2018-07-03T08:32:41.487Z",
+      "n": 21362,
+      "oldest": "2018-06-28T13:33:02.014Z",
       "newest": "2026-12-24T14:05:47.076Z"
     },
     "akaihaato": {
@@ -104,8 +104,8 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 21218,
-      "oldest": "2022-10-22T13:29:15.761Z",
+      "n": 21294,
+      "oldest": "2022-10-19T17:13:21.949Z",
       "newest": "2026-12-26T14:02:08.962Z"
     },
     "natsuiromatsuri": {
@@ -116,8 +116,8 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 21054,
-      "oldest": "2020-06-05T11:57:46.890Z",
+      "n": 21129,
+      "oldest": "2020-05-31T15:59:46.852Z",
       "newest": "2026-12-26T06:27:14.875Z"
     },
     "yozoramel": {
@@ -212,8 +212,8 @@
       "gen": "Gen 3",
       "handle": "shiranuiflare",
       "avatar": "https://pbs.twimg.com/profile_images/1688585227567005696/1HEjaOD8_400x400.png",
-      "n": 21227,
-      "oldest": "2019-10-04T11:12:38.503Z",
+      "n": 21265,
+      "oldest": "2019-10-01T01:05:46.397Z",
       "newest": "2026-12-25T17:26:42.471Z"
     },
     "shiroganenoel": {
@@ -294,8 +294,8 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 21083,
-      "oldest": "2021-03-08T11:37:36.406Z",
+      "n": 21159,
+      "oldest": "2021-03-01T20:47:40.895Z",
       "newest": "2026-12-26T13:16:40.349Z"
     },
     "tokoyamitowa": {
@@ -438,8 +438,8 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 21333,
-      "oldest": "2023-01-01T13:46:29.902Z",
+      "n": 21409,
+      "oldest": "2022-12-30T11:02:15.409Z",
       "newest": "2026-12-26T13:13:47.384Z"
     },
     "sakamatachloe": {
@@ -1194,11 +1194,11 @@
     ],
     [
       "2023-01",
-      7765
+      7792
     ],
     [
       "2022-12",
-      8284
+      8333
     ],
     [
       "2022-11",
@@ -1206,7 +1206,7 @@
     ],
     [
       "2022-10",
-      7650
+      7726
     ],
     [
       "2022-09",
@@ -1282,7 +1282,7 @@
     ],
     [
       "2021-03",
-      7403
+      7479
     ],
     [
       "2021-02",
@@ -1318,11 +1318,11 @@
     ],
     [
       "2020-06",
-      6875
+      6947
     ],
     [
       "2020-05",
-      6728
+      6731
     ],
     [
       "2020-04",
@@ -1350,7 +1350,7 @@
     ],
     [
       "2019-10",
-      4153
+      4191
     ],
     [
       "2019-09",
@@ -1366,7 +1366,7 @@
     ],
     [
       "2019-06",
-      3620
+      3696
     ],
     [
       "2019-05",
@@ -1382,7 +1382,7 @@
     ],
     [
       "2019-02",
-      2469
+      2545
     ],
     [
       "2019-01",
@@ -1410,11 +1410,11 @@
     ],
     [
       "2018-07",
-      1002
+      1042
     ],
     [
       "2018-06",
-      399
+      435
     ],
     [
       "2018-05",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 715865
+  "total": 716434
 }
