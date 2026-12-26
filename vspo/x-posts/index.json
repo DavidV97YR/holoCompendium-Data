@@ -188,9 +188,9 @@
       "gen": "VSPO! JP",
       "handle": "Ramune_Shirana3",
       "avatar": "https://pbs.twimg.com/profile_images/1924698687097470978/OO-oOylq_400x400.jpg",
-      "n": 4992,
+      "n": 4993,
       "oldest": "2022-08-22T09:02:48.622Z",
-      "newest": "2026-12-24T09:58:37.470Z"
+      "newest": "2026-12-26T10:21:50.865Z"
     },
     "met_komori": {
       "name": "Komori Met",
@@ -236,9 +236,9 @@
       "gen": "VSPO! JP",
       "handle": "kokage_tsumugi",
       "avatar": "https://pbs.twimg.com/profile_images/1985270023305527296/rwq7HlFJ_400x400.jpg",
-      "n": 2880,
+      "n": 2881,
       "oldest": "2024-03-17T11:06:51.724Z",
-      "newest": "2026-12-26T09:06:28.809Z"
+      "newest": "2026-12-26T10:26:21.957Z"
     },
     "yuuhi_sendo": {
       "name": "Sendo Yuuhi",
@@ -356,9 +356,9 @@
       "gen": "VSPO! EN",
       "handle": "rikosolari",
       "avatar": "https://pbs.twimg.com/profile_images/2039463699639926786/C63Fl2dH_400x400.jpg",
-      "n": 2822,
+      "n": 2823,
       "oldest": "2024-08-22T01:00:00.997Z",
-      "newest": "2026-12-25T18:38:44.837Z"
+      "newest": "2026-12-26T10:20:35.202Z"
     },
     "erissuzukami": {
       "name": "Eris Suzukami",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 775,
+      "n": 776,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-26T04:15:00.310Z"
+      "newest": "2026-12-26T10:18:56.434Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      2071
+      2075
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188065
+  "total": 188069
 }
