@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5rGx5kFR2cFMasmkuErXCCR7b5Q7pw8_EVnCJ6Pn7yjJ43Ek3urOl2UMkOBGmxbG3l-rRFFQAw=s0",
     "subscriberCount": 371000
   },
-  "lastUpdated": "2026-12-26T10:11:19.863Z",
+  "lastUpdated": "2026-12-26T14:11:35.762Z",
   "videoCount": 176,
   "videos": [
     {
@@ -28,9 +28,10 @@
       "published": "2026-12-26T08:02:13.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-26T14:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-26T13:58:52.000Z"
     },
     {
       "id": "WzIIgU45u-M",
@@ -70,7 +71,7 @@
       "title": "【EN】TIME TO SEE THE ENDING!!!   | Spelunky 2【Hyakuto Kyoko/Hololive】",
       "published": "2026-12-24T08:46:28+00:00",
       "type": "stream",
-      "duration": 19510,
+      "duration": 19405,
       "status": "past",
       "scheduledStart": "2026-12-24T03:00:00.000Z",
       "typedBy": "innertube",
