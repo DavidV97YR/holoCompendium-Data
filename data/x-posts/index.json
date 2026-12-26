@@ -20,9 +20,9 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 20304,
+      "n": 20305,
       "oldest": "2020-02-06T13:44:34.270Z",
-      "newest": "2026-12-26T03:06:31.472Z"
+      "newest": "2026-12-26T08:20:41.237Z"
     },
     "robocosan": {
       "name": "Robocosan",
@@ -32,9 +32,9 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 20478,
+      "n": 20481,
       "oldest": "2019-05-16T15:21:56.780Z",
-      "newest": "2026-12-26T05:10:37.452Z"
+      "newest": "2026-12-26T08:27:12.058Z"
     },
     "azki_vdiva": {
       "name": "AZKi",
@@ -188,9 +188,9 @@
       "gen": "Gen 2",
       "handle": "oozorasubaru",
       "avatar": "https://pbs.twimg.com/profile_images/1681943599930552320/7cT6pXvp_400x400.jpg",
-      "n": 11863,
+      "n": 11864,
       "oldest": "2018-08-23T10:58:20.979Z",
-      "newest": "2026-12-26T03:09:39.196Z"
+      "newest": "2026-12-26T08:11:32.931Z"
     },
     "usadapekora": {
       "name": "Usada Pekora",
@@ -378,9 +378,9 @@
       "gen": "Gen 5",
       "handle": "momosuzunene",
       "avatar": "https://pbs.twimg.com/profile_images/2054901158486183936/oOuWRmsS_400x400.jpg",
-      "n": 12050,
+      "n": 12051,
       "oldest": "2020-08-06T03:07:16.282Z",
-      "newest": "2026-12-26T06:35:46.321Z"
+      "newest": "2026-12-26T08:12:30.785Z"
     },
     "shishirobotan": {
       "name": "Shishiro Botan",
@@ -462,9 +462,9 @@
       "gen": "holoX",
       "handle": "kazamairohach",
       "avatar": "https://pbs.twimg.com/profile_images/2061292969215623168/KkURYv3k_400x400.jpg",
-      "n": 9764,
+      "n": 9766,
       "oldest": "2021-11-26T03:01:43.565Z",
-      "newest": "2026-12-26T04:53:39.866Z"
+      "newest": "2026-12-26T08:34:04.863Z"
     },
     "otonosekanade": {
       "name": "Otonose Kanade",
@@ -570,9 +570,9 @@
       "gen": "FLOW GLOW",
       "handle": "kikiraravivi",
       "avatar": "https://pbs.twimg.com/profile_images/2116772276867874816/nP6C7eue_400x400.png",
-      "n": 4850,
+      "n": 4852,
       "oldest": "2024-11-07T03:01:00.474Z",
-      "newest": "2026-12-25T14:18:21.381Z"
+      "newest": "2026-12-26T08:30:52.377Z"
     },
     "achichi_mela": {
       "name": "Achichi Mela",
@@ -582,9 +582,9 @@
       "gen": "ASOBI★MAWARI-TAI!",
       "handle": "achichi_mela",
       "avatar": "https://pbs.twimg.com/profile_images/2103079211145838592/0RxOpE7q_400x400.png",
-      "n": 1039,
+      "n": 1040,
       "oldest": "2026-09-18T03:02:00.368Z",
-      "newest": "2026-12-26T07:48:15.103Z"
+      "newest": "2026-12-26T08:14:14.174Z"
     },
     "sorashina_sopia": {
       "name": "Sorashina Sopia",
@@ -618,9 +618,9 @@
       "gen": "ASOBI★MAWARI-TAI!",
       "handle": "hyakuto_kyoko",
       "avatar": "https://pbs.twimg.com/profile_images/2100759415079264256/ELdI9gC2_400x400.png",
-      "n": 670,
+      "n": 671,
       "oldest": "2026-09-18T03:02:00.384Z",
-      "newest": "2026-12-26T03:01:22.568Z"
+      "newest": "2026-12-26T08:29:38.301Z"
     },
     "ayunda_risu": {
       "name": "Ayunda Risu",
@@ -1006,7 +1006,7 @@
   "months": [
     [
       "2026-12",
-      7073
+      7085
     ],
     [
       "2026-11",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 708603
+  "total": 708615
 }
