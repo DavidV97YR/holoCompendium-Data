@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
     "subscriberCount": 78800
   },
-  "lastUpdated": "2026-12-26T08:10:51.459Z",
+  "lastUpdated": "2026-12-26T10:10:55.336Z",
   "videoCount": 505,
   "videos": [
+    {
+      "id": "ytmDWJifK1w",
+      "title": "【ドラゴンクエストモンスターズ４】ついに物語は最終局面へ⁉️聖鳥エルロを目覚めさせる‼️🕊️枯れ木の国のビアンカ・フローラ #8【#琉海垣りらら #りららだいびんぐ#ACHRORA】※ネタバレあり",
+      "published": "2026-12-26T09:10:50+00:00",
+      "type": "stream",
+      "duration": 13925,
+      "status": "past",
+      "scheduledStart": "2026-12-26T04:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-26T04:00:11.000Z"
+    },
     {
       "id": "4-6ADLjq-PE",
       "title": "【クリスマス雑談】今日は一緒にお酒でも・・・🥰　#墨汐さやな ＃さやな時間 #ACHRORA",
@@ -21,17 +32,6 @@
       "scheduledStart": "2026-12-25T14:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-25T14:01:37.000Z"
-    },
-    {
-      "id": "ytmDWJifK1w",
-      "title": "【ドラゴンクエストモンスターズ４】ついに物語は最終局面へ⁉️聖鳥エルロを目覚めさせる‼️🕊️枯れ木の国のビアンカ・フローラ #8【#琉海垣りらら #りららだいびんぐ#ACHRORA】※ネタバレあり",
-      "published": "2026-12-25T09:34:44.000Z",
-      "type": "stream",
-      "duration": 13925,
-      "status": "past",
-      "scheduledStart": "2026-12-26T04:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-26T04:00:11.000Z"
     },
     {
       "id": "2v9dHk10MTE",
@@ -114,9 +114,10 @@
       "published": "2026-12-24T07:05:11.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-26T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-26T10:00:10.000Z"
     },
     {
       "id": "TvMP4yFcYRM",

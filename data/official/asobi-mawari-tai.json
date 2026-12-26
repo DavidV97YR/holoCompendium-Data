@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/e8wmvsUvszqws8Gz2XlLuh7batPJKsBDsBsUfkctbUd7rvY5UYrKuvUl67cpD01_QgJ95QTXLKg=s0",
     "subscriberCount": 216000
   },
-  "lastUpdated": "2026-12-26T10:02:07.473Z",
+  "lastUpdated": "2026-12-26T10:15:39.019Z",
   "videoCount": 112,
   "videos": [
     {
@@ -19,6 +19,28 @@
       "duration": 23,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "Bz-0fr1EdS8",
+      "title": "怪物 / アソビ★まわり隊！(cover) 【歌ってみた/ホロライブ 】",
+      "published": "2026-12-26T09:30:06+00:00",
+      "type": "video",
+      "duration": 208,
+      "status": "past",
+      "scheduledStart": "2026-12-26T09:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-26T09:30:06.000Z"
+    },
+    {
+      "id": "WXR794kWomg",
+      "title": "【衝撃】鈴鳴つづりの脳内を覗いてみた結果！【アソビ★まわり隊！ #アソばん 第3回 】",
+      "published": "2026-12-26T09:00:07+00:00",
+      "type": "video",
+      "duration": 1404,
+      "status": "past",
+      "scheduledStart": "2026-12-26T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-26T09:00:07.000Z"
     },
     {
       "id": "MVhfEjlk7QE",
@@ -48,16 +70,6 @@
       "typedBy": "data-api"
     },
     {
-      "id": "WXR794kWomg",
-      "title": "【衝撃】鈴鳴つづりの脳内を覗いてみた結果！【アソビ★まわり隊！ #アソばん 第3回 】",
-      "published": "2026-12-23T06:05:28.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-26T09:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
       "id": "DBqE3MEmMIA",
       "title": "【英語伝言ゲーム！】 #アソビまわり隊 #shorts",
       "published": "2026-12-22T09:00:01.000Z",
@@ -74,16 +86,6 @@
       "duration": 5,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "Bz-0fr1EdS8",
-      "title": "怪物 / アソビ★まわり隊！(cover) 【歌ってみた/ホロライブ 】",
-      "published": "2026-12-21T00:42:29.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-26T09:30:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "Xrc1hsW7WwY",
