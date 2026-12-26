@@ -20,8 +20,8 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 20880,
-      "oldest": "2019-09-12T10:55:41.804Z",
+      "n": 20956,
+      "oldest": "2019-08-24T12:43:33.734Z",
       "newest": "2026-12-26T08:20:41.237Z"
     },
     "robocosan": {
@@ -32,8 +32,8 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 21073,
-      "oldest": "2019-03-26T09:40:55.023Z",
+      "n": 21149,
+      "oldest": "2019-03-21T03:39:06.649Z",
       "newest": "2026-12-26T10:59:25.708Z"
     },
     "azki_vdiva": {
@@ -80,8 +80,8 @@
       "gen": "Gen 1",
       "handle": "akirosenthal",
       "avatar": "https://pbs.twimg.com/profile_images/2023778110207041536/_tUt5cQG_400x400.jpg",
-      "n": 20982,
-      "oldest": "2018-07-19T15:50:46.511Z",
+      "n": 21058,
+      "oldest": "2018-07-16T06:12:06.983Z",
       "newest": "2026-12-24T14:05:47.076Z"
     },
     "akaihaato": {
@@ -104,8 +104,8 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 20912,
-      "oldest": "2022-11-02T18:28:48.360Z",
+      "n": 20988,
+      "oldest": "2022-10-30T03:35:38.713Z",
       "newest": "2026-12-26T12:46:45.489Z"
     },
     "natsuiromatsuri": {
@@ -116,8 +116,8 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 20827,
-      "oldest": "2020-06-16T17:08:37.413Z",
+      "n": 20903,
+      "oldest": "2020-06-12T19:06:50.909Z",
       "newest": "2026-12-26T06:27:14.875Z"
     },
     "yozoramel": {
@@ -212,8 +212,8 @@
       "gen": "Gen 3",
       "handle": "shiranuiflare",
       "avatar": "https://pbs.twimg.com/profile_images/1688585227567005696/1HEjaOD8_400x400.png",
-      "n": 20923,
-      "oldest": "2019-10-29T13:10:51.382Z",
+      "n": 20999,
+      "oldest": "2019-10-23T10:25:10.216Z",
       "newest": "2026-12-25T17:26:42.471Z"
     },
     "shiroganenoel": {
@@ -294,8 +294,8 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 20778,
-      "oldest": "2021-04-06T11:52:11.835Z",
+      "n": 20854,
+      "oldest": "2021-03-31T03:45:47.549Z",
       "newest": "2026-12-26T12:27:53.435Z"
     },
     "tokoyamitowa": {
@@ -438,8 +438,8 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 21028,
-      "oldest": "2023-01-21T16:09:03.578Z",
+      "n": 21104,
+      "oldest": "2023-01-15T16:49:13.734Z",
       "newest": "2026-12-26T12:57:39.666Z"
     },
     "sakamatachloe": {
@@ -1194,7 +1194,7 @@
     ],
     [
       "2023-01",
-      7461
+      7537
     ],
     [
       "2022-12",
@@ -1202,11 +1202,11 @@
     ],
     [
       "2022-11",
-      8030
+      8062
     ],
     [
       "2022-10",
-      7378
+      7422
     ],
     [
       "2022-09",
@@ -1278,11 +1278,11 @@
     ],
     [
       "2021-04",
-      7398
+      7464
     ],
     [
       "2021-03",
-      7165
+      7175
     ],
     [
       "2021-02",
@@ -1318,7 +1318,7 @@
     ],
     [
       "2020-06",
-      6648
+      6724
     ],
     [
       "2020-05",
@@ -1350,15 +1350,15 @@
     ],
     [
       "2019-10",
-      3849
+      3925
     ],
     [
       "2019-09",
-      3587
+      3633
     ],
     [
       "2019-08",
-      4293
+      4323
     ],
     [
       "2019-07",
@@ -1378,7 +1378,7 @@
     ],
     [
       "2019-03",
-      2875
+      2951
     ],
     [
       "2019-02",
@@ -1410,7 +1410,7 @@
     ],
     [
       "2018-07",
-      698
+      774
     ],
     [
       "2018-06",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 713476
+  "total": 714084
 }
