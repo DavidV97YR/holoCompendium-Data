@@ -422,9 +422,9 @@
     ]
   },
   "hanabi_choya": {
-    "latest": "2137164545017983285",
+    "latest": "2137191921017901348",
     "next": null,
-    "checked": "2026-12-27T12:37:07.692Z",
+    "checked": "2026-12-27T14:37:34.717Z",
     "historyAt": "2026-12-21T11:01:34.853Z",
     "recentCursors": [
       "originals:DAAHCgABHZyDGpj_7KkLAAIAAAATMTg2MzEzMTIyNzcyNzA0NTAzNQgAAwAAAAIAAA",
@@ -563,9 +563,9 @@
     ]
   },
   "narinmikure": {
-    "latest": "2137020854404055484",
+    "latest": "2137039267063021881",
     "next": null,
-    "checked": "2026-12-27T06:36:45.647Z",
+    "checked": "2026-12-27T14:35:37.093Z",
     "historyAt": "2026-12-20T12:35:08.856Z",
     "recentCursors": [
       "originals:DAAHCgABHZyOCf5_-4cLAAIAAAATMTg3MDYwNTE3MjYyMTM2NTYyNwgAAwAAAAIAAA",
@@ -580,7 +580,8 @@
       "originals:DAAHCgABHZyOCf5_-sELAAIAAAATMTgzNjkzNTgwOTYzNjkxMzE1NwgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOCf5_-qsLAAIAAAATMTgzMzAzMDI3MDQzNTU5ODU5NAgAAwAAAAIAAA",
       "originals:DAAHCgABHZyOCf5_-pULAAIAAAATMTgyODkxNTk2NTM1NjMyMjg1NwgAAwAAAAIAAA"
-    ]
+    ],
+    "pending": "No overlap on 2026-12-27"
   },
   "rikosolari": {
     "latest": "2137149103599444366",
