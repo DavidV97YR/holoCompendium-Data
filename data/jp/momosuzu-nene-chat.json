@@ -1,7 +1,7 @@
 {
   "channelId": "UCAWSyEs_Io8MtpY3m-zqILA",
   "channelName": "Momosuzu Nene",
-  "lastUpdated": "2026-12-26T13:03:01.088Z",
+  "lastUpdated": "2026-12-27T15:04:01.750Z",
   "streams": {
     "yenHV47ZdOY": {
       "e": "noreplay",
@@ -19163,6 +19163,18 @@
       "gift": 5,
       "recv": 22,
       "sent": 22
+    },
+    "5_LGi_9H_YM": {
+      "cur": {
+        "¥": 17500,
+        "NT$": 1500
+      },
+      "sc": 13,
+      "member": 3,
+      "milestone": 8,
+      "gift": 8,
+      "recv": 52,
+      "sent": 52
     }
   }
 }
