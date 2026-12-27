@@ -1,7 +1,7 @@
 {
   "channelId": "UC3OH5FKQ3qtl4uRme_vZTgA",
   "channelName": "Yoinagi Neon",
-  "lastUpdated": "2026-12-26T14:03:03.676Z",
+  "lastUpdated": "2026-12-27T11:08:09.347Z",
   "streams": {
     "zYAE5BlKDgg": {
       "e": "noreplay",
@@ -2584,6 +2584,15 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "O94uWJqkeII": {
+      "cur": {
+        "¥": 400
+      },
+      "sc": 2,
+      "gift": 2,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
