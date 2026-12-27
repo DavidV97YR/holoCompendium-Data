@@ -1,7 +1,7 @@
 {
   "channelId": "UCmbs8T6MWqUHP1tIQvSgKrg",
   "channelName": "Ouro Kronii",
-  "lastUpdated": "2026-12-27T08:02:10.625Z",
+  "lastUpdated": "2026-12-27T09:02:27.148Z",
   "streams": {
     "_DbU-jizOho": {
       "cur": {
@@ -15041,8 +15041,8 @@
       "sent": 10
     },
     "LeaRWKy--xo": {
-      "e": "noreplay",
-      "n": 28
+      "e": "http403",
+      "n": 29
     }
   }
 }
