@@ -1,7 +1,7 @@
 {
   "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
   "channelName": "Elizabeth Rose Bloodflame",
-  "lastUpdated": "2026-12-27T09:02:20.850Z",
+  "lastUpdated": "2026-12-27T10:02:33.227Z",
   "streams": {
     "SlcmjzBIkDM": {
       "cur": {
@@ -4082,8 +4082,8 @@
       "sent": 126
     },
     "OvyHOzTbpDw": {
-      "e": "http403",
-      "n": 5
+      "e": "noreplay",
+      "n": 6
     }
   }
 }

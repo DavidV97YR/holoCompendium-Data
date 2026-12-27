@@ -1,7 +1,7 @@
 {
   "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
   "channelName": "Rindo Chihaya",
-  "lastUpdated": "2026-12-27T09:02:13.994Z",
+  "lastUpdated": "2026-12-27T10:02:25.492Z",
   "streams": {
     "7qXkC06yDpw": 0,
     "B3oFOpzvocY": {
@@ -6728,8 +6728,13 @@
       "milestone": 1
     },
     "NQDd5D2dVIo": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "¥": 28076,
+        "₱": 1250
+      },
+      "sc": 23,
+      "sticker": 2,
+      "member": 4
     }
   }
 }
