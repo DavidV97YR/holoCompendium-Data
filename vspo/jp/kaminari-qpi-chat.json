@@ -1,7 +1,7 @@
 {
   "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
   "channelName": "Kaminari Qpi",
-  "lastUpdated": "2026-12-26T19:12:33.111Z",
+  "lastUpdated": "2026-12-27T03:02:17.308Z",
   "streams": {
     "h5gzZkssz-w": {
       "cur": {
@@ -8651,6 +8651,10 @@
       },
       "sc": 1,
       "member": 1
+    },
+    "gdtn3BOrZBA": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
