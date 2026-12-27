@@ -1,7 +1,7 @@
 {
   "channelId": "UCdyqAaZDKHXg4Ahi7VENThQ",
   "channelName": "Shirogane Noel",
-  "lastUpdated": "2026-12-25T13:07:52.983Z",
+  "lastUpdated": "2026-12-27T07:04:56.871Z",
   "streams": {
     "0nYX_UtNBOM": {
       "member": 3,
@@ -20735,6 +20735,24 @@
       "gift": 2,
       "recv": 2,
       "sent": 2
+    },
+    "Fm3fjqU5zjY": {
+      "cur": {
+        "¥": 277048,
+        "CA$": 6.99,
+        "MX$": 50,
+        "HK$": 113,
+        "IDR": 140000,
+        "$": 201.99,
+        "R$": 5,
+        "₩": 2000
+      },
+      "sc": 155,
+      "member": 7,
+      "milestone": 14,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
