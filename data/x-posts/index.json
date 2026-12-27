@@ -20,8 +20,8 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 22404,
-      "oldest": "2018-12-27T05:42:32.188Z",
+      "n": 22473,
+      "oldest": "2018-12-13T14:15:33.172Z",
       "newest": "2026-12-27T06:02:39.673Z"
     },
     "robocosan": {
@@ -32,8 +32,8 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 22752,
-      "oldest": "2018-11-28T18:34:40.054Z",
+      "n": 22828,
+      "oldest": "2018-11-24T18:03:08.751Z",
       "newest": "2026-12-27T11:31:23.310Z"
     },
     "azki_vdiva": {
@@ -104,8 +104,8 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 22600,
-      "oldest": "2022-08-10T13:11:39.945Z",
+      "n": 22676,
+      "oldest": "2022-08-06T15:28:02.247Z",
       "newest": "2026-12-27T13:03:25.694Z"
     },
     "natsuiromatsuri": {
@@ -1214,7 +1214,7 @@
     ],
     [
       "2022-08",
-      8525
+      8601
     ],
     [
       "2022-07",
@@ -1390,11 +1390,11 @@
     ],
     [
       "2018-12",
-      3375
+      3444
     ],
     [
       "2018-11",
-      2435
+      2511
     ],
     [
       "2018-10",
@@ -1429,5 +1429,5 @@
       78
     ]
   ],
-  "total": 725408
+  "total": 725629
 }
