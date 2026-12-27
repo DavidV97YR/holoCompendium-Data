@@ -1,7 +1,7 @@
 {
   "channelId": "UC1DCedRgGHBdm81E1llLhOQ",
   "channelName": "Usada Pekora",
-  "lastUpdated": "2026-12-27T17:10:23.658Z",
+  "lastUpdated": "2026-12-27T19:04:23.661Z",
   "streams": {
     "jIwPff9zoZI": {
       "cur": {
@@ -33662,6 +33662,17 @@
       "sc": 1,
       "sticker": 1,
       "member": 2
+    },
+    "Lx9ZpvBww80": {
+      "cur": {
+        "¥": 4300,
+        "NT$": 150
+      },
+      "sc": 7,
+      "member": 4,
+      "gift": 2,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
