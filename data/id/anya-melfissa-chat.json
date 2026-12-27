@@ -1,7 +1,7 @@
 {
   "channelId": "UC727SQYUvx5pDDGQpTICNWg",
   "channelName": "Anya Melfissa",
-  "lastUpdated": "2026-12-25T19:03:42.819Z",
+  "lastUpdated": "2026-12-27T17:04:13.018Z",
   "streams": {
     "RoXVbSPMgg0": {
       "e": "noreplay",
@@ -12111,6 +12111,18 @@
       "gift": 7,
       "recv": 51,
       "sent": 51
+    },
+    "HaeeO8awX6k": {
+      "cur": {
+        "¥": 200,
+        "NT$": 750,
+        "$": 10
+      },
+      "sc": 3,
+      "member": 1,
+      "gift": 2,
+      "recv": 15,
+      "sent": 15
     }
   }
 }
