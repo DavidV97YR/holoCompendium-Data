@@ -1,7 +1,7 @@
 {
   "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
   "channelName": "Fuwawa Abyssgard",
-  "lastUpdated": "2026-12-24T17:03:41.732Z",
+  "lastUpdated": "2026-12-27T05:02:08.605Z",
   "streams": {
     "_emS73CGqYc": {
       "cur": {
@@ -14936,6 +14936,18 @@
       "gift": 7,
       "recv": 80,
       "sent": 81
+    },
+    "v58q8W_rFUw": {
+      "cur": {
+        "$": 40,
+        "MX$": 200
+      },
+      "sc": 5,
+      "member": 2,
+      "milestone": 19,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
