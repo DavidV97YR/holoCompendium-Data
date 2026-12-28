@@ -1,7 +1,7 @@
 {
   "channelId": "UCjk2nKmHzgH5Xy-C5qYRd5A",
   "channelName": "Mizumiya Su",
-  "lastUpdated": "2026-12-27T19:02:42.118Z",
+  "lastUpdated": "2026-12-28T19:03:14.356Z",
   "streams": {
     "0-pvHnugGwo": {
       "cur": {
@@ -9715,6 +9715,17 @@
       "gift": 7,
       "recv": 27,
       "sent": 27
+    },
+    "NEBApr1VhYU": {
+      "cur": {
+        "¥": 60040
+      },
+      "sc": 56,
+      "member": 8,
+      "milestone": 1,
+      "gift": 16,
+      "recv": 110,
+      "sent": 110
     }
   }
 }
