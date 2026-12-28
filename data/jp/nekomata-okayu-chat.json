@@ -1,7 +1,7 @@
 {
   "channelId": "UCvaTdHTWBGv3MKj3KVqJVCw",
   "channelName": "Nekomata Okayu",
-  "lastUpdated": "2026-12-28T19:09:08.570Z",
+  "lastUpdated": "2026-12-28T20:08:48.931Z",
   "streams": {
     "6Pe4NNewLYk": {
       "member": 2,
@@ -24321,8 +24321,11 @@
       "sent": 5
     },
     "_JLxKF83S-s": {
-      "e": "http503",
-      "n": 1
+      "member": 14,
+      "milestone": 10,
+      "gift": 3,
+      "recv": 20,
+      "sent": 20
     }
   }
 }
