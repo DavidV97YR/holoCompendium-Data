@@ -236,9 +236,9 @@
       "gen": "VSPO! JP",
       "handle": "kokage_tsumugi",
       "avatar": "https://pbs.twimg.com/profile_images/1985270023305527296/rwq7HlFJ_400x400.jpg",
-      "n": 2888,
+      "n": 2889,
       "oldest": "2024-03-17T11:06:51.724Z",
-      "newest": "2026-12-28T10:01:19.622Z"
+      "newest": "2026-12-28T11:59:59.789Z"
     },
     "yuuhi_sendo": {
       "name": "Sendo Yuuhi",
@@ -248,9 +248,9 @@
       "gen": "VSPO! JP",
       "handle": "yuuhi_sendo",
       "avatar": "https://pbs.twimg.com/profile_images/1785226750089433088/mrijg6NS_400x400.jpg",
-      "n": 3959,
+      "n": 3960,
       "oldest": "2024-04-30T09:02:58.787Z",
-      "newest": "2026-12-28T03:15:34.853Z"
+      "newest": "2026-12-28T11:41:05.041Z"
     },
     "hanabi_choya": {
       "name": "Choya Hanabi",
@@ -296,9 +296,9 @@
       "gen": "VSPO! JP",
       "handle": "chise_tatsumaki",
       "avatar": "https://pbs.twimg.com/profile_images/2010239073391390722/2BynM-o8_400x400.jpg",
-      "n": 1001,
+      "n": 1002,
       "oldest": "2026-01-11T08:59:13.438Z",
-      "newest": "2026-12-28T11:13:18.503Z"
+      "newest": "2026-12-28T11:52:25.550Z"
     },
     "remiaaotsuki": {
       "name": "Remia Aotsuki",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 780,
+      "n": 781,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-28T03:21:00.261Z"
+      "newest": "2026-12-28T11:45:00.601Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      2232
+      2236
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188226
+  "total": 188230
 }
