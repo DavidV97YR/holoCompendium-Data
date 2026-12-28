@@ -152,9 +152,9 @@
       "gen": "VSPO! JP",
       "handle": "Ema_Aizawa",
       "avatar": "https://pbs.twimg.com/profile_images/2008150120018415617/hl-RM_7S_400x400.jpg",
-      "n": 9776,
+      "n": 9777,
       "oldest": "2021-09-14T10:00:04.801Z",
-      "newest": "2026-12-28T18:27:33.266Z"
+      "newest": "2026-12-28T22:00:02.721Z"
     },
     "runa_shinomiya": {
       "name": "Shinomiya Runa",
@@ -224,9 +224,9 @@
       "gen": "VSPO! JP",
       "handle": "kuromu_yano",
       "avatar": "https://pbs.twimg.com/profile_images/2125113325508063233/pyOwMHQz_400x400.jpg",
-      "n": 4197,
+      "n": 4198,
       "oldest": "2023-12-06T12:04:06.561Z",
-      "newest": "2026-12-28T05:17:45.310Z"
+      "newest": "2026-12-28T21:59:14.618Z"
     },
     "kokage_tsumugi": {
       "name": "Tsumugi Kokage",
@@ -320,9 +320,9 @@
       "gen": "VSPO! EN",
       "handle": "aryakuroha",
       "avatar": "https://pbs.twimg.com/profile_images/2001420737983225858/YfjSIYqX_400x400.jpg",
-      "n": 1732,
+      "n": 1733,
       "oldest": "2024-06-24T01:00:01.253Z",
-      "newest": "2026-12-27T20:12:36.262Z"
+      "newest": "2026-12-28T22:02:03.866Z"
     },
     "jirajisaki": {
       "name": "Jira Jisaki",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      2261
+      2264
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188255
+  "total": 188258
 }
