@@ -1,7 +1,7 @@
 {
   "channelId": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
   "channelName": "Hakos Baelz",
-  "lastUpdated": "2026-12-27T07:02:26.419Z",
+  "lastUpdated": "2026-12-28T07:02:55.467Z",
   "streams": {
     "UbE1V8D_lWc": {
       "cur": {
@@ -19321,6 +19321,27 @@
       "sc": 19,
       "member": 3,
       "milestone": 9
+    },
+    "4zbo6LErkJk": {
+      "cur": {
+        "¥": 3640,
+        "$": 231.99,
+        "£": 12,
+        "€": 21,
+        "A$": 24,
+        "₩": 10000,
+        "₱": 50,
+        "CA$": 27,
+        "MYR": 23.9,
+        "THB": 500,
+        "MX$": 100,
+        "NT$": 375
+      },
+      "sc": 50,
+      "milestone": 17,
+      "gift": 2,
+      "recv": 2,
+      "sent": 2
     }
   }
 }
