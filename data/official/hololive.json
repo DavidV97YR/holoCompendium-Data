@@ -8,8 +8,8 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 3000000
   },
-  "lastUpdated": "2026-12-27T18:31:03.286Z",
-  "videoCount": 2197,
+  "lastUpdated": "2026-12-28T03:04:38.667Z",
+  "videoCount": 2198,
   "videos": [
     {
       "id": "cAhG0C9GNK0",
@@ -38,6 +38,16 @@
       "type": "short",
       "duration": 47,
       "status": "past",
+      "typedBy": "data-api"
+    },
+    {
+      "id": "ypJBDDlh6AM",
+      "title": "【新ボイス】今年も来年も、ずーっとあなたと！",
+      "published": "2026-12-25T06:06:35.000Z",
+      "type": "stream",
+      "duration": 0,
+      "status": "upcoming",
+      "scheduledStart": "2026-12-28T09:00:00.000Z",
       "typedBy": "data-api"
     },
     {
