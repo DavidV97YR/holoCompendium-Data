@@ -1,7 +1,7 @@
 {
   "channelId": "UCjLEmnpCNeisMxy134KPwWw",
   "channelName": "Kobo Kanaeru",
-  "lastUpdated": "2026-12-25T17:03:16.925Z",
+  "lastUpdated": "2026-12-28T17:03:59.299Z",
   "streams": {
     "B-qxc7rAaOA": {
       "milestone": 1
@@ -9896,6 +9896,21 @@
       "gift": 1,
       "recv": 10,
       "sent": 10
+    },
+    "OjjKAE_8rHA": {
+      "cur": {
+        "¥": 1320,
+        "NT$": 330,
+        "IDR": 90000,
+        "$": 4.99,
+        "MYR": 24
+      },
+      "sc": 13,
+      "member": 3,
+      "milestone": 19,
+      "gift": 4,
+      "recv": 11,
+      "sent": 16
     }
   }
 }
