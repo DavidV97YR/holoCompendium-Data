@@ -20,8 +20,8 @@
       "gen": "Gen 0",
       "handle": "tokino_sora",
       "avatar": "https://pbs.twimg.com/profile_images/2106595287158632448/WAKmvXTk_400x400.jpg",
-      "n": 24504,
-      "oldest": "2017-12-14T12:07:33.832Z",
+      "n": 24579,
+      "oldest": "2017-11-14T12:31:12.101Z",
       "newest": "2026-12-27T22:23:23.114Z"
     },
     "robocosan": {
@@ -32,8 +32,8 @@
       "gen": "Gen 0",
       "handle": "robocosan",
       "avatar": "https://pbs.twimg.com/profile_images/2128336989066047488/pOTS1Opw_400x400.jpg",
-      "n": 24879,
-      "oldest": "2018-08-13T05:08:18.734Z",
+      "n": 24955,
+      "oldest": "2018-08-10T11:04:43.816Z",
       "newest": "2026-12-28T05:11:23.037Z"
     },
     "azki_vdiva": {
@@ -104,8 +104,8 @@
       "gen": "Gen 1",
       "handle": "shirakamifubuki",
       "avatar": "https://pbs.twimg.com/profile_images/2133423437150588928/guyBhRiH_400x400.png",
-      "n": 24656,
-      "oldest": "2022-04-28T14:32:27.907Z",
+      "n": 24732,
+      "oldest": "2022-04-24T02:56:28.230Z",
       "newest": "2026-12-28T03:06:09.816Z"
     },
     "natsuiromatsuri": {
@@ -116,8 +116,8 @@
       "gen": "Gen 1",
       "handle": "natsuiromatsuri",
       "avatar": "https://pbs.twimg.com/profile_images/2115059663423340544/0KZ4cHrI_400x400.jpg",
-      "n": 24433,
-      "oldest": "2019-12-01T10:09:09.148Z",
+      "n": 24508,
+      "oldest": "2019-11-26T07:28:37.603Z",
       "newest": "2026-12-28T04:28:33.937Z"
     },
     "yozoramel": {
@@ -294,8 +294,8 @@
       "gen": "Gen 4",
       "handle": "tsunomakiwatame",
       "avatar": "https://pbs.twimg.com/profile_images/1637922644803858432/KFMZDvrP_400x400.jpg",
-      "n": 24342,
-      "oldest": "2020-06-08T13:03:12.040Z",
+      "n": 24418,
+      "oldest": "2020-06-03T14:02:34.368Z",
       "newest": "2026-12-28T03:00:03.454Z"
     },
     "tokoyamitowa": {
@@ -438,8 +438,8 @@
       "gen": "holoX",
       "handle": "hakuikoyori",
       "avatar": "https://pbs.twimg.com/profile_images/2133176311451672576/PGo3JBVb_400x400.jpg",
-      "n": 24568,
-      "oldest": "2022-06-09T23:10:28.228Z",
+      "n": 24644,
+      "oldest": "2022-06-04T12:02:25.568Z",
       "newest": "2026-12-28T04:49:42.489Z"
     },
     "sakamatachloe": {
@@ -1222,7 +1222,7 @@
     ],
     [
       "2022-06",
-      8564
+      8640
     ],
     [
       "2022-05",
@@ -1230,7 +1230,7 @@
     ],
     [
       "2022-04",
-      7761
+      7837
     ],
     [
       "2022-03",
@@ -1318,7 +1318,7 @@
     ],
     [
       "2020-06",
-      7208
+      7284
     ],
     [
       "2020-05",
@@ -1342,11 +1342,11 @@
     ],
     [
       "2019-12",
-      4886
+      4904
     ],
     [
       "2019-11",
-      3997
+      4054
     ],
     [
       "2019-10",
@@ -1406,7 +1406,7 @@
     ],
     [
       "2018-08",
-      2522
+      2598
     ],
     [
       "2018-07",
@@ -1438,8 +1438,12 @@
     ],
     [
       "2017-12",
-      194
+      216
+    ],
+    [
+      "2017-11",
+      53
     ]
   ],
-  "total": 737827
+  "total": 738281
 }
