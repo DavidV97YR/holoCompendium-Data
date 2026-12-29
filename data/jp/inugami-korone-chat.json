@@ -1,7 +1,7 @@
 {
   "channelId": "UChAnqc_AY5_I3Px5dig3X1Q",
   "channelName": "Inugami Korone",
-  "lastUpdated": "2026-12-27T15:02:57.566Z",
+  "lastUpdated": "2026-12-29T15:11:44.178Z",
   "streams": {
     "wVNKRvzJWL0": {
       "cur": {
@@ -24408,6 +24408,24 @@
       "milestone": 33,
       "gift": 1,
       "sent": 10
+    },
+    "39qSb_NyF2g": {
+      "cur": {
+        "¥": 61046,
+        "$": 9.63,
+        "SGD": 56.3,
+        "₩": 20630,
+        "€": 20.63,
+        "R$": 15.63,
+        "NT$": 156
+      },
+      "sc": 48,
+      "sticker": 13,
+      "member": 3,
+      "milestone": 9,
+      "gift": 1,
+      "recv": 1,
+      "sent": 1
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "channelId": "UC-hM6YJuNYVAmUWxeIr9FeA",
   "channelName": "Sakura Miko",
-  "lastUpdated": "2026-12-28T16:08:43.255Z",
+  "lastUpdated": "2026-12-29T15:14:30.115Z",
   "streams": {
     "L-c8R712bXc": {
       "cur": {
@@ -25888,6 +25888,18 @@
       "gift": 2,
       "recv": 10,
       "sent": 10
+    },
+    "KWaBhDGndAY": {
+      "cur": {
+        "$": 19.99,
+        "¥": 76794,
+        "NT$": 780
+      },
+      "sc": 14,
+      "member": 8,
+      "gift": 3,
+      "recv": 25,
+      "sent": 30
     }
   }
 }
