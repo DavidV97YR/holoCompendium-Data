@@ -161,14 +161,10 @@
   },
   "shirakamifubuki": {
     "latest": "2137907349742633359",
-    "next": "originals:DAAHCgABHZxainX_dXcLAAIAAAATMTQyMzU0NDE2MTQwNDI3NjczNggAAwAAAAIAAA",
+    "next": "originals:DAAHCgABHZxainX_dR8LAAIAAAATMTQyMjEzMzUwMjI0MjIyMjA4MggAAwAAAAIAAA",
     "checked": "2026-12-29T14:35:57.973Z",
-    "historyAt": "2026-12-29T22:09:27.054Z",
+    "historyAt": "2026-12-29T22:38:49.740Z",
     "recentCursors": [
-      "originals:DAAHCgABHZxainX_dn8LAAIAAAATMTQyNjIyMDAzNjI1NjAxMDI0MAgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dmkLAAIAAAATMTQyNjAwNDYzNDc4NzczNzU5OQgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dlMLAAIAAAATMTQyNTgzODU2NDk0MDU1NDI0NQgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dj0LAAIAAAATMTQyNTcyODcwMTAyMzQ1NzI4MAgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dicLAAIAAAATMTQyNTQwOTI4MjY5NDk5MTg3MQgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dhELAAIAAAATMTQyNTI1MzUwNTEzNzIwOTM0OAgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dfsLAAIAAAATMTQyNTA0ODM1MDI2OTczMDgxNwgAAwAAAAIAAA",
@@ -176,15 +172,19 @@
       "originals:DAAHCgABHZxainX_dc8LAAIAAAATMTQyNDQwMDc0NDE2MjAyOTU2NwgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dbkLAAIAAAATMTQyNDE5OTIwMTUyMTQyNjQzNwgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_daMLAAIAAAATMTQyMzk4Njc4ODk4OTczNDkxMQgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dY0LAAIAAAATMTQyMzgxNjI1NjM4MjEyODEyOAgAAwAAAAIAAA"
+      "originals:DAAHCgABHZxainX_dY0LAAIAAAATMTQyMzgxNjI1NjM4MjEyODEyOAgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dXcLAAIAAAATMTQyMzU0NDE2MTQwNDI3NjczNggAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dWELAAIAAAATMTQyMzE2MjQzMzIyMTE4OTYzOAgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dUsLAAIAAAATMTQyMjcyMjY4MDI1MjI4OTAyNAgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dTULAAIAAAATMTQyMjM4NjkwOTM4MTIxODMwMwgAAwAAAAIAAA"
     ],
     "pending": "No overlap on 2026-12-29"
   },
   "natsuiromatsuri": {
     "latest": "2138026569906208959",
-    "next": "originals:DAAHCgABHZxTFbr_dt0LAAIAAAATMTAwMjIwMzE3NTQ2ODcxNjAzMQgAAwAAAAIAAA",
+    "next": null,
     "checked": "2026-12-29T22:03:58.818Z",
-    "historyAt": "2026-12-29T21:33:06.487Z",
+    "historyAt": "2026-12-29T22:38:42.672Z",
     "recentCursors": [
       "originals:DAAHCgABHZxTFbr_d98LAAIAAAATMTAxNTU1MzkyMTM0NTk3NDI3MQgAAwAAAAIAAA",
       "originals:DAAHCgABHZxTFbr_d8kLAAIAAAATMTAxNDg2MzI0ODk5MzI0MzE0MwgAAwAAAAIAAA",
@@ -199,11 +199,7 @@
       "originals:DAAHCgABHZxTFbr_dwMLAAIAAAATMTAwMzIzMzQ0OTk4NDAzNjg2NQgAAwAAAAIAAA",
       "originals:DAAHCgABHZxTFbr_du0LAAIAAAATMTAwMjc4Mjg0NjA1Njk3MjI4OAgAAwAAAAIAAA"
     ],
-    "pending": "No overlap on 2026-12-28",
-    "empty": {
-      "cursor": "originals:DAAHCgABHZxTFbr_dt0LAAIAAAATMTAwMjIwMzE3NTQ2ODcxNjAzMQgAAwAAAAIAAA",
-      "tries": 2
-    }
+    "pending": "No overlap on 2026-12-28"
   },
   "yozoramel": {
     "latest": "1747179606283812974",
