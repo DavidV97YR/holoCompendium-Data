@@ -161,14 +161,10 @@
   },
   "shirakamifubuki": {
     "latest": "2137907349742633359",
-    "next": "originals:DAAHCgABHZxainX_dc8LAAIAAAATMTQyNDQwMDc0NDE2MjAyOTU2NwgAAwAAAAIAAA",
+    "next": "originals:DAAHCgABHZxainX_dXcLAAIAAAATMTQyMzU0NDE2MTQwNDI3NjczNggAAwAAAAIAAA",
     "checked": "2026-12-29T14:35:57.973Z",
-    "historyAt": "2026-12-29T21:33:12.412Z",
+    "historyAt": "2026-12-29T22:09:27.054Z",
     "recentCursors": [
-      "originals:DAAHCgABHZxainX_dtcLAAIAAAATMTQyNzQxNjMwNDcwOTg5MDA1OAgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dsELAAIAAAATMTQyNzE5NDQ2MDY5ODQxMTAxMAgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dqsLAAIAAAATMTQyNjg1MTAxNDExNjcxMjQ1MAgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_dpULAAIAAAATMTQyNjU0NDA4NTg0Njc5NDI0NggAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dn8LAAIAAAATMTQyNjIyMDAzNjI1NjAxMDI0MAgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dmkLAAIAAAATMTQyNjAwNDYzNDc4NzczNzU5OQgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dlMLAAIAAAATMTQyNTgzODU2NDk0MDU1NDI0NQgAAwAAAAIAAA",
@@ -176,7 +172,11 @@
       "originals:DAAHCgABHZxainX_dicLAAIAAAATMTQyNTQwOTI4MjY5NDk5MTg3MQgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dhELAAIAAAATMTQyNTI1MzUwNTEzNzIwOTM0OAgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_dfsLAAIAAAATMTQyNTA0ODM1MDI2OTczMDgxNwgAAwAAAAIAAA",
-      "originals:DAAHCgABHZxainX_deULAAIAAAATMTQyNDY4NzIyMDQ2NDYzNTkwNwgAAwAAAAIAAA"
+      "originals:DAAHCgABHZxainX_deULAAIAAAATMTQyNDY4NzIyMDQ2NDYzNTkwNwgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dc8LAAIAAAATMTQyNDQwMDc0NDE2MjAyOTU2NwgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dbkLAAIAAAATMTQyNDE5OTIwMTUyMTQyNjQzNwgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_daMLAAIAAAATMTQyMzk4Njc4ODk4OTczNDkxMQgAAwAAAAIAAA",
+      "originals:DAAHCgABHZxainX_dY0LAAIAAAATMTQyMzgxNjI1NjM4MjEyODEyOAgAAwAAAAIAAA"
     ],
     "pending": "No overlap on 2026-12-29"
   },
@@ -202,7 +202,7 @@
     "pending": "No overlap on 2026-12-28",
     "empty": {
       "cursor": "originals:DAAHCgABHZxTFbr_dt0LAAIAAAATMTAwMjIwMzE3NTQ2ODcxNjAzMQgAAwAAAAIAAA",
-      "tries": 1
+      "tries": 2
     }
   },
   "yozoramel": {
