@@ -1,7 +1,7 @@
 {
   "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
   "channelName": "Takane Lui",
-  "lastUpdated": "2026-12-27T11:07:32.335Z",
+  "lastUpdated": "2026-12-29T09:03:43.943Z",
   "streams": {
     "zY4xF3Q3i9E": 0,
     "U0JrgWxheSo": 0,
@@ -18360,6 +18360,25 @@
       "member": 3,
       "milestone": 3
     },
-    "4PqevUCKY1k": 0
+    "4PqevUCKY1k": 0,
+    "0N64CuLsU6g": {
+      "cur": {
+        "NT$": 15,
+        "¥": 300
+      },
+      "sc": 3,
+      "milestone": 1
+    },
+    "tcAAy4qWsW4": {
+      "cur": {
+        "¥": 13008
+      },
+      "sc": 11,
+      "member": 1,
+      "milestone": 1,
+      "gift": 2,
+      "recv": 2,
+      "sent": 2
+    }
   }
 }
