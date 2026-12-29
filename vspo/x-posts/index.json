@@ -92,9 +92,9 @@
       "gen": "VSPO! JP",
       "handle": "hinano_tachiba7",
       "avatar": "https://pbs.twimg.com/profile_images/1941584710591000576/-QPqvSMd_400x400.jpg",
-      "n": 10689,
+      "n": 10690,
       "oldest": "2020-08-11T11:00:59.287Z",
-      "newest": "2026-12-28T09:40:41.660Z"
+      "newest": "2026-12-29T07:38:17.585Z"
     },
     "lisa_hanabusa": {
       "name": "Hanabusa Lisa",
@@ -344,9 +344,9 @@
       "gen": "VSPO! EN",
       "handle": "narinmikure",
       "avatar": "https://pbs.twimg.com/profile_images/1949477706116247553/LnJIJ4qR_400x400.jpg",
-      "n": 1232,
+      "n": 1233,
       "oldest": "2024-08-22T01:00:00.240Z",
-      "newest": "2026-12-29T02:50:39.721Z"
+      "newest": "2026-12-29T07:55:02.158Z"
     },
     "rikosolari": {
       "name": "Riko Solari",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 783,
+      "n": 784,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-29T02:26:04.058Z"
+      "newest": "2026-12-29T07:44:00.205Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      2287
+      2290
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188281
+  "total": 188284
 }
