@@ -1,7 +1,7 @@
 {
   "channelId": "UCjLEmnpCNeisMxy134KPwWw",
   "channelName": "Kobo Kanaeru",
-  "lastUpdated": "2026-12-28T17:03:59.299Z",
+  "lastUpdated": "2026-12-29T05:02:36.358Z",
   "streams": {
     "B-qxc7rAaOA": {
       "milestone": 1
@@ -9911,6 +9911,10 @@
       "gift": 4,
       "recv": 11,
       "sent": 16
+    },
+    "hN1zs6wYfHc": {
+      "e": "http403",
+      "n": 1
     }
   }
 }
