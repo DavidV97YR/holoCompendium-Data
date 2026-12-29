@@ -178,7 +178,11 @@
       "originals:DAAHCgABHZxainX_fIMLAAIAAAATMTQ0MjUwNTUyOTM0Mzk2NzIzOAgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_fG0LAAIAAAATMTQ0MjQxNDc3ODU3MjQzNTQ1NwgAAwAAAAIAAA"
     ],
-    "pending": "No overlap on 2026-12-29"
+    "pending": "No overlap on 2026-12-29",
+    "empty": {
+      "cursor": "originals:DAAHCgABHZxainX_fFcLAAIAAAATMTQ0MjE0Njk5ODIzNzI5MDUwMggAAwAAAAIAAA",
+      "tries": 1
+    }
   },
   "natsuiromatsuri": {
     "latest": "2137836752429793645",
@@ -199,7 +203,11 @@
       "originals:DAAHCgABHZxTFbr_fXULAAIAAAATMTA2MzQ1MjA1MDUxNDc2Mzc3NggAAwAAAAIAAA",
       "originals:DAAHCgABHZxTFbr_fV8LAAIAAAATMTA2MjY5MjEwNjcwNjExMjUxMQgAAwAAAAIAAA"
     ],
-    "pending": "No overlap on 2026-12-28"
+    "pending": "No overlap on 2026-12-28",
+    "empty": {
+      "cursor": "originals:DAAHCgABHZxTFbr_fUkLAAIAAAATMTA2MTg5MjQ4MDE0MzA1Njg5NQgAAwAAAAIAAA",
+      "tries": 1
+    }
   },
   "yozoramel": {
     "latest": "1747179606283812974",
