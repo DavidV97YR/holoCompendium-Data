@@ -8,16 +8,16 @@
     "bannerUrl": "https://yt3.googleusercontent.com/keU8I8VqscSvZYS5FycHbpoQ_ZjAZGLQewhC4KcV-e8LY9R9N1yvzfWwdo66rawJ_O2QVTqWrw=s0",
     "subscriberCount": 1610000
   },
-  "lastUpdated": "2026-12-29T07:08:58.740Z",
+  "lastUpdated": "2026-12-29T08:03:44.519Z",
   "videoCount": 1991,
   "videos": [
     {
       "id": "t_tjYyEuAtc",
       "title": "【鳴潮】先行体験がでたらしい！？【ホロライブ/夏色まつり】",
-      "published": "2026-12-28T17:08:53.000Z",
+      "published": "2026-12-29T07:44:23+00:00",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 5652,
+      "status": "past",
       "scheduledStart": "2026-12-29T06:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-29T06:05:23.000Z"
@@ -19236,7 +19236,8 @@
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
-      "scheduledStart": "2025-12-24T15:00:00Z"
+      "scheduledStart": "2025-12-24T15:00:00Z",
+      "missStreak": 1
     },
     {
       "id": "IW5b7btfayI",
