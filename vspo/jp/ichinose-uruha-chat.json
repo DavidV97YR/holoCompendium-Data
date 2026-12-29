@@ -1,7 +1,7 @@
 {
   "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
   "channelName": "Ichinose Uruha",
-  "lastUpdated": "2026-12-28T19:13:27.784Z",
+  "lastUpdated": "2026-12-29T19:06:01.874Z",
   "streams": {
     "jLzEiITrba4": {
       "cur": {
@@ -18682,6 +18682,17 @@
       "gift": 1,
       "recv": 50,
       "sent": 50
+    },
+    "SAYgOWgimM0": {
+      "cur": {
+        "¥": 5678
+      },
+      "sc": 13,
+      "sticker": 2,
+      "member": 1,
+      "gift": 1,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
