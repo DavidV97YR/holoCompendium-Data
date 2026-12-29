@@ -1,7 +1,7 @@
 {
   "channelId": "UCp_3ej2br9l9L1DSoHVDZGw",
   "channelName": "Eris Suzukami",
-  "lastUpdated": "2026-12-29T21:02:47.871Z",
+  "lastUpdated": "2026-12-29T22:02:15.756Z",
   "streams": {
     "f_r099fpqLY": {
       "milestone": 1,
@@ -1779,8 +1779,14 @@
       "sent": 6
     },
     "rhwsGTi4_YM": {
-      "e": "noreplay",
-      "n": 3
+      "cur": {
+        "$": 6
+      },
+      "sc": 2,
+      "member": 1,
+      "gift": 4,
+      "recv": 4,
+      "sent": 4
     }
   }
 }
