@@ -1,7 +1,7 @@
 {
   "channelId": "UCLlJpxXt6L5d-XQ0cDdIyDQ",
   "channelName": "Arya Kuroha",
-  "lastUpdated": "2026-12-30T07:03:00.987Z",
+  "lastUpdated": "2026-12-30T08:04:17.191Z",
   "streams": {
     "dCWRZUezxhk": {
       "member": 1,
@@ -4521,8 +4521,16 @@
       "milestone": 2
     },
     "ou4hsAcHfq4": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "¥": 320,
+        "$": 10
+      },
+      "sc": 2,
+      "member": 1,
+      "milestone": 1,
+      "gift": 2,
+      "recv": 25,
+      "sent": 25
     }
   }
 }
