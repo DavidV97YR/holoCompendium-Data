@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/3DKF3nKOm2wZ4VmUNUS1zr69t104EtkbN-l-h2OLNGmB_kf_hW9bqilYVNeSmZR9HIn55W5K=s0",
     "subscriberCount": 1020000
   },
-  "lastUpdated": "2026-12-30T12:06:35.923Z",
+  "lastUpdated": "2026-12-30T14:06:12.235Z",
   "videoCount": 1799,
   "videos": [
     {
@@ -16,10 +16,11 @@
       "title": "【hololive Dreams】IoRisu is back playing holodori !!!【#holodori #ホロドリ】",
       "published": "2026-12-30T10:29:59.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3915,
+      "status": "past",
       "scheduledStart": "2026-12-30T13:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T12:59:40.000Z"
     },
     {
       "id": "A4XSvChobrM",
