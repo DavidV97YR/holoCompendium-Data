@@ -1,7 +1,7 @@
 {
   "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
   "channelName": "Komori Met",
-  "lastUpdated": "2026-12-30T03:02:52.153Z",
+  "lastUpdated": "2026-12-30T04:02:21.376Z",
   "streams": {
     "HRimslvX3YM": {
       "cur": {
@@ -15801,8 +15801,10 @@
       "sent": 7
     },
     "rkGT2chEKEc": {
-      "e": "noreplay",
-      "n": 1
+      "cur": {
+        "¥": 7800
+      },
+      "sc": 8
     }
   }
 }
