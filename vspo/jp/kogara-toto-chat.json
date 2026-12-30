@@ -1,7 +1,7 @@
 {
   "channelId": "UCgTzsBI0DIRopMylJEDqnog",
   "channelName": "Kogara Toto",
-  "lastUpdated": "2026-12-30T14:02:45.053Z",
+  "lastUpdated": "2026-12-30T15:04:46.837Z",
   "streams": {
     "OXKSKEz4Siw": {
       "cur": {
@@ -8358,8 +8358,15 @@
       "sc": 13
     },
     "wL1u1wfrTmU": {
-      "e": "http403",
-      "n": 2
+      "cur": {
+        "¥": 39830
+      },
+      "sc": 32,
+      "sticker": 2,
+      "milestone": 30,
+      "gift": 15,
+      "recv": 42,
+      "sent": 42
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "channelId": "UCAoy6rzhSf4ydcYjJw3WoVg",
   "channelName": "Airani Iofifteen",
-  "lastUpdated": "2026-12-30T13:04:50.535Z",
+  "lastUpdated": "2026-12-30T15:02:04.211Z",
   "streams": {
     "CQEoZ0t70w8": {
       "cur": {
@@ -16524,6 +16524,10 @@
       "gift": 2,
       "recv": 10,
       "sent": 10
+    },
+    "vfUWda-c6Fc": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }
