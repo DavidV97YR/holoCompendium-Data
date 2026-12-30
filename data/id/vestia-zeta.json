@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/CC8vsiTQUF_14W3YShXYHudJZJSUMgmsn46RBO5Yj2W_vMYvv0Aa5XqbdRFGag6nq5QvmnCZsKE=s0",
     "subscriberCount": 1060000
   },
-  "lastUpdated": "2026-12-30T12:07:38.390Z",
+  "lastUpdated": "2026-12-30T16:07:41.146Z",
   "videoCount": 1122,
   "videos": [
+    {
+      "id": "mUKVxo3uVn8",
+      "title": "【Silver Palace】I'm somewhat of a detective myself!",
+      "published": "2026-12-30T14:25:53+00:00",
+      "type": "stream",
+      "duration": 8349,
+      "status": "past",
+      "scheduledStart": "2026-12-30T12:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2026-12-30T11:59:17.000Z"
+    },
     {
       "id": "-RghbwDK6II",
       "title": "【My Fav Chill Streamer Dies a Million Times】※SPOILERS!  what the title says.",
@@ -72,17 +83,6 @@
       "scheduledStart": "2026-12-26T11:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-26T11:00:16.000Z"
-    },
-    {
-      "id": "mUKVxo3uVn8",
-      "title": "【Silver Palace】I'm somewhat of a detective myself!",
-      "published": "2026-12-26T07:33:57.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-30T12:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2026-12-30T11:59:17.000Z"
     },
     {
       "id": "5QsrQ-G8oxA",

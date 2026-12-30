@@ -8,13 +8,13 @@
     "bannerUrl": "https://yt3.googleusercontent.com/KkXdJeSV62RLefnd4n6R15dhEkBRhjq8ykfEEaUamkYwPBRvul3Ujv0FvtrnH66nbVO4yISt_A=s0",
     "subscriberCount": 1420000
   },
-  "lastUpdated": "2026-12-30T12:06:47.487Z",
+  "lastUpdated": "2026-12-30T16:06:52.495Z",
   "videoCount": 1269,
   "videos": [
     {
       "id": "Ny3Fg8Nq1sE",
       "title": "【Hololive Dreams】Do the Puka Puka Fight with Me! PART 1【hololive | moona】",
-      "published": "2026-12-30T09:41:36.000Z",
+      "published": "2026-12-30T15:07:09+00:00",
       "type": "stream",
       "duration": 4136,
       "status": "past",
@@ -23,25 +23,26 @@
       "actualStart": "2026-12-30T10:03:18.000Z"
     },
     {
+      "id": "YNTfLcecOpg",
+      "title": "【Minecraft】#ホロ鉄千 All I Want for New Year Is Iron【hololive | moona】",
+      "published": "2026-12-30T14:20:07+00:00",
+      "type": "stream",
+      "duration": 7909,
+      "status": "past",
+      "scheduledStart": "2026-12-30T12:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T12:01:48.000Z"
+    },
+    {
       "id": "RGmF4N9vcdQ",
       "title": "【Hololive Dreams】Do the Puka Puka Fight with Me! Part 2【hololive | moona】",
       "published": "2026-12-30T09:03:05.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-30T15:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "YNTfLcecOpg",
-      "title": "【Minecraft】#ホロ鉄千 All I Want for New Year Is Iron【hololive | moona】",
-      "published": "2026-12-29T20:29:53.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-30T12:00:00.000Z",
+      "scheduledStart": "2026-12-30T15:00:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2026-12-30T12:01:48.000Z"
+      "actualStart": "2026-12-30T15:00:17.000Z"
     },
     {
       "id": "HZTWUWq808U",
