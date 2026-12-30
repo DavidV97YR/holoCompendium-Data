@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/nEcq8iu62Snzvbyt7Stzz3ZeNDIGcEok5Fe8sCu1ybiUfjWsSLwOW3QfyB9hSs2biUdYMHr6=s0",
     "subscriberCount": 444000
   },
-  "lastUpdated": "2026-12-30T06:22:04.652Z",
+  "lastUpdated": "2026-12-30T10:12:17.913Z",
   "videoCount": 147,
   "videos": [
+    {
+      "id": "Znn9i3yJx2A",
+      "title": "15分でわかる熱千めら【ホロライブ】",
+      "published": "2026-12-30T09:00:11+00:00",
+      "type": "video",
+      "duration": 900,
+      "status": "past",
+      "scheduledStart": "2026-12-30T09:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T09:00:11.000Z"
+    },
     {
       "id": "bOU1ay_xOKg",
       "title": "【ホロ鉄千】Minecraftで鉄を1000個掘るのじゃ！！！【熱千めら/ホロライブ】",
@@ -102,16 +113,6 @@
       "duration": 30,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "Znn9i3yJx2A",
-      "title": "15分でわかる熱千めら【ホロライブ】",
-      "published": "2026-12-26T05:32:17.000Z",
-      "type": "video",
-      "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-30T09:00:00.000Z",
-      "typedBy": "innertube"
     },
     {
       "id": "oH10Bd3oK7I",
