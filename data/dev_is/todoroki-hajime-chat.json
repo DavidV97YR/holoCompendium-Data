@@ -1,7 +1,7 @@
 {
   "channelId": "UC1iA6_NT4mtAcIII6ygrvCw",
   "channelName": "Todoroki Hajime",
-  "lastUpdated": "2026-12-30T11:02:09.999Z",
+  "lastUpdated": "2026-12-30T13:04:38.996Z",
   "streams": {
     "GoAvc5jXoX8": {
       "cur": {
@@ -6890,6 +6890,19 @@
       "gift": 1,
       "recv": 1,
       "sent": 1
+    },
+    "deEe48xuO70": {
+      "cur": {
+        "¥": 43520,
+        "NT$": 15000,
+        "€": 2
+      },
+      "sc": 41,
+      "member": 1,
+      "milestone": 34,
+      "gift": 7,
+      "recv": 65,
+      "sent": 65
     }
   }
 }
