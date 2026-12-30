@@ -178,7 +178,11 @@
       "originals:DAAHCgABHZxainX_cHsLAAIAAAATMTQwNTQ4NDA4MDYyODUyMzAwNwgAAwAAAAIAAA",
       "originals:DAAHCgABHZxainX_cGULAAIAAAATMTQwNTIwMzIzMTE1Njg3OTM2OQgAAwAAAAIAAA"
     ],
-    "pending": "No overlap on 2026-12-29"
+    "pending": "No overlap on 2026-12-29",
+    "empty": {
+      "cursor": "originals:DAAHCgABHZxainX_cE8LAAIAAAATMTQwNTEwNjk4Mjc0MzI3MzQ3MQgAAwAAAAIAAA",
+      "tries": 1
+    }
   },
   "natsuiromatsuri": {
     "latest": "2138083309142036750",
