@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/iJ4TPHpypuvo78ZE968UdWmbDGUJPhI1sQKgh_epb-_EkwCmFoWE5iHFzw7ckkjkQvLygZSRN0I=s0",
     "subscriberCount": 2060000
   },
-  "lastUpdated": "2026-12-30T10:04:19.800Z",
+  "lastUpdated": "2026-12-30T12:04:31.085Z",
   "videoCount": 1889,
   "videos": [
     {
@@ -27,20 +27,22 @@
       "title": "【VRChat／メンバー限定】360°VRに初挑戦！メイドノエちゃんのドキドキASMR💗【白銀ノエル/ホロライブ】",
       "published": "2026-12-29T05:37:04.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "upcoming",
+      "duration": 3077,
+      "status": "past",
       "scheduledStart": "2026-12-30T10:25:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T10:25:44.000Z"
     },
     {
       "id": "lYxFoADu2h8",
       "title": "【VRChat／お試し】360°VRに初挑戦！メイドノエちゃんのおすそわけASMR💗【白銀ノエル/ホロライブ】",
       "published": "2026-12-29T05:30:04.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 961,
+      "status": "past",
       "scheduledStart": "2026-12-30T10:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T10:04:49.000Z"
     },
     {
       "id": "Fm3fjqU5zjY",

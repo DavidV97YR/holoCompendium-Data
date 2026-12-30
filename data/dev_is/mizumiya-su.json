@@ -6,11 +6,22 @@
     "slug": "mizumiya-su",
     "avatarUrl": "https://yt3.ggpht.com/dJtIwdARWIYw-6PVluASVT4Ugn1XvK-C8FTbWBU_niWacqOAtdfB4uvSiqmme-vJ65TO9KbeHA",
     "bannerUrl": "https://yt3.googleusercontent.com/YqdUog51dxbv59-FNrUjbu_ZiqhWN5yxdc0clphUqHQZ-nIPmWR9kiUcDEiKheVSYFFc_rjvQg=s0",
-    "subscriberCount": 772000
+    "subscriberCount": 773000
   },
-  "lastUpdated": "2026-12-30T10:11:07.614Z",
+  "lastUpdated": "2026-12-30T12:11:09.308Z",
   "videoCount": 1364,
   "videos": [
+    {
+      "id": "1IrQehBmQZI",
+      "title": "【Minecraft】ホロ鉄千にむけサバイバル思い出し1時間【水宮枢／ホロライブ】",
+      "published": "2026-12-30T11:16:48+00:00",
+      "type": "stream",
+      "duration": 4323,
+      "status": "past",
+      "scheduledStart": "2026-12-30T10:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-30T10:00:27.000Z"
+    },
     {
       "id": "qpm_5yqP6og",
       "title": "【雑談／freetalk】2027の目標決めるよ〜❕💙【水宮枢／ホロライブ】",
@@ -46,20 +57,10 @@
       "published": "2026-12-29T19:31:37.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-30T12:00:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "1IrQehBmQZI",
-      "title": "【Minecraft】ホロ鉄千にむけサバイバル思い出し1時間【水宮枢／ホロライブ】",
-      "published": "2026-12-29T19:28:28.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2026-12-30T10:00:00.000Z",
+      "scheduledStart": "2026-12-30T12:00:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2026-12-30T10:00:27.000Z"
+      "actualStart": "2026-12-30T12:01:29.000Z"
     },
     {
       "id": "E5OsRfrNv74",
