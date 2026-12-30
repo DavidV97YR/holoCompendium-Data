@@ -1,7 +1,7 @@
 {
   "channelId": "UCSjQDxud2HkAO2DVD3lwxmw",
   "channelName": "Hyakuto Kyoko",
-  "lastUpdated": "2026-12-28T05:02:11.033Z",
+  "lastUpdated": "2026-12-30T11:05:45.485Z",
   "streams": {
     "BXeDsOkUwPc": 0,
     "Kw79D2tXn8U": 0,
@@ -1341,6 +1341,13 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "vzaTGNEhTAU": {
+      "member": 4,
+      "milestone": 15,
+      "gift": 6,
+      "recv": 35,
+      "sent": 45
     }
   }
 }

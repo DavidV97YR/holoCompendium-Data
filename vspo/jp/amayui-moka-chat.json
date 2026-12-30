@@ -1,7 +1,7 @@
 {
   "channelId": "UC8vKBjGY2HVfbW9GAmgikWw",
   "channelName": "Amayui Moka",
-  "lastUpdated": "2026-12-25T15:08:49.470Z",
+  "lastUpdated": "2026-12-30T11:06:52.641Z",
   "streams": {
     "j5nhdK7f-Y4": {
       "cur": {
@@ -4625,6 +4625,19 @@
       "sc": 85,
       "sticker": 3,
       "member": 1
+    },
+    "G0TkXR1N7po": {
+      "cur": {
+        "¥": 29616,
+        "HK$": 50,
+        "NT$": 75
+      },
+      "sc": 38,
+      "sticker": 1,
+      "member": 1,
+      "gift": 2,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
