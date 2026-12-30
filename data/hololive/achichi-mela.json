@@ -8,18 +8,29 @@
     "bannerUrl": "https://yt3.googleusercontent.com/nEcq8iu62Snzvbyt7Stzz3ZeNDIGcEok5Fe8sCu1ybiUfjWsSLwOW3QfyB9hSs2biUdYMHr6=s0",
     "subscriberCount": 444000
   },
-  "lastUpdated": "2026-12-30T06:13:07.255Z",
+  "lastUpdated": "2026-12-30T06:22:04.652Z",
   "videoCount": 147,
   "videos": [
     {
       "id": "bOU1ay_xOKg",
-      "title": "【ホロ鉄千】Minecraftで鉄を1000個掘るのじゃ!!!【熱千めら/ホロライブ】",
+      "title": "【ホロ鉄千】Minecraftで鉄を1000個掘るのじゃ！！！【熱千めら/ホロライブ】",
       "published": "2026-12-30T03:03:52.000Z",
       "type": "stream",
       "duration": 0,
       "status": "upcoming",
       "scheduledStart": "2026-12-30T12:00:00.000Z",
       "typedBy": "innertube"
+    },
+    {
+      "id": "g5x_WqFM_DI",
+      "title": "【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】",
+      "published": "2026-12-29T23:21:18Z",
+      "type": "stream",
+      "duration": 4671,
+      "status": "past",
+      "scheduledStart": "2026-12-29T22:00:00.000Z",
+      "actualStart": "2026-12-29T21:59:30.000Z",
+      "typedBy": "data-api"
     },
     {
       "id": "8UPlD9NHtQk",
@@ -311,17 +322,6 @@
       "scheduledStart": "2026-12-09T10:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-09T09:58:24.000Z"
-    },
-    {
-      "id": "g5x_WqFM_DI",
-      "title": "【のじゃEnglish】2026年お面納めなのじゃ【ホロライブ/熱千めら】",
-      "published": "2026-12-09T07:21:52.000Z",
-      "type": "stream",
-      "duration": 4654,
-      "status": "past",
-      "scheduledStart": "2026-12-29T22:00:00.000Z",
-      "actualStart": "2026-12-29T21:59:30.000Z",
-      "typedBy": "data-api"
     },
     {
       "id": "rEy8Rio6QmA",
