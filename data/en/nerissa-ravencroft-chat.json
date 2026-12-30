@@ -1,7 +1,7 @@
 {
   "channelId": "UC_sFNM0z0MWm9A6WlKPuMMg",
   "channelName": "Nerissa Ravencroft",
-  "lastUpdated": "2026-12-27T05:03:03.254Z",
+  "lastUpdated": "2026-12-30T03:02:11.248Z",
   "streams": {
     "jAF7sZz4Y1E": {
       "cur": {
@@ -9590,6 +9590,24 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "S92iuTTukGM": {
+      "cur": {
+        "¥": 2020,
+        "$": 274.97,
+        "NT$": 330,
+        "£": 10,
+        "CA$": 15,
+        "A$": 32.99,
+        "€": 15,
+        "PEN": 10
+      },
+      "sc": 39,
+      "member": 6,
+      "milestone": 35,
+      "gift": 2,
+      "recv": 2,
+      "sent": 2
     }
   }
 }
