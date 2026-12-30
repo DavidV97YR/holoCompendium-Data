@@ -1,7 +1,7 @@
 {
   "channelId": "UCW5uhrG1eCBYditmhL0Ykjw",
   "channelName": "Elizabeth Rose Bloodflame",
-  "lastUpdated": "2026-12-29T12:02:23.322Z",
+  "lastUpdated": "2026-12-30T01:02:04.752Z",
   "streams": {
     "SlcmjzBIkDM": {
       "cur": {
@@ -4084,6 +4084,24 @@
     "OvyHOzTbpDw": {
       "e": "noreplay",
       "n": 33
+    },
+    "R19rLpQUwlw": {
+      "cur": {
+        "₱": 125,
+        "€": 1.49,
+        "HUF": 245,
+        "ARS": 200,
+        "$": 25,
+        "£": 1.49,
+        "SGD": 1.49
+      },
+      "sc": 3,
+      "sticker": 5,
+      "member": 4,
+      "milestone": 16,
+      "gift": 2,
+      "recv": 2,
+      "sent": 2
     }
   }
 }
