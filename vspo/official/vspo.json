@@ -8,16 +8,27 @@
     "bannerUrl": "https://yt3.googleusercontent.com/ayA-VOTEsSMwT0mEi3S1ygOGtyuGcCtsOlAVdUw8fms0x2fQjEtofSZTsiliRd2z_qmvXUHzvA=s0",
     "subscriberCount": 420000
   },
-  "lastUpdated": "2026-12-31T10:17:16.746Z",
+  "lastUpdated": "2026-12-31T12:16:14.955Z",
   "videoCount": 183,
   "videos": [
+    {
+      "id": "5Ds9jjp4i1A",
+      "title": "【#ぶいすぽ年末カウントダウン2026】会場定点カメラ配信",
+      "published": "2026-12-31T11:28:56+00:00",
+      "type": "stream",
+      "duration": 39948,
+      "status": "past",
+      "scheduledStart": "2026-12-31T00:00:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-31T00:00:12.000Z"
+    },
     {
       "id": "Ej6CwVv4OAo",
       "title": "【#ぶいすぽお焚き上げ2026】2026年総決算！ぶいすぽお焚き上げ ～マシュマロも焼くよ～【#ぶいすぽ年末カウントダウン2026】",
       "published": "2026-12-31T10:15:09+00:00",
       "type": "video",
-      "duration": 0,
-      "status": "live",
+      "duration": 2585,
+      "status": "past",
       "scheduledStart": "2026-12-31T10:15:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-31T10:15:09.000Z"
@@ -42,17 +53,6 @@
       "status": "upcoming",
       "scheduledStart": "2026-12-31T13:20:00.000Z",
       "typedBy": "innertube"
-    },
-    {
-      "id": "5Ds9jjp4i1A",
-      "title": "【#ぶいすぽ年末カウントダウン2026】会場定点カメラ配信",
-      "published": "2026-12-24T06:22:07.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2026-12-31T00:00:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-31T00:00:12.000Z"
     },
     {
       "id": "RiPYuz80gk0",

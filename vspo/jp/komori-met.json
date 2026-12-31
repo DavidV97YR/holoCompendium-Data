@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/dhY9Tmg0hhqdsU1GAETSnb0zFIeISS4AOuwsjJwO6YSWhq85tYbTj6cV79u-1UT_u29d_GHT9g=s0",
     "subscriberCount": 850000
   },
-  "lastUpdated": "2026-12-31T11:02:16.605Z",
+  "lastUpdated": "2026-12-31T12:13:46.101Z",
   "videoCount": 1872,
   "videos": [
     {
@@ -26,10 +26,11 @@
       "title": "ことしもおわる",
       "published": "2026-12-31T10:05:10.000Z",
       "type": "member",
-      "duration": 0,
-      "status": "live",
+      "duration": 5737,
+      "status": "past",
       "actualStart": "2026-12-31T10:11:30.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "scheduledStart": "2026-12-31T10:05:00.000Z"
     },
     {
       "id": "rkGT2chEKEc",
