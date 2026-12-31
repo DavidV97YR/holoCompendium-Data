@@ -80,9 +80,9 @@
       "gen": "VSPO! JP",
       "handle": "sena_asumi",
       "avatar": "https://pbs.twimg.com/profile_images/2086259513313869824/4LONmKHY_400x400.jpg",
-      "n": 6080,
+      "n": 6082,
       "oldest": "2020-07-16T12:00:00.256Z",
-      "newest": "2026-12-30T23:07:32.572Z"
+      "newest": "2026-12-31T08:18:32.928Z"
     },
     "hinano_tachiba7": {
       "name": "Tachibana Hinano",
@@ -296,9 +296,9 @@
       "gen": "VSPO! JP",
       "handle": "chise_tatsumaki",
       "avatar": "https://pbs.twimg.com/profile_images/2010239073391390722/2BynM-o8_400x400.jpg",
-      "n": 1008,
+      "n": 1010,
       "oldest": "2026-01-11T08:59:13.438Z",
-      "newest": "2026-12-30T15:41:57.532Z"
+      "newest": "2026-12-31T08:35:43.147Z"
     },
     "remiaaotsuki": {
       "name": "Remia Aotsuki",
@@ -380,16 +380,16 @@
       "gen": "VSPO! EN",
       "handle": "junoumezono",
       "avatar": "https://pbs.twimg.com/profile_images/2038076722357403649/je02TC8F_400x400.jpg",
-      "n": 790,
+      "n": 791,
       "oldest": "2026-03-27T01:00:00.218Z",
-      "newest": "2026-12-31T03:45:00.218Z"
+      "newest": "2026-12-31T08:18:17.044Z"
     }
   },
   "missing": [],
   "months": [
     [
       "2026-12",
-      2450
+      2455
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188444
+  "total": 188449
 }
