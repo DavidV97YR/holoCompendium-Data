@@ -1,7 +1,7 @@
 {
   "channelId": "UCs9_O1tRPMQTHQ-N_L6FU2g",
   "channelName": "Takane Lui",
-  "lastUpdated": "2026-12-29T09:03:43.943Z",
+  "lastUpdated": "2026-12-31T07:03:20.511Z",
   "streams": {
     "zY4xF3Q3i9E": 0,
     "U0JrgWxheSo": 0,
@@ -18379,6 +18379,15 @@
       "gift": 2,
       "recv": 2,
       "sent": 2
+    },
+    "1UPK2KlCi70": {
+      "cur": {
+        "NT$": 75,
+        "¥": 500
+      },
+      "sc": 2,
+      "member": 3,
+      "milestone": 3
     }
   }
 }
