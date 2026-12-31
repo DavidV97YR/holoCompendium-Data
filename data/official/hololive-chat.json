@@ -1,7 +1,7 @@
 {
   "channelId": "UCJFZiqLMntJufDCHc6bQixg",
   "channelName": "hololive",
-  "lastUpdated": "2026-12-31T11:01:51.139Z",
+  "lastUpdated": "2026-12-31T17:06:54.028Z",
   "streams": {
     "ll4X00r44UU": {
       "cur": {
@@ -63,6 +63,10 @@
       "sent": 185
     },
     "ypJBDDlh6AM": 0,
-    "JMOxvo-cZr0": 0
+    "JMOxvo-cZr0": 0,
+    "WrdbAriAPps": {
+      "e": "noreplay",
+      "n": 1
+    }
   }
 }
