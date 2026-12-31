@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/zKD5BdupX59MQphlisd2ZswiBeuoC5TfcnW92BN--hjkJ2VlpzJJiw0nrZr1PMXKgcNEHLQVWJs=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-31T15:01:58.830Z",
+  "lastUpdated": "2026-12-31T16:05:48.281Z",
   "videoCount": 3693,
   "videos": [
     {
@@ -47,17 +47,18 @@
       "published": "2026-12-31T02:43:41.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-31T16:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2026-12-31T16:00:31.000Z"
     },
     {
       "id": "9h1tBRC2sCY",
       "title": "【2026▷2027年越し】一緒に年越し🎍今年の目標振り返り＆来年の目標決め＆ #holocountdown2026 ミラー配信も📺【博衣こより/ホロライブ】",
       "published": "2026-12-30T17:20:44.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 8585,
+      "status": "past",
       "scheduledStart": "2026-12-31T13:20:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-31T13:22:49.000Z"
