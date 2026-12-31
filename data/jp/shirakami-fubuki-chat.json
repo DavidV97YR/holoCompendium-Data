@@ -1,7 +1,7 @@
 {
   "channelId": "UCdn5BQ06XqgXoAxIhbqw5Rg",
   "channelName": "Shirakami Fubuki",
-  "lastUpdated": "2026-12-31T15:08:36.559Z",
+  "lastUpdated": "2026-12-31T16:04:01.884Z",
   "streams": {
     "hvlAlhDS9SQ": {
       "member": 1
@@ -33778,8 +33778,11 @@
       "sent": 7
     },
     "L67RXEGsRnw": {
-      "e": "noreplay",
-      "n": 1
+      "member": 7,
+      "milestone": 50,
+      "gift": 3,
+      "recv": 22,
+      "sent": 22
     }
   }
 }
