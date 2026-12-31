@@ -1,7 +1,7 @@
 {
   "channelId": "UCL9hJsdk9eQa0IlWbFB2oRg",
   "channelName": "Choya Hanabi",
-  "lastUpdated": "2026-12-28T07:03:31.337Z",
+  "lastUpdated": "2026-12-31T03:10:25.456Z",
   "streams": {
     "6Msg_fkjYJ0": {
       "cur": {
@@ -6489,6 +6489,18 @@
         "¥": 4751
       },
       "sc": 11
+    },
+    "mWKcNmZOvyU": {
+      "cur": {
+        "¥": 43407,
+        "CA$": 2,
+        "₩": 2000
+      },
+      "sc": 59,
+      "member": 3,
+      "gift": 1,
+      "recv": 10,
+      "sent": 10
     }
   }
 }
