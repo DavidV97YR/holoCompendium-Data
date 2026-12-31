@@ -1,7 +1,7 @@
 {
   "channelId": "UChgTyjG-pdNvxxhdsXfHQ5Q",
   "channelName": "Pavolia Reine",
-  "lastUpdated": "2026-12-31T20:02:05.171Z",
+  "lastUpdated": "2026-12-31T21:02:20.340Z",
   "streams": {
     "ZlnsUgMrOIc": {
       "milestone": 1
@@ -23952,8 +23952,22 @@
       "sent": 11
     },
     "fqXDtxtbVC8": {
-      "e": "noreplay",
-      "n": 2
+      "cur": {
+        "¥": 1500,
+        "$": 74.99,
+        "£": 10,
+        "HK$": 25,
+        "MYR": 30,
+        "€": 5,
+        "PLN": 25,
+        "CRC": 5000
+      },
+      "sc": 15,
+      "member": 1,
+      "milestone": 9,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
