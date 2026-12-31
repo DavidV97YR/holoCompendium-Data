@@ -176,9 +176,9 @@
       "gen": "VSPO! JP",
       "handle": "tsuna_nekota",
       "avatar": "https://pbs.twimg.com/profile_images/2111462360598900737/r805VwyL_400x400.jpg",
-      "n": 8304,
+      "n": 8305,
       "oldest": "2022-06-21T09:00:03.301Z",
-      "newest": "2026-12-31T03:27:37.143Z"
+      "newest": "2026-12-31T08:52:30.243Z"
     },
     "ramune_shirana3": {
       "name": "Shiranami Ramune",
@@ -272,9 +272,9 @@
       "gen": "VSPO! JP",
       "handle": "Amayui_Moka",
       "avatar": "https://pbs.twimg.com/profile_images/1851908799499767813/WO_pmLid_400x400.jpg",
-      "n": 2197,
+      "n": 2198,
       "oldest": "2024-10-31T09:04:39.505Z",
-      "newest": "2026-12-31T05:03:03.920Z"
+      "newest": "2026-12-31T08:59:20.394Z"
     },
     "saine_ginjo": {
       "name": "Ginjo Saine",
@@ -368,9 +368,9 @@
       "gen": "VSPO! EN",
       "handle": "erissuzukami",
       "avatar": "https://pbs.twimg.com/profile_images/2130005920172404736/BLDPsTkj_400x400.jpg",
-      "n": 1211,
+      "n": 1212,
       "oldest": "2025-11-14T02:00:13.773Z",
-      "newest": "2026-12-30T09:25:47.597Z"
+      "newest": "2026-12-31T09:02:41.550Z"
     },
     "junoumezono": {
       "name": "Juno Umezono",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      2455
+      2458
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188449
+  "total": 188452
 }
