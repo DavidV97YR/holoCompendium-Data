@@ -152,9 +152,9 @@
       "gen": "VSPO! JP",
       "handle": "Ema_Aizawa",
       "avatar": "https://pbs.twimg.com/profile_images/2008150120018415617/hl-RM_7S_400x400.jpg",
-      "n": 9786,
+      "n": 9788,
       "oldest": "2021-09-14T10:00:04.801Z",
-      "newest": "2026-12-31T10:29:00.711Z"
+      "newest": "2026-12-31T12:23:22.160Z"
     },
     "runa_shinomiya": {
       "name": "Shinomiya Runa",
@@ -188,9 +188,9 @@
       "gen": "VSPO! JP",
       "handle": "Ramune_Shirana3",
       "avatar": "https://pbs.twimg.com/profile_images/1924698687097470978/OO-oOylq_400x400.jpg",
-      "n": 4997,
+      "n": 4998,
       "oldest": "2022-08-22T09:02:48.622Z",
-      "newest": "2026-12-30T16:33:59.565Z"
+      "newest": "2026-12-31T12:13:49.154Z"
     },
     "met_komori": {
       "name": "Komori Met",
@@ -284,9 +284,9 @@
       "gen": "VSPO! JP",
       "handle": "saine_ginjo",
       "avatar": "https://pbs.twimg.com/profile_images/2059604005437972480/tAF1EGZU_400x400.jpg",
-      "n": 816,
+      "n": 817,
       "oldest": "2026-01-11T08:59:15.159Z",
-      "newest": "2026-12-30T17:44:51.637Z"
+      "newest": "2026-12-31T12:03:42.834Z"
     },
     "chise_tatsumaki": {
       "name": "Tatsumaki Chise",
@@ -344,9 +344,9 @@
       "gen": "VSPO! EN",
       "handle": "narinmikure",
       "avatar": "https://pbs.twimg.com/profile_images/1949477706116247553/LnJIJ4qR_400x400.jpg",
-      "n": 1236,
+      "n": 1237,
       "oldest": "2024-08-22T01:00:00.240Z",
-      "newest": "2026-12-31T06:19:37.614Z"
+      "newest": "2026-12-31T12:26:00.253Z"
     },
     "rikosolari": {
       "name": "Riko Solari",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      2479
+      2484
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188473
+  "total": 188478
 }
