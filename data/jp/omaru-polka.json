@@ -8,18 +8,19 @@
     "bannerUrl": "https://yt3.googleusercontent.com/EP1u-nLVWBd7baERapt2e_-iI4YVl1wCukSEmw0FP2CJFompE-7TtSlxG0uKk2oT5Kn8l54g1w=s0",
     "subscriberCount": 1380000
   },
-  "lastUpdated": "2026-12-31T08:33:08.262Z",
+  "lastUpdated": "2026-12-31T10:05:47.643Z",
   "videoCount": 2594,
   "videos": [
     {
       "id": "LhWHckD2mgo",
       "title": "【永久保存版】ポルカの伝説総集編～2026～",
-      "published": "2026-12-31T03:06:45.000Z",
+      "published": "2026-12-31T10:00:07+00:00",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2026-12-31T10:00:00.000Z",
-      "typedBy": "data-api"
+      "typedBy": "data-api",
+      "actualStart": "2026-12-31T10:00:07.000Z"
     },
     {
       "id": "l8Y185n1SEI",
