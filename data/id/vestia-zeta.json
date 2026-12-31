@@ -6,9 +6,9 @@
     "slug": "vestia-zeta",
     "avatarUrl": "https://yt3.ggpht.com/0pxwGbJZbeMVkF9wGW4FNE2vJERPo0zUkzSEFWj6IHio-uiLWMSJKdjhkqwRkWwDHNu0dXiynw",
     "bannerUrl": "https://yt3.googleusercontent.com/CC8vsiTQUF_14W3YShXYHudJZJSUMgmsn46RBO5Yj2W_vMYvv0Aa5XqbdRFGag6nq5QvmnCZsKE=s0",
-    "subscriberCount": 1060000
+    "subscriberCount": 1070000
   },
-  "lastUpdated": "2026-12-31T06:32:30.017Z",
+  "lastUpdated": "2026-12-31T14:07:02.528Z",
   "videoCount": 1123,
   "videos": [
     {
@@ -68,9 +68,10 @@
       "published": "2026-12-30T06:39:13.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-31T13:00:00.000Z",
-      "typedBy": "innertube"
+      "status": "live",
+      "scheduledStart": "2026-12-31T13:05:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-31T13:04:16.000Z"
     },
     {
       "id": "4t92Z3RKD4A",
