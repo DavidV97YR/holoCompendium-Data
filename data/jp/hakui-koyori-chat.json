@@ -1,7 +1,7 @@
 {
   "channelId": "UC6eWCld0KwmyHFbAqK3V-Rw",
   "channelName": "Hakui Koyori",
-  "lastUpdated": "2026-12-31T21:02:29.984Z",
+  "lastUpdated": "2026-12-31T22:02:03.319Z",
   "streams": {
     "vnTSdJSAWrg": {
       "cur": {
@@ -34321,8 +34321,8 @@
       "sent": 43
     },
     "9h1tBRC2sCY": {
-      "e": "noreplay",
-      "n": 5
+      "e": "http403",
+      "n": 6
     }
   }
 }
