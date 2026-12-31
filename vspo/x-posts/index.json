@@ -92,9 +92,9 @@
       "gen": "VSPO! JP",
       "handle": "hinano_tachiba7",
       "avatar": "https://pbs.twimg.com/profile_images/1941584710591000576/-QPqvSMd_400x400.jpg",
-      "n": 10694,
+      "n": 10695,
       "oldest": "2020-08-11T11:00:59.287Z",
-      "newest": "2026-12-31T15:11:47.401Z"
+      "newest": "2026-12-31T15:52:11.322Z"
     },
     "lisa_hanabusa": {
       "name": "Hanabusa Lisa",
@@ -104,9 +104,9 @@
       "gen": "VSPO! JP",
       "handle": "Lisa_hanabusa",
       "avatar": "https://pbs.twimg.com/profile_images/1874097043301699584/zi7RmmP3_400x400.jpg",
-      "n": 9504,
+      "n": 9505,
       "oldest": "2020-08-11T11:09:49.198Z",
-      "newest": "2026-12-31T14:51:10.975Z"
+      "newest": "2026-12-31T15:48:53.058Z"
     },
     "ren_kisaragi__": {
       "name": "Kisaragi Ren",
@@ -200,9 +200,9 @@
       "gen": "VSPO! JP",
       "handle": "Met_Komori",
       "avatar": "https://pbs.twimg.com/profile_images/1868231900919369728/SRXuyYfq_400x400.jpg",
-      "n": 11068,
+      "n": 11070,
       "oldest": "2020-05-23T09:00:09.710Z",
-      "newest": "2026-12-31T15:06:27.452Z"
+      "newest": "2026-12-31T16:00:20.239Z"
     },
     "akarindaooo": {
       "name": "Yumeno Akari",
@@ -212,9 +212,9 @@
       "gen": "VSPO! JP",
       "handle": "AKARINdaooo",
       "avatar": "https://pbs.twimg.com/profile_images/1804138636423892995/8e6VfxvB_400x400.jpg",
-      "n": 5941,
+      "n": 5942,
       "oldest": "2020-09-18T02:02:00.337Z",
-      "newest": "2026-12-31T01:08:50.786Z"
+      "newest": "2026-12-31T15:46:42.062Z"
     },
     "kuromu_yano": {
       "name": "Yano Kuromu",
@@ -224,9 +224,9 @@
       "gen": "VSPO! JP",
       "handle": "kuromu_yano",
       "avatar": "https://pbs.twimg.com/profile_images/2125113325508063233/pyOwMHQz_400x400.jpg",
-      "n": 4204,
+      "n": 4205,
       "oldest": "2023-12-06T12:04:06.561Z",
-      "newest": "2026-12-30T16:53:11.037Z"
+      "newest": "2026-12-31T15:56:00.562Z"
     },
     "kokage_tsumugi": {
       "name": "Tsumugi Kokage",
@@ -368,9 +368,9 @@
       "gen": "VSPO! EN",
       "handle": "erissuzukami",
       "avatar": "https://pbs.twimg.com/profile_images/2130005920172404736/BLDPsTkj_400x400.jpg",
-      "n": 1224,
+      "n": 1225,
       "oldest": "2025-11-14T02:00:13.773Z",
-      "newest": "2026-12-31T15:27:23.789Z"
+      "newest": "2026-12-31T16:00:49.871Z"
     },
     "junoumezono": {
       "name": "Juno Umezono",
@@ -389,7 +389,7 @@
   "months": [
     [
       "2026-12",
-      2533
+      2540
     ],
     [
       "2026-11",
@@ -788,5 +788,5 @@
       83
     ]
   ],
-  "total": 188527
+  "total": 188534
 }
