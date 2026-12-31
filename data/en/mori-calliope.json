@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/DGxFo_MRkSKiKwcveoBXlo3UHNMwiHySQ9JKrG3vTIk60nusxwmiUhhfDjs8_TDOWGcApd8iJQ=s0",
     "subscriberCount": 2670000
   },
-  "lastUpdated": "2026-12-31T02:08:04.603Z",
+  "lastUpdated": "2026-12-31T04:08:06.412Z",
   "videoCount": 2044,
   "videos": [
     {
@@ -38,17 +38,18 @@
       "published": "2026-12-30T01:52:39.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2026-12-31T03:00:00.000Z",
-      "typedBy": "innertube"
+      "status": "live",
+      "scheduledStart": "2026-12-31T03:05:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-31T03:07:29.000Z"
     },
     {
       "id": "VrqmrtgeYQ8",
       "title": "【member's only】DECEMBER CONCERT! new mic, who is this? #calliolive",
       "published": "2026-12-30T01:46:48.000Z",
       "type": "stream",
-      "duration": 0,
-      "status": "live",
+      "duration": 9712,
+      "status": "past",
       "scheduledStart": "2026-12-31T00:00:00.000Z",
       "typedBy": "innertube",
       "actualStart": "2026-12-31T00:02:27.000Z"
