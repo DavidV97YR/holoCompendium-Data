@@ -8,28 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/t-qfe1FvO8_VCsEYqzGSGeaRid25fJ3A0_PQ8pBQ7pvMkZDF3g8cH2PYrQgOsZwvLWdRxXnT6A=s0",
     "subscriberCount": 809000
   },
-  "lastUpdated": "2027-01-01T13:31:42.062Z",
+  "lastUpdated": "2027-01-01T14:06:26.756Z",
   "videoCount": 1350,
   "videos": [
+    {
+      "id": "LzU0AHdf7vU",
+      "title": "【Happy New Year 2027】First Stream of 2027~ 新年あけましておめでとうございます！【hololive holoro | Anya】",
+      "published": "2027-01-01T13:28:58+00:00",
+      "type": "stream",
+      "duration": 5662,
+      "status": "past",
+      "scheduledStart": "2027-01-01T11:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2027-01-01T11:31:02.000Z"
+    },
     {
       "id": "az_vL8VCvtg",
       "title": "【hololive Dreams | #ホロドリ #holodori】hololive Dreaming! With Kobocil【hololive holoro | Anya】",
       "published": "2027-01-01T13:14:56.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "LzU0AHdf7vU",
-      "title": "【Happy New Year 2027】First Stream of 2027~ 新年あけましておめでとうございます！【hololive holoro | Anya】",
-      "published": "2027-01-01T08:00:36.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2027-01-01T11:30:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2027-01-01T11:31:02.000Z"
+      "scheduledStart": "2027-01-01T13:30:00.000Z",
+      "actualStart": "2027-01-01T13:33:59.000Z"
     },
     {
       "id": "5M0KyDolf8g",

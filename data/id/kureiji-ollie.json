@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/RrSQcWKgnUWc6d5er-RJTZv_6I6PD8635RYKnkUyMJDio7pnAVN1HlS20SYzWCHoO26z7Q_6dg=s0",
     "subscriberCount": 1420000
   },
-  "lastUpdated": "2027-01-01T12:06:19.651Z",
+  "lastUpdated": "2027-01-01T14:06:16.185Z",
   "videoCount": 1872,
   "videos": [
+    {
+      "id": "SRSJBKhVfW8",
+      "title": "【hololive Dreams】 THEY'RE GIVING AWAY MORE 5 STARS AND GEMS?!?! #holodori #ホロドリ 【Kureiji Ollie】",
+      "published": "2027-01-01T14:05:17+00:00",
+      "type": "stream",
+      "duration": 6783,
+      "status": "past",
+      "scheduledStart": "2027-01-01T12:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2027-01-01T12:04:08.000Z"
+    },
     {
       "id": "656G8eihBYE",
       "title": "【WATCHALONG cont】 GOING BACK TO WHERE WE LEFT OFF!! LET'S WATCH HOLODORI STAGE!! 【Kureiji Ollie】",
@@ -21,17 +32,6 @@
       "scheduledStart": "2027-01-01T09:00:00.000Z",
       "actualStart": "2027-01-01T09:00:08.000Z",
       "typedBy": "data-api"
-    },
-    {
-      "id": "SRSJBKhVfW8",
-      "title": "【hololive Dreams】 THEY'RE GIVING AWAY MORE 5 STARS AND GEMS?!?! #holodori #ホロドリ 【Kureiji Ollie】",
-      "published": "2027-01-01T08:52:54.000Z",
-      "type": "stream",
-      "duration": 0,
-      "status": "live",
-      "scheduledStart": "2027-01-01T12:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2027-01-01T12:04:08.000Z"
     },
     {
       "id": "wbSkJRAIL78",

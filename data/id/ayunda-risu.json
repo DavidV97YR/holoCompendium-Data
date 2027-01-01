@@ -8,29 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/3DKF3nKOm2wZ4VmUNUS1zr69t104EtkbN-l-h2OLNGmB_kf_hW9bqilYVNeSmZR9HIn55W5K=s0",
     "subscriberCount": 1020000
   },
-  "lastUpdated": "2027-01-01T13:01:48.749Z",
+  "lastUpdated": "2027-01-01T14:05:51.083Z",
   "videoCount": 1804,
   "videos": [
+    {
+      "id": "AeuL5mdVxLk",
+      "title": "HAPPY NEW YEAR !!!!!! (freetalk)",
+      "published": "2027-01-01T12:41:03+00:00",
+      "type": "stream",
+      "duration": 4983,
+      "status": "past",
+      "scheduledStart": "2027-01-01T11:15:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2027-01-01T11:12:56.000Z"
+    },
     {
       "id": "6VvNeDF2JhQ",
       "title": "PRISUNERS NIGHT (partying_face emoji)",
       "published": "2027-01-01T12:40:46.000Z",
       "type": "member",
       "duration": 0,
-      "status": "upcoming",
-      "scheduledStart": "2027-01-01T13:30:00.000Z",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "AeuL5mdVxLk",
-      "title": "HAPPY NEW YEAR !!!!!! (freetalk)",
-      "published": "2027-01-01T10:52:40.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2027-01-01T11:15:00.000Z",
+      "scheduledStart": "2027-01-01T13:30:00.000Z",
       "typedBy": "innertube",
-      "actualStart": "2027-01-01T11:12:56.000Z"
+      "actualStart": "2027-01-01T13:25:22.000Z"
     },
     {
       "id": "hudPUnF2i8w",
