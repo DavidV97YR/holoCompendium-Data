@@ -1,7 +1,7 @@
 {
   "channelId": "UCQ0UDLQCjY0rmuxCDE38FGg",
   "channelName": "Natsuiro Matsuri",
-  "lastUpdated": "2027-01-01T15:08:18.717Z",
+  "lastUpdated": "2027-01-01T17:04:47.224Z",
   "streams": {
     "eBrln7M6Rdo": {
       "milestone": 1,
@@ -19389,6 +19389,16 @@
       "gift": 2,
       "recv": 21,
       "sent": 21
+    },
+    "VRqU2UUSnAk": {
+      "cur": {
+        "¥": 2347
+      },
+      "sc": 2,
+      "member": 2,
+      "gift": 2,
+      "recv": 15,
+      "sent": 15
     }
   }
 }
