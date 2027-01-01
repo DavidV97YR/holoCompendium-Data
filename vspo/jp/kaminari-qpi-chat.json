@@ -1,7 +1,7 @@
 {
   "channelId": "UCMp55EbT_ZlqiMS3lCj01BQ",
   "channelName": "Kaminari Qpi",
-  "lastUpdated": "2027-01-01T05:04:11.858Z",
+  "lastUpdated": "2027-01-01T09:07:30.641Z",
   "streams": {
     "h5gzZkssz-w": {
       "cur": {
@@ -8695,6 +8695,19 @@
       "gift": 1,
       "recv": 5,
       "sent": 5
+    },
+    "ehBKfA3OYO8": {
+      "cur": {
+        "¥": 213307,
+        "NT$": 1680,
+        "HK$": 175,
+        "MYR": 15
+      },
+      "sc": 71,
+      "member": 5,
+      "gift": 2,
+      "recv": 10,
+      "sent": 10
     }
   }
 }

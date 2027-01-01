@@ -1,7 +1,7 @@
 {
   "channelId": "UCKSpM183c85d5V2cW5qaUjA",
   "channelName": "Narin Mikure",
-  "lastUpdated": "2026-12-29T21:02:53.199Z",
+  "lastUpdated": "2027-01-01T09:07:15.636Z",
   "streams": {
     "0rNpj_axApY": {
       "cur": {
@@ -2205,6 +2205,19 @@
       "gift": 3,
       "recv": 3,
       "sent": 3
+    },
+    "gwPg5yXMlGU": {
+      "cur": {
+        "¥": 8481,
+        "NT$": 150,
+        "$": 64.81
+      },
+      "sc": 11,
+      "member": 1,
+      "milestone": 16,
+      "gift": 5,
+      "recv": 108,
+      "sent": 122
     }
   }
 }
