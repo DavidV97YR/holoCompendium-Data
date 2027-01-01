@@ -6,9 +6,9 @@
     "slug": "yumeno-akari",
     "avatarUrl": "https://yt3.ggpht.com/hW-Z9l93zqxXn56bdRyo4OgVHn9XIMq7T991dsmnwJ-LTWACf306bVYRb8GSbWEATM3UNhqklw",
     "bannerUrl": "https://yt3.googleusercontent.com/YMy6gBaLHuz-W3i2e1mSGbU5yYS1aQeBLg1BlEbR4XI134MUgmNIHaZ4DGyH9jktNCin5uN_Ays=s0",
-    "subscriberCount": 262000
+    "subscriberCount": 263000
   },
-  "lastUpdated": "2026-12-31T21:33:30.397Z",
+  "lastUpdated": "2027-01-01T02:13:11.787Z",
   "videoCount": 39,
   "videos": [
     {
@@ -27,9 +27,10 @@
       "published": "2026-12-30T08:53:32.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2027-01-01T01:00:00.000Z",
-      "typedBy": "innertube"
+      "typedBy": "innertube",
+      "actualStart": "2027-01-01T00:57:41.000Z"
     },
     {
       "id": "MktfmrO6idM",
