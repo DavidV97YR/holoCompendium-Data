@@ -8,9 +8,20 @@
     "bannerUrl": "https://yt3.googleusercontent.com/mBMQexEqBHnlUZvE0vq2sHLAW37Pp8pNIQ4rLZlFc6fzADoGMKiYrPqZ1gynW4gyvximE8dlWhY=s0",
     "subscriberCount": 2050000
   },
-  "lastUpdated": "2027-01-01T06:05:27.362Z",
+  "lastUpdated": "2027-01-01T08:03:09.195Z",
   "videoCount": 2308,
   "videos": [
+    {
+      "id": "K4L4FdNmMZ4",
+      "title": "【#生スバル】あけおめスバル！(お正月おはスバ)：FREE TALK【ホロライブ/大空スバル】",
+      "published": "2027-01-01T06:08:11+00:00",
+      "type": "stream",
+      "duration": 7254,
+      "status": "past",
+      "scheduledStart": "2027-01-01T04:00:00.000Z",
+      "typedBy": "data-api",
+      "actualStart": "2027-01-01T04:01:50.000Z"
+    },
     {
       "id": "s9A381JC2Zw",
       "title": "【#生スバル】ゆくホロくるホロ同時視聴会！！やるしゅばあああああああああああああああああああああああ！！！！！！【ホロライブ/大空スバル】",
@@ -31,17 +42,6 @@
       "status": "upcoming",
       "scheduledStart": "2027-01-01T12:00:00.000Z",
       "typedBy": "data-api"
-    },
-    {
-      "id": "K4L4FdNmMZ4",
-      "title": "【#生スバル】あけおめスバル！(お正月おはスバ)：FREE TALK【ホロライブ/大空スバル】",
-      "published": "2026-12-30T16:01:13.000Z",
-      "type": "stream",
-      "duration": 7254,
-      "status": "past",
-      "scheduledStart": "2027-01-01T04:00:00.000Z",
-      "typedBy": "data-api",
-      "actualStart": "2027-01-01T04:01:50.000Z"
     },
     {
       "id": "AO642IAiDb4",
