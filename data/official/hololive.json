@@ -8,7 +8,7 @@
     "bannerUrl": "https://yt3.googleusercontent.com/gs2-5Vp5zumGCtTT3u7Radu_YeBRGHpyMarzo-QKKrMSfFWq9v8bplpQzOr0wvb8lbsdm0FE-A=s0",
     "subscriberCount": 3010000
   },
-  "lastUpdated": "2027-01-01T02:02:28.453Z",
+  "lastUpdated": "2027-01-01T06:29:09.043Z",
   "videoCount": 2204,
   "videos": [
     {
@@ -19,6 +19,17 @@
       "duration": 53,
       "status": "past",
       "typedBy": "data-api"
+    },
+    {
+      "id": "1hEmuJOxNTI",
+      "title": "【年末超特番】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
+      "published": "2026-12-31T18:59:09Z",
+      "type": "stream",
+      "duration": 42007,
+      "status": "past",
+      "scheduledStart": "2026-12-31T06:30:00.000Z",
+      "typedBy": "innertube",
+      "actualStart": "2026-12-31T06:30:11.000Z"
     },
     {
       "id": "WrdbAriAPps",
@@ -502,17 +513,6 @@
       "duration": 16,
       "status": "past",
       "typedBy": "data-api"
-    },
-    {
-      "id": "1hEmuJOxNTI",
-      "title": "【年末超特番】ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027",
-      "published": "2026-11-16T06:59:34.000Z",
-      "type": "stream",
-      "duration": 42007,
-      "status": "past",
-      "scheduledStart": "2026-12-31T06:30:00.000Z",
-      "typedBy": "innertube",
-      "actualStart": "2026-12-31T06:30:11.000Z"
     },
     {
       "id": "iRm-KtiML_w",
