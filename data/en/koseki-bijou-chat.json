@@ -1,7 +1,7 @@
 {
   "channelId": "UC9p_lqQ0FEDz327Vgf5JwqA",
   "channelName": "Koseki Bijou",
-  "lastUpdated": "2027-01-01T12:01:49.713Z",
+  "lastUpdated": "2027-01-01T13:02:23.414Z",
   "streams": {
     "In43SMi0dPE": {
       "cur": {
@@ -16448,8 +16448,8 @@
       "sent": 31
     },
     "FlJsVXr-5hM": {
-      "e": "noreplay",
-      "n": 2
+      "e": "http403",
+      "n": 3
     }
   }
 }
