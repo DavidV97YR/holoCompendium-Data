@@ -1,7 +1,7 @@
 {
   "channelId": "UCCra1t-eIlO3ULyXQQMD9Xw",
   "channelName": "Remia Aotsuki",
-  "lastUpdated": "2027-01-01T02:02:17.562Z",
+  "lastUpdated": "2027-01-01T03:03:08.916Z",
   "streams": {
     "fg_msVOcBCU": {
       "cur": {
@@ -3557,8 +3557,8 @@
       "sc": 1
     },
     "4KLEuIwxf9E": {
-      "e": "noreplay",
-      "n": 8
+      "e": "http403",
+      "n": 9
     }
   }
 }
