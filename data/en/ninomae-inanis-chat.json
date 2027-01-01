@@ -1,7 +1,7 @@
 {
   "channelId": "UCMwGHR0BTZuLsmjY_NT5Pwg",
   "channelName": "Ninomae Ina'nis",
-  "lastUpdated": "2027-01-01T03:02:21.374Z",
+  "lastUpdated": "2027-01-01T04:02:15.172Z",
   "streams": {
     "RpX4HlK70jk": {
       "cur": {
@@ -16571,8 +16571,25 @@
       "milestone": 16
     },
     "UV1b61eIbxY": {
-      "e": "http403",
-      "n": 1
+      "cur": {
+        "€": 105,
+        "$": 164.99,
+        "A$": 5,
+        "MX$": 200,
+        "£": 10,
+        "NT$": 1420,
+        "CA$": 15,
+        "ARS": 6500,
+        "SEK": 20,
+        "HK$": 578,
+        "¥": 12800
+      },
+      "sc": 37,
+      "member": 11,
+      "milestone": 208,
+      "gift": 4,
+      "recv": 39,
+      "sent": 40
     }
   }
 }
