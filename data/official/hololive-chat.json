@@ -1,7 +1,7 @@
 {
   "channelId": "UCJFZiqLMntJufDCHc6bQixg",
   "channelName": "hololive",
-  "lastUpdated": "2027-01-01T07:20:24.694Z",
+  "lastUpdated": "2027-01-01T19:14:52.650Z",
   "streams": {
     "ll4X00r44UU": {
       "cur": {
@@ -72,6 +72,13 @@
       "gift": 30,
       "recv": 315,
       "sent": 305
+    },
+    "8LIivYJT5X4": {
+      "cur": {
+        "¥": 2400
+      },
+      "sc": 4,
+      "member": 1
     }
   }
 }
