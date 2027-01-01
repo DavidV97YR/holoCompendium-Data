@@ -1,7 +1,7 @@
 {
   "channelId": "UCt9H_RpQzhxzlyBxFqrdHqA",
   "channelName": "Fuwawa Abyssgard",
-  "lastUpdated": "2027-01-01T14:02:31.155Z",
+  "lastUpdated": "2027-01-01T15:05:59.912Z",
   "streams": {
     "_emS73CGqYc": {
       "cur": {
@@ -14954,8 +14954,30 @@
       "n": 2
     },
     "Y9LH4PetTx0": {
-      "e": "http403",
-      "n": 2
+      "cur": {
+        "£": 155,
+        "¥": 148320,
+        "SGD": 150,
+        "CA$": 70,
+        "$": 2134.77,
+        "MX$": 20,
+        "HK$": 178,
+        "CLP": 1000,
+        "A$": 124,
+        "MYR": 15,
+        "NT$": 1085,
+        "ARS": 1300,
+        "€": 111.99,
+        "IDR": 1000000,
+        "₩": 25000,
+        "₹": 100
+      },
+      "sc": 116,
+      "member": 31,
+      "milestone": 141,
+      "gift": 11,
+      "recv": 146,
+      "sent": 147
     }
   }
 }

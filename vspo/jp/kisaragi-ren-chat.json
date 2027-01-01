@@ -1,7 +1,7 @@
 {
   "channelId": "UCGWa1dMU_sDCaRQjdabsVgg",
   "channelName": "Kisaragi Ren",
-  "lastUpdated": "2027-01-01T14:03:54.865Z",
+  "lastUpdated": "2027-01-01T15:12:49.275Z",
   "streams": {
     "4_XQSiWrv5w": {
       "cur": {
@@ -4217,8 +4217,17 @@
       "milestone": 8
     },
     "61Dthfdsjoo": {
-      "e": "http403",
-      "n": 2
+      "cur": {
+        "¥": 141839,
+        "₩": 10000
+      },
+      "sc": 63,
+      "sticker": 1,
+      "member": 9,
+      "milestone": 19,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }

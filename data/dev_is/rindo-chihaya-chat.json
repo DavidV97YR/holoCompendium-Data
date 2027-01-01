@@ -1,7 +1,7 @@
 {
   "channelId": "UCKMWFR6lAstLa7Vbf5dH7ig",
   "channelName": "Rindo Chihaya",
-  "lastUpdated": "2027-01-01T05:02:40.022Z",
+  "lastUpdated": "2027-01-01T15:04:36.532Z",
   "streams": {
     "7qXkC06yDpw": 0,
     "B3oFOpzvocY": {
@@ -6776,6 +6776,10 @@
       "gift": 5,
       "recv": 66,
       "sent": 66
+    },
+    "uajO1oVjw4Q": {
+      "e": "noreplay",
+      "n": 1
     }
   }
 }

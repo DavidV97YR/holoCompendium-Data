@@ -1,7 +1,7 @@
 {
   "channelId": "UCOyYb1c43VlX9rc_lT6NKQw",
   "channelName": "Ayunda Risu",
-  "lastUpdated": "2027-01-01T14:02:49.267Z",
+  "lastUpdated": "2027-01-01T15:07:33.728Z",
   "streams": {
     "qlYLSPbryjg": {
       "cur": {
@@ -17132,8 +17132,30 @@
       "sent": 5
     },
     "hudPUnF2i8w": {
-      "e": "http403",
-      "n": 2
+      "cur": {
+        "IDR": 125000,
+        "¥": 1200
+      },
+      "sc": 6,
+      "member": 1,
+      "milestone": 3,
+      "gift": 1,
+      "recv": 10,
+      "sent": 10
+    },
+    "AeuL5mdVxLk": {
+      "cur": {
+        "₩": 5000,
+        "¥": 9170,
+        "HK$": 50,
+        "IDR": 50000
+      },
+      "sc": 11,
+      "member": 5,
+      "milestone": 10,
+      "gift": 4,
+      "recv": 35,
+      "sent": 35
     }
   }
 }

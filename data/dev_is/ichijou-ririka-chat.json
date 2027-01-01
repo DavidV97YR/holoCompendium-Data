@@ -1,7 +1,7 @@
 {
   "channelId": "UCtyWhCj3AqKh2dXctLkDtng",
   "channelName": "Ichijou Ririka",
-  "lastUpdated": "2027-01-01T14:02:09.383Z",
+  "lastUpdated": "2027-01-01T15:02:45.704Z",
   "streams": {
     "F1PLQLDEyyM": {
       "cur": {
@@ -10358,8 +10358,22 @@
       "sent": 28
     },
     "Qd2Q_7eQqw0": {
-      "e": "http403",
-      "n": 2
+      "cur": {
+        "$": 30.27,
+        "¥": 449152,
+        "NT$": 1085,
+        "HK$": 600,
+        "₩": 80000,
+        "₱": 500,
+        "MYR": 30,
+        "MX$": 75
+      },
+      "sc": 181,
+      "sticker": 1,
+      "milestone": 14,
+      "gift": 7,
+      "recv": 27,
+      "sent": 27
     }
   }
 }
