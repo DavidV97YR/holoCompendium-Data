@@ -1,7 +1,7 @@
 {
   "channelId": "UCP0BspO_AMEe3aQqqpo89Dg",
   "channelName": "Moona Hoshinova",
-  "lastUpdated": "2026-12-31T21:02:15.211Z",
+  "lastUpdated": "2027-01-01T21:03:03.278Z",
   "streams": {
     "hR_U7-vMdiU": {
       "milestone": 1
@@ -13298,6 +13298,20 @@
       "sc": 10,
       "member": 4,
       "milestone": 15
+    },
+    "AT_IAZFQ-04": {
+      "cur": {
+        "₩": 10000,
+        "$": 7,
+        "CHF": 2,
+        "MYR": 30
+      },
+      "sc": 5,
+      "member": 2,
+      "milestone": 1,
+      "gift": 1,
+      "recv": 5,
+      "sent": 5
     }
   }
 }
