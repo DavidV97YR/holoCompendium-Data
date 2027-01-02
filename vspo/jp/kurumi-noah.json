@@ -8,28 +8,30 @@
     "bannerUrl": "https://yt3.googleusercontent.com/5eeeR5MicXGp-wrT04AutRX4kT3Sb1WVKmGBqCToXpj4frJSIdNXKKM75zBF0H2ivpTyEj79eQ=s0",
     "subscriberCount": 817000
   },
-  "lastUpdated": "2027-01-02T09:03:03.335Z",
+  "lastUpdated": "2027-01-02T10:11:34.521Z",
   "videoCount": 2896,
   "videos": [
+    {
+      "id": "5D7f91K3jkc",
+      "title": "【 APEX 】寝正月すぎ【 ぶいすぽっ！胡桃のあ 】",
+      "published": "2027-01-02T08:45:48+00:00",
+      "type": "stream",
+      "duration": 13243,
+      "status": "past",
+      "scheduledStart": "2027-01-02T05:00:00.000Z",
+      "actualStart": "2027-01-02T04:52:42.000Z",
+      "typedBy": "data-api"
+    },
     {
       "id": "Yi9-q2OtasM",
       "title": "【 BigWalk 】ぶいすぽのみんなといっぱい歩こう【 ぶいすぽっ！胡桃のあ 】",
       "published": "2027-01-02T08:34:00.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
-      "typedBy": "innertube"
-    },
-    {
-      "id": "5D7f91K3jkc",
-      "title": "【 APEX 】寝正月すぎ【 ぶいすぽっ！胡桃のあ 】",
-      "published": "2027-01-02T04:38:24.000Z",
-      "type": "stream",
-      "duration": 0,
       "status": "live",
-      "scheduledStart": "2027-01-02T05:00:00.000Z",
-      "actualStart": "2027-01-02T04:52:42.000Z",
-      "typedBy": "data-api"
+      "typedBy": "innertube",
+      "scheduledStart": "2027-01-02T09:00:00.000Z",
+      "actualStart": "2027-01-02T09:04:46.000Z"
     },
     {
       "id": "HpeeEWn2RnQ",
