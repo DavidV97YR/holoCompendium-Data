@@ -1,7 +1,7 @@
 {
   "channelId": "UCYz_5n-uDuChHtLo7My1HnQ",
   "channelName": "Kureiji Ollie",
-  "lastUpdated": "2027-01-01T15:07:38.667Z",
+  "lastUpdated": "2027-01-02T07:02:29.832Z",
   "streams": {
     "5wY4VzBEePU": {
       "cur": {
@@ -22758,6 +22758,22 @@
       },
       "sc": 9,
       "member": 1,
+      "milestone": 1
+    },
+    "aL1IP4biz14": {
+      "cur": {
+        "€": 6,
+        "$": 40,
+        "MX$": 80,
+        "¥": 2900,
+        "SGD": 50,
+        "A$": 2,
+        "THB": 20,
+        "₩": 2000
+      },
+      "sc": 18,
+      "sticker": 1,
+      "member": 2,
       "milestone": 1
     }
   }
