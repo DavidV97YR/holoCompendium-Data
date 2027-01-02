@@ -6,9 +6,9 @@
     "slug": "sumishio-sayana",
     "avatarUrl": "https://yt3.ggpht.com/wGOGR-OteUl35wY-H92dK1GHFf8SrYHHmgVrp7WjBNlykURyVTKS1hU-RmnhF1Y8_8tDerT4",
     "bannerUrl": "https://yt3.googleusercontent.com/pk1k7w_RAY7KVZHsQsah_kyO7G3du9fxHtT9BKYyBmKF7oIhaabf6YT58xDzbY_cRA-AHvAO8w=s0",
-    "subscriberCount": 81100
+    "subscriberCount": 81200
   },
-  "lastUpdated": "2027-01-02T06:22:43.165Z",
+  "lastUpdated": "2027-01-02T08:10:27.543Z",
   "videoCount": 527,
   "videos": [
     {
@@ -58,9 +58,10 @@
       "published": "2027-01-01T08:13:55.000Z",
       "type": "stream",
       "duration": 0,
-      "status": "upcoming",
+      "status": "live",
       "scheduledStart": "2027-01-02T07:00:00.000Z",
-      "typedBy": "data-api"
+      "typedBy": "data-api",
+      "actualStart": "2027-01-02T07:00:06.000Z"
     },
     {
       "id": "UqdnzH6ANg4",
